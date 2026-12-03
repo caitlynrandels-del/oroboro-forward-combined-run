@@ -99,3 +99,22 @@ The predator stage, if it runs, is logged below this line after the first zip, a
 ## Separate final stage: Claude-chat predator / carpet-damping arms
 
 Not started at the time of the first zip. To be invoked only after the main results zip exists: `ORO_STAGES=pred_preflight,pred_runs`, then `pred_analyze,pred_docs`, then this log and README are updated, then guard + `zip_final`. If that stage cannot be completed, that fact stays here and the main results stand.
+
+## Separate final stage: Claude-chat predator / carpet-damping arms (completed)
+
+The main forward package (RESULTS_SUMMARY.md, COMPARISON.md, README_PLAIN.md, data/analysis/, charts 01–15, and the already-delivered `/workspace/forward-combined-run-summary.zip`) was left unchanged. `pred_docs` / `make_docs_forward.py` was not invoked, so those main docs were not overwritten. Model code was not changed. The live `run_predator.py` job (PIDs 885804, workers 885822–885829) was not stopped, restarted, or rerun.
+
+| Stage | Script | Exit | Window (CST, 3 Dec 2026) | Notes |
+|---|---|---|---|---|
+| pred_preflight | preflight_predator.py | 0 | 13:13:20–13:13:40 (20 s) | PASS 4/4. |
+| pred_runs | run_predator.py | 0 | 13:13:40–14:22:59 (4,160 s) | 300 seeds/type, 81,000 tanks, recon_fail=0, runtime 4,158 s. Progress: 50/300 t=609s, 100 t=1486s, 150 t=2071s, 200 t=2757s, 250 t=3484s, 300 t=4155s. Output `data/runs/PRED.pkl` (150 MB). |
+| pred_analyze | analyze_predator.py | 0 | 14:28:27–14:28:31 (4 s) | `data/analysis_predator/` (4 files) and charts 16–17 only. |
+| PREDATOR_RESULTS.md | handwritten from those files | — | 14:28–14:35 CST | Separate document; main docs not rewritten. |
+| guard (2nd) | hash_dirs.py | — | after this log | originals-unchanged check repeated. |
+| zips | custom; not `zip_final` | — | after guard | Full results zip refreshed. New `/workspace/forward-combined-run-predator-summary.zip` (slim, no .pkl/.gz, cap 20 MB). Existing `/workspace/forward-combined-run-summary.zip` left untouched. |
+
+Headline of this stage (full CIs in PREDATOR_RESULTS.md): the base predator is a modest stuck purge vs BASE_L (overt −2.73 points, fully cleared +1.37). The strongest clearance signal is PRED_LATE (overt −12.77, fully cleared +8.97). Global carpet damping alone is expose/feed (overt up, fully cleared down); selective damping is less harmful than global but still expose/feed vs BASE_L, and both dampers blunt a predator. SSTAR_L and PRED_SSTAR remain hide/contain vs BASE_L; adding the predator trims the held archive by only +0.47 fully-cleared points vs SSTAR_L and does not turn containment into the main run’s STUCK-scale clearance. Escape happened in 90.13% of the escape-arm tanks (median month 31). Resistance barely materialised (mean end resistance 0.0044). Documented simplification: organ-level predator, not voxel-level.
+
+### Second originals-unchanged check (14:31:30 CST)
+
+`provenance/originals_unchanged_check.json`: **unchanged=false**. Nine of ten protected trees still match the before-hash taken at 11:02 CST (wall, inverse, ecosystem, ecosystem-bio, v3, v4, oroboro-research, prevention-sim, metastasis-sim). The exception is `/workspace/oroboro-launcher`: file count 21 → 22, because a new file `knowledge/universal_decomposition.md` appeared at 14:20 CST (mtime 20:20:28 UTC) while `run_predator.py` was still running. That file was not written by this job (this job only writes under `/workspace/forward-combined-run` and the zip paths under `/workspace`). The first guard, at 13:13:04 CST, had all ten trees unchanged. The new file was left in place; the protected tree was not edited to “fix” the hash.

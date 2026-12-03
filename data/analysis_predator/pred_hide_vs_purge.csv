@@ -1,0 +1,40 @@
+arm,vs,cls
+PRED,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+PRED_OVERT_ONLY,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+PRED_MACRO,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+PRED_MICROBE,BASE_L,"purge only: archive down or clearance up, overt n.s."
+PRED_ONCO,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+PRED_ESCAPE,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+PRED_RESIST,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+PRED_ESC_KS,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+PRED_CUBBY,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+PRED_ESC_CUBBY,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+PRED_LATE,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+CARPET_GLOBAL,BASE_L,expose/feed: overt or archive up
+CARPET_SELECT,BASE_L,expose/feed: overt or archive up
+PRED_CARPET_GL,BASE_L,"hide/contain: overt down, archive up"
+PRED_CARPET_SEL,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+ALARM,BASE_L,"purge only: archive down or clearance up, overt n.s."
+ALARM_CARPET,BASE_L,expose/feed: overt or archive up
+ALARM_CUBBY,BASE_L,"purge only: archive down or clearance up, overt n.s."
+PRED_DEATHSEED,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+PRED_AGGR_SEED,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+STARVE,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+PHOTOTHERMAL,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+DECOY,BASE_L,expose/feed: overt or archive up
+PRED_DECOY,BASE_L,"purge: overt down, archive down, clearance up (real clearance)"
+SSTAR_L,BASE_L,"hide/contain: overt down, archive up"
+PRED_SSTAR,BASE_L,"hide/contain: overt down, archive up"
+PRED_SSTAR,SSTAR_L,"purge only: archive down or clearance up, overt n.s."
+PRED_OVERT_ONLY,PRED,expose/feed: overt or archive up
+PRED_CUBBY,PRED,"purge: overt down, archive down, clearance up (real clearance)"
+PRED_ESC_KS,PRED_ESCAPE,expose/feed: overt or archive up
+PRED_ESC_CUBBY,PRED_ESCAPE,"purge: overt down, archive down, clearance up (real clearance)"
+PRED_CARPET_GL,PRED,expose/feed: overt or archive up
+PRED_CARPET_SEL,PRED,expose/feed: overt or archive up
+CARPET_SELECT,CARPET_GLOBAL,"purge: overt down, archive down, clearance up (real clearance)"
+ALARM_CARPET,ALARM,expose/feed: overt or archive up
+ALARM_CUBBY,ALARM,expose/feed: overt or archive up
+PRED_DECOY,PRED,"hide: overt down, archive flat"
+PRED_LATE,PRED,"purge: overt down, archive down, clearance up (real clearance)"
+PRED_DEATHSEED,PRED,"purge only: archive down or clearance up, overt n.s."

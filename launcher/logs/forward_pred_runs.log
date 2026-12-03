@@ -1,0 +1,9 @@
+
+===== 2026-12-03 13:13:40 CST python3 run_predator.py (cwd /workspace/forward-combined-run/code)
+[PRED] tasks 50/300 rows=13500 t=609s
+[PRED] tasks 100/300 rows=27000 t=1486s
+[PRED] tasks 150/300 rows=40500 t=2071s
+[PRED] tasks 200/300 rows=54000 t=2757s
+[PRED] tasks 250/300 rows=67500 t=3484s
+[PRED] tasks 300/300 rows=81000 t=4155s
+[PRED] DONE seeds/type=300 rows=81000 recon_fail=0 runtime=4158s

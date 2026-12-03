@@ -1,0 +1,242 @@
+{
+ "stages": [
+  {
+   "stage": "preflight",
+   "cmd": [
+    "preflight_forward.py"
+   ],
+   "rc": 0,
+   "start_ct": "2026-12-03 11:09:08 CST",
+   "seconds": 38,
+   "end_ct": "2026-12-03 11:09:46 CST",
+   "log": "launcher/logs/forward_preflight.log"
+  },
+  {
+   "stage": "runs",
+   "cmd": [
+    "run_forward.py"
+   ],
+   "rc": 0,
+   "start_ct": "2026-12-03 11:09:51 CST",
+   "seconds": 6602,
+   "end_ct": "2026-12-03 12:59:53 CST",
+   "log": "launcher/logs/forward_runs.log"
+  },
+  {
+   "stage": "analyze",
+   "cmd": [
+    "analyze_forward.py"
+   ],
+   "rc": 0,
+   "start_ct": "2026-12-03 13:10:17 CST",
+   "seconds": 5,
+   "end_ct": "2026-12-03 13:10:21 CST",
+   "log": "launcher/logs/forward_analyze.log"
+  },
+  {
+   "stage": "midi",
+   "cmd": [
+    "midi_forward.py"
+   ],
+   "rc": 0,
+   "start_ct": "2026-12-03 13:10:21 CST",
+   "seconds": 6,
+   "end_ct": "2026-12-03 13:10:27 CST",
+   "log": "launcher/logs/forward_midi.log"
+  },
+  {
+   "stage": "charts",
+   "cmd": [
+    "charts_forward.py"
+   ],
+   "rc": 1,
+   "start_ct": "2026-12-03 13:10:27 CST",
+   "seconds": 4,
+   "end_ct": "2026-12-03 13:10:31 CST",
+   "log": "launcher/logs/forward_charts.log"
+  },
+  {
+   "stage": "charts",
+   "cmd": [
+    "charts_forward.py"
+   ],
+   "rc": 0,
+   "start_ct": "2026-12-03 13:11:03 CST",
+   "seconds": 5,
+   "end_ct": "2026-12-03 13:11:08 CST",
+   "log": "launcher/logs/forward_charts.log"
+  },
+  {
+   "stage": "docs",
+   "cmd": [
+    "make_docs_forward.py"
+   ],
+   "rc": 0,
+   "start_ct": "2026-12-03 13:11:08 CST",
+   "seconds": 0,
+   "end_ct": "2026-12-03 13:11:08 CST",
+   "log": "launcher/logs/forward_docs.log"
+  },
+  {
+   "stage": "guard_hash",
+   "cmd": [
+    "hash_dirs.py",
+    "/workspace/forward-combined-run/provenance/protected_hash_after.json"
+   ],
+   "rc": 0,
+   "start_ct": "2026-12-03 13:12:53 CST",
+   "seconds": 11,
+   "end_ct": "2026-12-03 13:13:04 CST",
+   "log": "launcher/logs/forward_guard_hash.log"
+  },
+  {
+   "stage": "pred_preflight",
+   "cmd": [
+    "preflight_predator.py"
+   ],
+   "rc": 0,
+   "start_ct": "2026-12-03 13:13:20 CST",
+   "seconds": 20,
+   "end_ct": "2026-12-03 13:13:40 CST",
+   "log": "launcher/logs/forward_pred_preflight.log"
+  },
+  {
+   "stage": "pred_runs",
+   "cmd": [
+    "run_predator.py"
+   ],
+   "rc": 0,
+   "start_ct": "2026-12-03 13:13:40 CST",
+   "seconds": 4160,
+   "end_ct": "2026-12-03 14:22:59 CST",
+   "log": "launcher/logs/forward_pred_runs.log"
+  },
+  {
+   "stage": "pred_analyze",
+   "cmd": [
+    "analyze_predator.py"
+   ],
+   "rc": 0,
+   "start_ct": "2026-12-03 14:28:27 CST",
+   "seconds": 4,
+   "end_ct": "2026-12-03 14:28:31 CST",
+   "log": "launcher/logs/forward_pred_analyze.log"
+  },
+  {
+   "stage": "guard_hash",
+   "cmd": [
+    "hash_dirs.py",
+    "/workspace/forward-combined-run/provenance/protected_hash_after.json"
+   ],
+   "rc": 0,
+   "start_ct": "2026-12-03 14:31:21 CST",
+   "seconds": 9,
+   "end_ct": "2026-12-03 14:31:30 CST",
+   "log": "launcher/logs/forward_guard_hash.log"
+  }
+ ],
+ "invocations": [
+  {
+   "start_ct": "2026-12-03 11:09:08 CST",
+   "stages": [
+    "preflight"
+   ],
+   "argv": [
+    "/workspace/forward-combined-run/launcher/jobs/forward/main.py"
+   ],
+   "cwd": "/workspace/forward-combined-run/launcher/jobs/forward",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41"
+  },
+  {
+   "start_ct": "2026-12-03 11:09:51 CST",
+   "stages": [
+    "runs"
+   ],
+   "argv": [
+    "/workspace/forward-combined-run/launcher/jobs/forward/main.py"
+   ],
+   "cwd": "/workspace/forward-combined-run/launcher/jobs/forward",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41"
+  },
+  {
+   "start_ct": "2026-12-03 13:10:17 CST",
+   "stages": [
+    "analyze",
+    "midi",
+    "charts",
+    "docs"
+   ],
+   "argv": [
+    "/workspace/forward-combined-run/launcher/jobs/forward/main.py"
+   ],
+   "cwd": "/workspace/forward-combined-run/launcher/jobs/forward",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41"
+  },
+  {
+   "start_ct": "2026-12-03 13:11:03 CST",
+   "stages": [
+    "charts",
+    "docs"
+   ],
+   "argv": [
+    "/workspace/forward-combined-run/launcher/jobs/forward/main.py"
+   ],
+   "cwd": "/workspace/forward-combined-run/launcher/jobs/forward",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41"
+  },
+  {
+   "start_ct": "2026-12-03 13:12:53 CST",
+   "stages": [
+    "guard",
+    "zip"
+   ],
+   "argv": [
+    "/workspace/forward-combined-run/launcher/jobs/forward/main.py"
+   ],
+   "cwd": "/workspace/forward-combined-run/launcher/jobs/forward",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41"
+  },
+  {
+   "start_ct": "2026-12-03 13:13:20 CST",
+   "stages": [
+    "pred_preflight",
+    "pred_runs"
+   ],
+   "argv": [
+    "/workspace/forward-combined-run/launcher/jobs/forward/main.py"
+   ],
+   "cwd": "/workspace/forward-combined-run/launcher/jobs/forward",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41"
+  },
+  {
+   "start_ct": "2026-12-03 14:28:27 CST",
+   "stages": [
+    "pred_analyze"
+   ],
+   "argv": [
+    "/workspace/forward-combined-run/launcher/jobs/forward/main.py"
+   ],
+   "cwd": "/workspace/forward-combined-run/launcher/jobs/forward",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41"
+  },
+  {
+   "start_ct": "2026-12-03 14:31:21 CST",
+   "stages": [
+    "guard"
+   ],
+   "argv": [
+    "/workspace/forward-combined-run/launcher/jobs/forward/main.py"
+   ],
+   "cwd": "/workspace/forward-combined-run/launcher/jobs/forward",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41"
+  }
+ ]
+}
