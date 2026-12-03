@@ -1,0 +1,55 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "check": "fixSyntax: NaN hold_ratio -> labelled default 9.0",
+   "ok": true,
+   "detail": "{'hold_ratio': 9.0, 'J': 0.999, 'loop_start': 1, 'initial_weave': 'rim', 'valuation_threshold': 0.65, 'bowl_depth': 1.0, 'mesh': True}"
+  },
+  {
+   "check": "torch: bowl_depth 1.5 clamped to 1.0",
+   "ok": true,
+   "detail": "[{'kind': 'torch', 'rule': 'sstar probability clamped', 'path': 'preflight_bad', 'n_corr': 1, 'corr': [('restore_bonus', 1.5, 1.0)]}]"
+  },
+  {
+   "check": "fixSyntax: numeric string, unknown weave, non-boolean mesh repaired",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "check": "loose-syntax S* and arm files parsed through fixSyntax",
+   "ok": true,
+   "detail": "['strict JSON parse failed -> text repair', 'strip // comments', 'single quotes -> double quotes', 'trailing commas removed']"
+  },
+  {
+   "check": "exact minimum hold weight W*/J = 9 on all 7 ported niches (inverse: 9)",
+   "ok": true,
+   "detail": "[9.0, 9.0, 9.0, 9.0, 9.0, 9.0, 9.0]"
+  },
+  {
+   "check": "BASE arm reproduces the wall-run baseline tanks in W.pkl exactly",
+   "ok": true,
+   "detail": "30/30 identical on ['overt', 'dorm_alive', 'sponge_alive', 'cleared', 'lost', 'shed', 'shed_secondary', 'first_overt_month', 'ever_dorm_cells', 'cil_locked_edges', 'recon_checks']"
+  },
+  {
+   "check": "S* layer off: end-state signature identical to wall.run_wall_tank",
+   "ok": true,
+   "detail": "10/10"
+  },
+  {
+   "check": "S* (W/J = 9, loop from month 1): zero colonization tests on an open edge, zero overt, delta/inversion checks clean",
+   "ok": true,
+   "detail": "{'tests': 112, 'open': 0, 'ov': 0, 'dbad': 0, 'ibad': 0, 'ba': 0, 'occ': 36, 'occf': 36} 12s"
+  },
+  {
+   "check": "stuck design = the 9 wall-run stuck candidates at full dose",
+   "ok": true,
+   "detail": "['curcumin', 'artemisinin_DHA', 'ginsenoside_Rg3', 'EGCG', 'astragalus_APS', 'mistletoe_VA', 'Se', 'Mg', 'Mn']"
+  },
+  {
+   "check": "stuck design runs; conflicting channel mappings routed to the torch",
+   "ok": true,
+   "detail": "{'conflicts': 0, 'torch_calls': 0}"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+// Forward combined run: paired arms (same seed, same jointly sampled base parameters, same shock schedule as the baseline).
+// 'sstar' = overrides on params/sstar.json5 (null = S* layer off). 'design' = 'none' or a list of wall-run candidates at full dose.
+// Loose syntax on purpose (fixSyntax), numbers validated by the redstone torch.
+{
+ 'stuck': ['ginsenoside_Rg3', 'artemisinin_DHA', 'curcumin', 'astragalus_APS', 'Mn', 'EGCG', 'mistletoe_VA', 'Se', 'Mg'],
+ 'arms': [
+  {'name': 'BASE',        'sstar': null, 'design': 'none'},
+  {'name': 'SSTAR',       'sstar': {}, 'design': 'none'},
+  {'name': 'SSTAR_W8.9',  'sstar': {'hold_ratio': 8.9}, 'design': 'none'},
+  {'name': 'GATE_ONLY',   'sstar': {'mesh': false}, 'design': 'none'},
+  {'name': 'RIM_STATIC',  'sstar': {'loop_start': 999}, 'design': 'none'},
+  {'name': 'STUCK',       'sstar': null, 'design': 'stuck'},
+  {'name': 'SSTAR_STUCK', 'sstar': {}, 'design': 'stuck'},
+  {'name': 'LATE_12',     'sstar': {'loop_start': 12}, 'design': 'none'},
+  {'name': 'LATE_60',     'sstar': {'loop_start': 60}, 'design': 'none'},
+  {'name': 'LATE_108',    'sstar': {'loop_start': 108}, 'design': 'none'},
+ ],
+}

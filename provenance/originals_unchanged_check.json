@@ -1,0 +1,17 @@
+{
+ "unchanged": true,
+ "per_dir": {
+  "oroboro-metastasis-wall": true,
+  "inverse-backwards-run": true,
+  "oroboro-metastasis-ecosystem": true,
+  "oroboro-metastasis-ecosystem-bio": true,
+  "oroboro-multidb-sim-v3": true,
+  "oroboro-multidb-sim-v4": true,
+  "oroboro-launcher": true,
+  "oroboro-research": true,
+  "oroboro-prevention-sim": true,
+  "oroboro-metastasis-sim": true
+ },
+ "checked_ct": "2026-12-03 13:13:04 CST",
+ "note": "sha256 over every file (relative path + bytes), __pycache__ excluded"
+}

@@ -1,0 +1,28 @@
+
+===== 2026-12-03 13:10:27 CST python3 charts_forward.py (cwd /workspace/forward-combined-run/code)
+Traceback (most recent call last):
+  File "/workspace/forward-combined-run/code/charts_forward.py", line 70, in <module>
+    m = S[f"est_{cls}_rate"] * 100; ax.bar(x + (j - 0.5) * w, m, w, yerr=[m - S[f"est_{cls}_lo"] * 100, S[f"est_{cls}_hi"] * 100 - m], capsize=2, label=f"{cls} arrival in a niche voxel")
+                                    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/box/.local/lib/python3.13/site-packages/matplotlib/__init__.py", line 1531, in inner
+    return func(
+        ax,
+        *map(cbook.sanitize_sequence, args),
+        **{k: cbook.sanitize_sequence(v) for k, v in kwargs.items()})
+  File "/home/box/.local/lib/python3.13/site-packages/matplotlib/axes/_axes.py", line 2633, in bar
+    errorbar = self.errorbar(ex, ey, yerr=yerr, xerr=xerr, fmt='none',
+                             **error_kw)
+  File "/home/box/.local/lib/python3.13/site-packages/matplotlib/_api/deprecation.py", line 477, in wrapper
+    return func(*args, **kwargs)
+  File "/home/box/.local/lib/python3.13/site-packages/matplotlib/__init__.py", line 1531, in inner
+    return func(
+        ax,
+        *map(cbook.sanitize_sequence, args),
+        **{k: cbook.sanitize_sequence(v) for k, v in kwargs.items()})
+  File "/home/box/.local/lib/python3.13/site-packages/matplotlib/axes/_axes.py", line 4232, in errorbar
+    raise ValueError(
+        f"'{dep_axis}err' must not contain negative values")
+ValueError: 'yerr' must not contain negative values
+
+===== 2026-12-03 13:11:03 CST python3 charts_forward.py (cwd /workspace/forward-combined-run/code)
+charts written: 15

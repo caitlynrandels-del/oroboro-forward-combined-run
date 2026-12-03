@@ -1,0 +1,10 @@
+==> Python app
+    entry: /workspace/forward-combined-run/launcher/jobs/forward/main.py
+==> running /workspace/forward-combined-run/launcher/jobs/forward/main.py
+[oro-job forward 2026-12-03 11:09:51 CST] start; root=/workspace/forward-combined-run; stages=['runs']
+[oro-job forward 2026-12-03 11:09:51 CST] stage runs: python3 run_forward.py
+    [FWD] seeds/type=600 rows=60000 worst 95% half-width=0.0109 t=4809s
+    [FWD] seeds/type=800 rows=80000 worst 95% half-width=0.0094 t=6596s
+    [FWD] DONE stop=precision seeds/type=800 rows=80000 events=0 recon_fail=0 ss_delta_bad=0 ss_inv_bad=0 runtime=6600s
+[oro-job forward 2026-12-03 12:59:53 CST] stage runs ok (6602 s)
+[oro-job forward 2026-12-03 12:59:53 CST] job finished

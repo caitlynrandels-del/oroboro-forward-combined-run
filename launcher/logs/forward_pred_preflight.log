@@ -1,0 +1,7 @@
+
+===== 2026-12-03 13:13:20 CST python3 preflight_predator.py (cwd /workspace/forward-combined-run/code)
+PASS predator.json5 + predator_arms.json5 parsed (fixSyntax events logged) {'arms': 24, 'events': 4}
+PASS torch clamps kill_max 1.7 -> 1.0; fixSyntax repairs string/flag/NaN/unknown key ['invalid/negative/non-finite -> labelled default', 'numeric string -> number', 'non-boolean flag -> labelled default', 'unknown key dropped', 'predator probability clamped to [0,1]']
+PASS predator OFF == ledger-on baseline tank (signature) 5/5
+PASS all 24 arms + PRED_SSTAR run; every monthly reconciliation balances with kills and death seeding {'recon_fail': 0, 'kills': 38, 'deathseeds': 0, 's': 16}
+PREFLIGHT PASS

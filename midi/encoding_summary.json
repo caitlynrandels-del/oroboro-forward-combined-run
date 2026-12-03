@@ -1,0 +1,194 @@
+[
+ {
+  "name": "contained_Colorectal_k2_spoff_BASE",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 11,
+  "state_changes": 11,
+  "silent_months": 99,
+  "notes": 22,
+  "levy_total": 122.24647977294697,
+  "first_note_month": 21,
+  "midi": "contained_Colorectal_k2_spoff_BASE.mid",
+  "arm": "BASE",
+  "cancer": "Colorectal",
+  "k": 2,
+  "sponge": false,
+  "overt": 4,
+  "dormant": 1
+ },
+ {
+  "name": "contained_Colorectal_k2_spoff_SSTAR",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 8,
+  "state_changes": 11,
+  "silent_months": 100,
+  "notes": 20,
+  "levy_total": 67.93499934172932,
+  "first_note_month": 21,
+  "midi": "contained_Colorectal_k2_spoff_SSTAR.mid",
+  "arm": "SSTAR",
+  "cancer": "Colorectal",
+  "k": 2,
+  "sponge": false,
+  "overt": 0,
+  "dormant": 2,
+  "mesh_months_occupied": 79,
+  "mesh_locked_months": 0
+ },
+ {
+  "name": "contained_Colorectal_k2_spoff_SSTAR_STUCK",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 1,
+  "state_changes": 0,
+  "silent_months": 113,
+  "notes": 7,
+  "levy_total": 5.839025422352851,
+  "first_note_month": 21,
+  "midi": "contained_Colorectal_k2_spoff_SSTAR_STUCK.mid",
+  "arm": "SSTAR_STUCK",
+  "cancer": "Colorectal",
+  "k": 2,
+  "sponge": false,
+  "overt": 0,
+  "dormant": 0,
+  "mesh_months_occupied": 0,
+  "mesh_locked_months": 0
+ },
+ {
+  "name": "cleared_Colorectal_k5_spoff_BASE",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 5,
+  "state_changes": 5,
+  "silent_months": 115,
+  "notes": 6,
+  "levy_total": 30.83067503927229,
+  "first_note_month": 61,
+  "midi": "cleared_Colorectal_k5_spoff_BASE.mid",
+  "arm": "BASE",
+  "cancer": "Colorectal",
+  "k": 5,
+  "sponge": false,
+  "overt": 1,
+  "dormant": 1
+ },
+ {
+  "name": "cleared_Colorectal_k5_spoff_SSTAR",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 5,
+  "state_changes": 5,
+  "silent_months": 115,
+  "notes": 6,
+  "levy_total": 20.631317528750355,
+  "first_note_month": 61,
+  "midi": "cleared_Colorectal_k5_spoff_SSTAR.mid",
+  "arm": "SSTAR",
+  "cancer": "Colorectal",
+  "k": 5,
+  "sponge": false,
+  "overt": 0,
+  "dormant": 2,
+  "mesh_months_occupied": 54,
+  "mesh_locked_months": 0
+ },
+ {
+  "name": "cleared_Colorectal_k5_spoff_SSTAR_STUCK",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 2,
+  "state_changes": 2,
+  "silent_months": 116,
+  "notes": 4,
+  "levy_total": 4.568834255088428,
+  "first_note_month": 51,
+  "midi": "cleared_Colorectal_k5_spoff_SSTAR_STUCK.mid",
+  "arm": "SSTAR_STUCK",
+  "cancer": "Colorectal",
+  "k": 5,
+  "sponge": false,
+  "overt": 0,
+  "dormant": 0,
+  "mesh_months_occupied": 18,
+  "mesh_locked_months": 0
+ },
+ {
+  "name": "big_reservoir_Colorectal_k3_spoff_BASE",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 8,
+  "state_changes": 7,
+  "silent_months": 96,
+  "notes": 26,
+  "levy_total": 156.1789469235151,
+  "first_note_month": 10,
+  "midi": "big_reservoir_Colorectal_k3_spoff_BASE.mid",
+  "arm": "BASE",
+  "cancer": "Colorectal",
+  "k": 3,
+  "sponge": false,
+  "overt": 4,
+  "dormant": 7
+ },
+ {
+  "name": "big_reservoir_Colorectal_k3_spoff_SSTAR",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 8,
+  "state_changes": 15,
+  "silent_months": 63,
+  "notes": 82,
+  "levy_total": 372.9629699162,
+  "first_note_month": 10,
+  "midi": "big_reservoir_Colorectal_k3_spoff_SSTAR.mid",
+  "arm": "SSTAR",
+  "cancer": "Colorectal",
+  "k": 3,
+  "sponge": false,
+  "overt": 0,
+  "dormant": 8,
+  "mesh_months_occupied": 99,
+  "mesh_locked_months": 0
+ },
+ {
+  "name": "big_reservoir_Colorectal_k3_spoff_SSTAR_STUCK",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 21,
+  "distinct_state_words": 4,
+  "state_changes": 4,
+  "silent_months": 112,
+  "notes": 8,
+  "levy_total": 5.825570644020628,
+  "first_note_month": 22,
+  "midi": "big_reservoir_Colorectal_k3_spoff_SSTAR_STUCK.mid",
+  "arm": "SSTAR_STUCK",
+  "cancer": "Colorectal",
+  "k": 3,
+  "sponge": false,
+  "overt": 0,
+  "dormant": 2,
+  "mesh_months_occupied": 64,
+  "mesh_locked_months": 0
+ }
+]

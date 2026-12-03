@@ -1,0 +1,6 @@
+
+===== 2026-12-03 11:09:51 CST python3 run_forward.py (cwd /workspace/forward-combined-run/code)
+[FWD] arms=['BASE', 'SSTAR', 'SSTAR_W8.9', 'GATE_ONLY', 'RIM_STATIC', 'STUCK', 'SSTAR_STUCK', 'LATE_12', 'LATE_60', 'LATE_108'] stuck=['ginsenoside_Rg3', 'artemisinin_DHA', 'curcumin', 'astragalus_APS', 'Mn', 'EGCG', 'mistletoe_VA', 'Se', 'Mg'] stop_rule={'batch': 200, 'min_seeds': 600, 'cap': 1500, 'hw': 0.01, 'budget_s': 10800.0}
+[FWD] seeds/type=600 rows=60000 worst 95% half-width=0.0109 t=4809s
+[FWD] seeds/type=800 rows=80000 worst 95% half-width=0.0094 t=6596s
+[FWD] DONE stop=precision seeds/type=800 rows=80000 events=0 recon_fail=0 ss_delta_bad=0 ss_inv_bad=0 runtime=6600s

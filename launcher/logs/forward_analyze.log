@@ -1,0 +1,14 @@
+
+===== 2026-12-03 13:10:17 CST python3 analyze_forward.py (cwd /workspace/forward-combined-run/code)
+analysis written to /workspace/forward-combined-run/code/../data/analysis: 21 files
+           arm     n  P_overt_any  P_eliminated  mean_n_dormant  mean_clear_frac
+0         BASE  8000     0.187250      0.527625        0.916750         0.472951
+1        SSTAR  8000     0.000000      0.537750        1.058375         0.489991
+2   SSTAR_W8.9  8000     0.000000      0.537750        1.058375         0.489991
+3    GATE_ONLY  8000     0.183125      0.526500        0.882125         0.474582
+4   RIM_STATIC  8000     0.128375      0.531375        1.020125         0.481634
+5        STUCK  8000     0.040375      0.736000        0.150375         0.616551
+6  SSTAR_STUCK  8000     0.000000      0.753000        0.139000         0.620889
+7      LATE_12  8000     0.006000      0.536750        1.064625         0.489311
+8      LATE_60  8000     0.064125      0.533875        1.116375         0.484476
+9     LATE_108  8000     0.114375      0.531625        1.068250         0.481567

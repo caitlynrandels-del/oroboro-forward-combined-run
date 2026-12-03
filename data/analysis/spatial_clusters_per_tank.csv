@@ -1,0 +1,3223 @@
+arm,cancer,k,sponge,kind,cells,clusters,largest,multi_cell_clusters,organs
+BASE,Lung,7,OFF,dormant,1,1,1,0,brain
+BASE,Lung,7,OFF,overt,1,1,1,0,lung
+SSTAR,Lung,7,OFF,dormant,1,1,1,0,brain
+SSTAR,Lung,7,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,7,OFF,dormant,1,1,1,0,brain
+RIM_STATIC,Lung,7,OFF,overt,0,0,0,0,
+LATE_60,Lung,7,OFF,dormant,1,1,1,0,brain
+LATE_60,Lung,7,OFF,overt,0,0,0,0,
+BASE,Melanoma,0,OFF,dormant,3,3,1,0,lung|skin
+BASE,Melanoma,0,OFF,overt,1,1,1,0,lung
+SSTAR,Melanoma,0,OFF,dormant,2,1,2,1,lung
+SSTAR,Melanoma,0,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,0,OFF,dormant,3,3,1,0,lung|skin
+RIM_STATIC,Melanoma,0,OFF,overt,1,1,1,0,lung
+STUCK,Melanoma,0,OFF,dormant,2,1,2,1,lung
+STUCK,Melanoma,0,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,0,OFF,dormant,2,1,2,1,lung
+SSTAR_STUCK,Melanoma,0,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,0,OFF,dormant,2,1,2,1,lung
+LATE_60,Melanoma,0,OFF,overt,0,0,0,0,
+BASE,Melanoma,0,ON,dormant,1,1,1,0,lung
+BASE,Melanoma,0,ON,overt,1,1,1,0,brain
+SSTAR,Melanoma,0,ON,dormant,1,1,1,0,lung
+SSTAR,Melanoma,0,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,0,ON,dormant,1,1,1,0,lung
+RIM_STATIC,Melanoma,0,ON,overt,1,1,1,0,brain
+STUCK,Melanoma,0,ON,dormant,1,1,1,0,brain
+STUCK,Melanoma,0,ON,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,0,ON,dormant,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,0,ON,overt,0,0,0,0,
+LATE_60,Melanoma,0,ON,dormant,1,1,1,0,lung
+LATE_60,Melanoma,0,ON,overt,0,0,0,0,
+BASE,Prostate,2,OFF,dormant,18,6,7,4,bone|liver|lung|lymph
+BASE,Prostate,2,OFF,overt,0,0,0,0,
+SSTAR,Prostate,2,OFF,dormant,13,7,5,3,bone|liver|lung|lymph
+SSTAR,Prostate,2,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,2,OFF,dormant,13,7,5,3,bone|liver|lung|lymph
+RIM_STATIC,Prostate,2,OFF,overt,0,0,0,0,
+STUCK,Prostate,2,OFF,dormant,1,1,1,0,bone
+STUCK,Prostate,2,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,2,OFF,dormant,1,1,1,0,bone
+SSTAR_STUCK,Prostate,2,OFF,overt,0,0,0,0,
+LATE_60,Prostate,2,OFF,dormant,13,7,5,3,bone|liver|lung|lymph
+LATE_60,Prostate,2,OFF,overt,0,0,0,0,
+BASE,Prostate,2,ON,dormant,7,7,1,0,bone|liver|lung
+BASE,Prostate,2,ON,overt,1,1,1,0,liver
+SSTAR,Prostate,2,ON,dormant,5,4,2,1,bone|liver
+SSTAR,Prostate,2,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,2,ON,dormant,5,4,2,1,bone|liver
+RIM_STATIC,Prostate,2,ON,overt,1,1,1,0,liver
+STUCK,Prostate,2,ON,dormant,1,1,1,0,lymph
+STUCK,Prostate,2,ON,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,2,ON,dormant,1,1,1,0,lymph
+SSTAR_STUCK,Prostate,2,ON,overt,0,0,0,0,
+LATE_60,Prostate,2,ON,dormant,5,4,2,1,bone|liver
+LATE_60,Prostate,2,ON,overt,0,0,0,0,
+BASE,Prostate,6,OFF,dormant,2,2,1,0,lung|lymph
+BASE,Prostate,6,OFF,overt,0,0,0,0,
+SSTAR,Prostate,6,OFF,dormant,2,2,1,0,lung|lymph
+SSTAR,Prostate,6,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,6,OFF,dormant,2,2,1,0,lung|lymph
+RIM_STATIC,Prostate,6,OFF,overt,0,0,0,0,
+LATE_60,Prostate,6,OFF,dormant,2,2,1,0,lung|lymph
+LATE_60,Prostate,6,OFF,overt,0,0,0,0,
+BASE,Prostate,6,ON,dormant,2,2,1,0,lung
+BASE,Prostate,6,ON,overt,0,0,0,0,
+SSTAR,Prostate,6,ON,dormant,2,2,1,0,lung
+SSTAR,Prostate,6,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,6,ON,dormant,2,2,1,0,lung
+RIM_STATIC,Prostate,6,ON,overt,0,0,0,0,
+LATE_60,Prostate,6,ON,dormant,2,2,1,0,lung
+LATE_60,Prostate,6,ON,overt,0,0,0,0,
+BASE,Prostate,7,ON,dormant,1,1,1,0,bone
+BASE,Prostate,7,ON,overt,0,0,0,0,
+SSTAR,Prostate,7,ON,dormant,1,1,1,0,bone
+SSTAR,Prostate,7,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,7,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,7,ON,overt,0,0,0,0,
+LATE_60,Prostate,7,ON,dormant,1,1,1,0,bone
+LATE_60,Prostate,7,ON,overt,0,0,0,0,
+BASE,Prostate,8,OFF,dormant,1,1,1,0,lung
+BASE,Prostate,8,OFF,overt,0,0,0,0,
+SSTAR,Prostate,8,OFF,dormant,3,2,2,1,bone|lung
+SSTAR,Prostate,8,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,8,OFF,dormant,3,2,2,1,bone|lung
+RIM_STATIC,Prostate,8,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,8,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,Prostate,8,OFF,overt,0,0,0,0,
+LATE_60,Prostate,8,OFF,dormant,3,2,2,1,bone|lung
+LATE_60,Prostate,8,OFF,overt,0,0,0,0,
+BASE,Prostate,8,ON,dormant,1,1,1,0,liver
+BASE,Prostate,8,ON,overt,0,0,0,0,
+SSTAR,Prostate,8,ON,dormant,2,2,1,0,liver|lung
+SSTAR,Prostate,8,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,8,ON,dormant,2,2,1,0,liver|lung
+RIM_STATIC,Prostate,8,ON,overt,0,0,0,0,
+STUCK,Prostate,8,ON,dormant,1,1,1,0,bone
+STUCK,Prostate,8,ON,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,8,ON,dormant,1,1,1,0,bone
+SSTAR_STUCK,Prostate,8,ON,overt,0,0,0,0,
+LATE_60,Prostate,8,ON,dormant,2,2,1,0,liver|lung
+LATE_60,Prostate,8,ON,overt,0,0,0,0,
+BASE,Prostate,9,OFF,dormant,1,1,1,0,bone
+BASE,Prostate,9,OFF,overt,0,0,0,0,
+SSTAR,Prostate,9,OFF,dormant,1,1,1,0,bone
+SSTAR,Prostate,9,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,9,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,9,OFF,overt,0,0,0,0,
+STUCK,Prostate,9,OFF,dormant,1,1,1,0,bone
+STUCK,Prostate,9,OFF,overt,1,1,1,0,bone
+SSTAR_STUCK,Prostate,9,OFF,dormant,2,2,1,0,bone|lymph
+SSTAR_STUCK,Prostate,9,OFF,overt,0,0,0,0,
+LATE_60,Prostate,9,OFF,dormant,1,1,1,0,bone
+LATE_60,Prostate,9,OFF,overt,0,0,0,0,
+BASE,Prostate,9,ON,dormant,2,2,1,0,bone|liver
+BASE,Prostate,9,ON,overt,0,0,0,0,
+SSTAR,Prostate,9,ON,dormant,2,2,1,0,bone|liver
+SSTAR,Prostate,9,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,9,ON,dormant,2,2,1,0,bone|liver
+RIM_STATIC,Prostate,9,ON,overt,0,0,0,0,
+STUCK,Prostate,9,ON,dormant,1,1,1,0,bone
+STUCK,Prostate,9,ON,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,9,ON,dormant,1,1,1,0,bone
+SSTAR_STUCK,Prostate,9,ON,overt,0,0,0,0,
+LATE_60,Prostate,9,ON,dormant,2,2,1,0,bone|liver
+LATE_60,Prostate,9,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,1,OFF,dormant,1,1,1,0,bone
+SSTAR,ER+ Breast,1,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,1,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,ER+ Breast,1,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,1,OFF,dormant,1,1,1,0,bone
+LATE_60,ER+ Breast,1,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,1,ON,dormant,1,1,1,0,liver
+SSTAR,ER+ Breast,1,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,1,ON,dormant,1,1,1,0,liver
+RIM_STATIC,ER+ Breast,1,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,1,ON,dormant,1,1,1,0,liver
+LATE_60,ER+ Breast,1,ON,overt,0,0,0,0,
+BASE,ER+ Breast,2,OFF,dormant,0,0,0,0,
+BASE,ER+ Breast,2,OFF,overt,1,1,1,0,brain
+SSTAR,ER+ Breast,2,OFF,dormant,1,1,1,0,brain
+SSTAR,ER+ Breast,2,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,2,OFF,dormant,0,0,0,0,
+RIM_STATIC,ER+ Breast,2,OFF,overt,1,1,1,0,brain
+LATE_60,ER+ Breast,2,OFF,dormant,1,1,1,0,brain
+LATE_60,ER+ Breast,2,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,2,ON,dormant,0,0,0,0,
+BASE,ER+ Breast,2,ON,overt,1,1,1,0,brain
+SSTAR,ER+ Breast,2,ON,dormant,1,1,1,0,brain
+SSTAR,ER+ Breast,2,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,2,ON,dormant,0,0,0,0,
+RIM_STATIC,ER+ Breast,2,ON,overt,1,1,1,0,brain
+STUCK,ER+ Breast,2,ON,dormant,1,1,1,0,brain
+STUCK,ER+ Breast,2,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,2,ON,dormant,1,1,1,0,brain
+LATE_60,ER+ Breast,2,ON,overt,0,0,0,0,
+BASE,ER+ Breast,9,OFF,dormant,11,6,6,1,brain|liver|lung
+BASE,ER+ Breast,9,OFF,overt,5,3,3,1,bone|brain|liver
+SSTAR,ER+ Breast,9,OFF,dormant,6,6,1,0,brain|liver|lung
+SSTAR,ER+ Breast,9,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,9,OFF,dormant,7,6,2,1,bone|brain|liver
+RIM_STATIC,ER+ Breast,9,OFF,overt,2,2,1,0,brain|liver
+STUCK,ER+ Breast,9,OFF,dormant,2,2,1,0,bone|lung
+STUCK,ER+ Breast,9,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,9,OFF,dormant,8,6,3,1,bone|brain|liver
+LATE_60,ER+ Breast,9,OFF,overt,1,1,1,0,brain
+BASE,ER+ Breast,9,ON,dormant,9,7,2,2,bone|brain|liver|lung
+BASE,ER+ Breast,9,ON,overt,4,3,2,1,liver|lung
+SSTAR,ER+ Breast,9,ON,dormant,9,5,3,3,bone|liver|lung
+SSTAR,ER+ Breast,9,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,9,ON,dormant,7,5,2,2,bone|liver|lung
+RIM_STATIC,ER+ Breast,9,ON,overt,1,1,1,0,liver
+STUCK,ER+ Breast,9,ON,dormant,0,0,0,0,
+STUCK,ER+ Breast,9,ON,overt,1,1,1,0,brain
+LATE_60,ER+ Breast,9,ON,dormant,9,5,3,3,bone|liver|lung
+LATE_60,ER+ Breast,9,ON,overt,0,0,0,0,
+BASE,Lung,0,OFF,dormant,0,0,0,0,
+BASE,Lung,0,OFF,overt,3,3,1,0,bone|brain|liver
+RIM_STATIC,Lung,0,OFF,dormant,0,0,0,0,
+RIM_STATIC,Lung,0,OFF,overt,3,3,1,0,bone|brain|liver
+LATE_60,Lung,0,OFF,dormant,1,1,1,0,brain
+LATE_60,Lung,0,OFF,overt,1,1,1,0,bone
+BASE,Lung,0,ON,dormant,0,0,0,0,
+BASE,Lung,0,ON,overt,1,1,1,0,lung
+BASE,Lung,2,OFF,dormant,2,2,1,0,liver|lung
+BASE,Lung,2,OFF,overt,11,7,3,3,bone|brain|liver|lung
+SSTAR,Lung,2,OFF,dormant,3,2,2,1,brain|lung
+SSTAR,Lung,2,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,2,OFF,dormant,4,4,1,0,bone|brain|liver|lung
+RIM_STATIC,Lung,2,OFF,overt,8,6,2,2,brain|liver|lung
+LATE_60,Lung,2,OFF,dormant,8,5,3,2,bone|brain|liver|lung
+LATE_60,Lung,2,OFF,overt,2,2,1,0,liver|lung
+BASE,Lung,2,ON,dormant,1,1,1,0,lung
+BASE,Lung,2,ON,overt,0,0,0,0,
+SSTAR,Lung,2,ON,dormant,1,1,1,0,lung
+SSTAR,Lung,2,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,2,ON,dormant,1,1,1,0,lung
+RIM_STATIC,Lung,2,ON,overt,0,0,0,0,
+LATE_60,Lung,2,ON,dormant,1,1,1,0,lung
+LATE_60,Lung,2,ON,overt,0,0,0,0,
+BASE,Lung,4,OFF,dormant,0,0,0,0,
+BASE,Lung,4,OFF,overt,1,1,1,0,bone
+SSTAR,Lung,4,OFF,dormant,2,2,1,0,bone|lung
+SSTAR,Lung,4,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,4,OFF,dormant,2,2,1,0,bone|lung
+RIM_STATIC,Lung,4,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Lung,4,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,Lung,4,OFF,overt,0,0,0,0,
+LATE_60,Lung,4,OFF,dormant,2,2,1,0,bone|lung
+LATE_60,Lung,4,OFF,overt,0,0,0,0,
+BASE,Colorectal,1,OFF,dormant,1,1,1,0,peritoneum
+BASE,Colorectal,1,OFF,overt,0,0,0,0,
+SSTAR,Colorectal,1,OFF,dormant,3,3,1,0,liver|peritoneum
+SSTAR,Colorectal,1,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,1,OFF,dormant,3,3,1,0,liver|peritoneum
+RIM_STATIC,Colorectal,1,OFF,overt,1,1,1,0,liver
+STUCK,Colorectal,1,OFF,dormant,1,1,1,0,peritoneum
+STUCK,Colorectal,1,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,1,OFF,dormant,1,1,1,0,peritoneum
+SSTAR_STUCK,Colorectal,1,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,1,OFF,dormant,3,3,1,0,liver|peritoneum
+LATE_60,Colorectal,1,OFF,overt,0,0,0,0,
+BASE,Colorectal,1,ON,dormant,1,1,1,0,peritoneum
+BASE,Colorectal,1,ON,overt,0,0,0,0,
+SSTAR,Colorectal,1,ON,dormant,2,2,1,0,liver|peritoneum
+SSTAR,Colorectal,1,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,1,ON,dormant,2,2,1,0,liver|peritoneum
+RIM_STATIC,Colorectal,1,ON,overt,0,0,0,0,
+STUCK,Colorectal,1,ON,dormant,1,1,1,0,peritoneum
+STUCK,Colorectal,1,ON,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,1,ON,dormant,1,1,1,0,peritoneum
+SSTAR_STUCK,Colorectal,1,ON,overt,0,0,0,0,
+LATE_60,Colorectal,1,ON,dormant,2,2,1,0,liver|peritoneum
+LATE_60,Colorectal,1,ON,overt,0,0,0,0,
+BASE,Colorectal,2,OFF,dormant,1,1,1,0,liver
+BASE,Colorectal,2,OFF,overt,4,2,3,1,lung|peritoneum
+SSTAR,Colorectal,2,OFF,dormant,2,2,1,0,bone|liver
+SSTAR,Colorectal,2,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,2,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,Colorectal,2,OFF,overt,1,1,1,0,liver
+LATE_60,Colorectal,2,OFF,dormant,2,2,1,0,bone|liver
+LATE_60,Colorectal,2,OFF,overt,0,0,0,0,
+BASE,Colorectal,2,ON,dormant,1,1,1,0,liver
+BASE,Colorectal,2,ON,overt,2,2,1,0,liver|peritoneum
+SSTAR,Colorectal,2,ON,dormant,2,2,1,0,liver
+SSTAR,Colorectal,2,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,2,ON,dormant,2,2,1,0,liver
+RIM_STATIC,Colorectal,2,ON,overt,0,0,0,0,
+STUCK,Colorectal,2,ON,dormant,1,1,1,0,liver
+STUCK,Colorectal,2,ON,overt,1,1,1,0,peritoneum
+SSTAR_STUCK,Colorectal,2,ON,dormant,2,2,1,0,liver|peritoneum
+SSTAR_STUCK,Colorectal,2,ON,overt,0,0,0,0,
+LATE_60,Colorectal,2,ON,dormant,2,2,1,0,liver
+LATE_60,Colorectal,2,ON,overt,0,0,0,0,
+BASE,Colorectal,3,OFF,dormant,7,5,2,2,liver|lung|peritoneum
+BASE,Colorectal,3,OFF,overt,4,3,2,1,liver|lung
+SSTAR,Colorectal,3,OFF,dormant,8,5,3,2,liver|lung|peritoneum
+SSTAR,Colorectal,3,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,3,OFF,dormant,11,8,2,3,liver|lung|peritoneum
+RIM_STATIC,Colorectal,3,OFF,overt,4,3,2,1,liver|lung
+SSTAR_STUCK,Colorectal,3,OFF,dormant,2,2,1,0,liver|peritoneum
+SSTAR_STUCK,Colorectal,3,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,3,OFF,dormant,11,8,3,2,liver|lung|peritoneum
+LATE_60,Colorectal,3,OFF,overt,2,2,1,0,liver|lung
+BASE,Colorectal,3,ON,dormant,5,4,2,1,liver|peritoneum
+BASE,Colorectal,3,ON,overt,4,3,2,1,liver|lung
+SSTAR,Colorectal,3,ON,dormant,4,2,2,2,liver|peritoneum
+SSTAR,Colorectal,3,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,3,ON,dormant,4,2,3,1,liver|peritoneum
+RIM_STATIC,Colorectal,3,ON,overt,2,2,1,0,liver
+SSTAR_STUCK,Colorectal,3,ON,dormant,2,2,1,0,liver|peritoneum
+SSTAR_STUCK,Colorectal,3,ON,overt,0,0,0,0,
+LATE_60,Colorectal,3,ON,dormant,5,2,3,2,liver|peritoneum
+LATE_60,Colorectal,3,ON,overt,1,1,1,0,liver
+BASE,Melanoma,6,OFF,dormant,2,2,1,0,skin
+BASE,Melanoma,6,OFF,overt,0,0,0,0,
+SSTAR,Melanoma,6,OFF,dormant,10,8,2,2,brain|liver|lung|skin
+SSTAR,Melanoma,6,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,6,OFF,dormant,9,7,2,2,brain|lung|skin
+RIM_STATIC,Melanoma,6,OFF,overt,2,2,1,0,brain|skin
+LATE_60,Melanoma,6,OFF,dormant,10,8,2,2,brain|lung|skin
+LATE_60,Melanoma,6,OFF,overt,1,1,1,0,skin
+BASE,Melanoma,6,ON,dormant,1,1,1,0,liver
+BASE,Melanoma,6,ON,overt,0,0,0,0,
+SSTAR,Melanoma,6,ON,dormant,9,7,2,2,brain|liver|lung|skin
+SSTAR,Melanoma,6,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,6,ON,dormant,7,5,2,2,brain|liver|skin
+RIM_STATIC,Melanoma,6,ON,overt,1,1,1,0,skin
+LATE_60,Melanoma,6,ON,dormant,9,7,2,2,brain|liver|lung|skin
+LATE_60,Melanoma,6,ON,overt,0,0,0,0,
+SSTAR,Melanoma,8,OFF,dormant,2,2,1,0,lung|skin
+SSTAR,Melanoma,8,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,8,OFF,dormant,2,2,1,0,lung|skin
+RIM_STATIC,Melanoma,8,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,8,OFF,dormant,2,2,1,0,lung|skin
+LATE_60,Melanoma,8,OFF,overt,0,0,0,0,
+SSTAR,Melanoma,8,ON,dormant,2,2,1,0,lung|skin
+SSTAR,Melanoma,8,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,8,ON,dormant,2,2,1,0,lung|skin
+RIM_STATIC,Melanoma,8,ON,overt,0,0,0,0,
+LATE_60,Melanoma,8,ON,dormant,2,2,1,0,lung|skin
+LATE_60,Melanoma,8,ON,overt,0,0,0,0,
+BASE,Colorectal,5,OFF,dormant,1,1,1,0,liver
+BASE,Colorectal,5,OFF,overt,1,1,1,0,peritoneum
+SSTAR,Colorectal,5,OFF,dormant,2,2,1,0,liver|peritoneum
+SSTAR,Colorectal,5,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,5,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,5,OFF,overt,1,1,1,0,peritoneum
+LATE_60,Colorectal,5,OFF,dormant,2,2,1,0,liver|peritoneum
+LATE_60,Colorectal,5,OFF,overt,0,0,0,0,
+BASE,Colorectal,5,ON,dormant,1,1,1,0,liver
+BASE,Colorectal,5,ON,overt,1,1,1,0,peritoneum
+SSTAR,Colorectal,5,ON,dormant,1,1,1,0,liver
+SSTAR,Colorectal,5,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,5,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,5,ON,overt,0,0,0,0,
+LATE_60,Colorectal,5,ON,dormant,1,1,1,0,liver
+LATE_60,Colorectal,5,ON,overt,0,0,0,0,
+BASE,Colorectal,8,OFF,dormant,5,4,2,1,bone|liver|peritoneum
+BASE,Colorectal,8,OFF,overt,25,6,13,4,bone|liver|lung|peritoneum
+SSTAR,Colorectal,8,OFF,dormant,9,6,2,3,bone|liver|lung|peritoneum
+SSTAR,Colorectal,8,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,8,OFF,dormant,9,7,3,1,bone|liver|lung|peritoneum
+RIM_STATIC,Colorectal,8,OFF,overt,12,7,4,3,bone|liver|lung|peritoneum
+LATE_60,Colorectal,8,OFF,dormant,16,9,4,4,bone|liver|lung|peritoneum
+LATE_60,Colorectal,8,OFF,overt,3,2,2,1,liver|peritoneum
+BASE,Colorectal,8,ON,dormant,3,3,1,0,liver|peritoneum
+BASE,Colorectal,8,ON,overt,7,3,3,2,liver|lung|peritoneum
+SSTAR,Colorectal,8,ON,dormant,6,6,1,0,bone|liver|lung
+SSTAR,Colorectal,8,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,8,ON,dormant,4,3,2,1,bone|liver|lung
+RIM_STATIC,Colorectal,8,ON,overt,5,4,2,1,bone|liver|lung|peritoneum
+LATE_60,Colorectal,8,ON,dormant,6,5,2,1,bone|liver|lung
+LATE_60,Colorectal,8,ON,overt,2,2,1,0,liver|lung
+BASE,Prostate,14,OFF,dormant,2,2,1,0,bone|lung
+BASE,Prostate,14,OFF,overt,0,0,0,0,
+SSTAR,Prostate,14,OFF,dormant,2,2,1,0,bone|lung
+SSTAR,Prostate,14,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,14,OFF,dormant,2,2,1,0,bone|lung
+RIM_STATIC,Prostate,14,OFF,overt,0,0,0,0,
+STUCK,Prostate,14,OFF,dormant,2,2,1,0,bone|lung
+STUCK,Prostate,14,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,14,OFF,dormant,2,2,1,0,bone|lung
+SSTAR_STUCK,Prostate,14,OFF,overt,0,0,0,0,
+LATE_60,Prostate,14,OFF,dormant,2,2,1,0,bone|lung
+LATE_60,Prostate,14,OFF,overt,0,0,0,0,
+BASE,Prostate,14,ON,dormant,1,1,1,0,bone
+BASE,Prostate,14,ON,overt,0,0,0,0,
+SSTAR,Prostate,14,ON,dormant,1,1,1,0,bone
+SSTAR,Prostate,14,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,14,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,14,ON,overt,0,0,0,0,
+STUCK,Prostate,14,ON,dormant,1,1,1,0,bone
+STUCK,Prostate,14,ON,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,14,ON,dormant,1,1,1,0,bone
+SSTAR_STUCK,Prostate,14,ON,overt,0,0,0,0,
+LATE_60,Prostate,14,ON,dormant,1,1,1,0,bone
+LATE_60,Prostate,14,ON,overt,0,0,0,0,
+BASE,Prostate,15,OFF,dormant,2,2,1,0,bone|lung
+BASE,Prostate,15,OFF,overt,0,0,0,0,
+SSTAR,Prostate,15,OFF,dormant,2,2,1,0,bone|lung
+SSTAR,Prostate,15,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,15,OFF,dormant,2,2,1,0,bone|lung
+RIM_STATIC,Prostate,15,OFF,overt,0,0,0,0,
+LATE_60,Prostate,15,OFF,dormant,2,2,1,0,bone|lung
+LATE_60,Prostate,15,OFF,overt,0,0,0,0,
+BASE,Prostate,15,ON,dormant,2,2,1,0,bone|lymph
+BASE,Prostate,15,ON,overt,0,0,0,0,
+SSTAR,Prostate,15,ON,dormant,2,2,1,0,bone|liver
+SSTAR,Prostate,15,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,15,ON,dormant,2,2,1,0,bone|liver
+RIM_STATIC,Prostate,15,ON,overt,0,0,0,0,
+LATE_60,Prostate,15,ON,dormant,2,2,1,0,bone|liver
+LATE_60,Prostate,15,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,11,OFF,dormant,1,1,1,0,bone
+SSTAR,ER+ Breast,11,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,11,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,ER+ Breast,11,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,11,OFF,dormant,1,1,1,0,bone
+LATE_60,ER+ Breast,11,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,12,OFF,dormant,2,2,1,0,brain|liver
+BASE,ER+ Breast,12,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,12,OFF,dormant,3,3,1,0,brain|liver
+SSTAR,ER+ Breast,12,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,12,OFF,dormant,2,2,1,0,brain|liver
+RIM_STATIC,ER+ Breast,12,OFF,overt,1,1,1,0,liver
+LATE_60,ER+ Breast,12,OFF,dormant,3,3,1,0,brain|liver
+LATE_60,ER+ Breast,12,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,14,OFF,dormant,5,4,2,1,bone|liver|lung
+BASE,ER+ Breast,14,OFF,overt,1,1,1,0,lung
+SSTAR,ER+ Breast,14,OFF,dormant,2,2,1,0,lung
+SSTAR,ER+ Breast,14,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,14,OFF,dormant,2,2,1,0,lung
+RIM_STATIC,ER+ Breast,14,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,14,OFF,dormant,2,2,1,0,lung
+LATE_60,ER+ Breast,14,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,14,ON,dormant,2,2,1,0,lung
+BASE,ER+ Breast,14,ON,overt,1,1,1,0,lung
+SSTAR,ER+ Breast,14,ON,dormant,3,3,1,0,liver|lung
+SSTAR,ER+ Breast,14,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,14,ON,dormant,3,3,1,0,liver|lung
+RIM_STATIC,ER+ Breast,14,ON,overt,0,0,0,0,
+STUCK,ER+ Breast,14,ON,dormant,1,1,1,0,bone
+STUCK,ER+ Breast,14,ON,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,14,ON,dormant,1,1,1,0,bone
+SSTAR_STUCK,ER+ Breast,14,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,14,ON,dormant,3,3,1,0,liver|lung
+LATE_60,ER+ Breast,14,ON,overt,0,0,0,0,
+BASE,Lung,10,OFF,dormant,1,1,1,0,brain
+BASE,Lung,10,OFF,overt,0,0,0,0,
+SSTAR,Lung,10,OFF,dormant,1,1,1,0,brain
+SSTAR,Lung,10,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,10,OFF,dormant,1,1,1,0,brain
+RIM_STATIC,Lung,10,OFF,overt,0,0,0,0,
+LATE_60,Lung,10,OFF,dormant,1,1,1,0,brain
+LATE_60,Lung,10,OFF,overt,0,0,0,0,
+SSTAR,Melanoma,11,ON,dormant,1,1,1,0,brain
+SSTAR,Melanoma,11,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,11,ON,dormant,1,1,1,0,brain
+RIM_STATIC,Melanoma,11,ON,overt,0,0,0,0,
+LATE_60,Melanoma,11,ON,dormant,1,1,1,0,brain
+LATE_60,Melanoma,11,ON,overt,0,0,0,0,
+BASE,Melanoma,12,ON,dormant,2,2,1,0,brain|skin
+BASE,Melanoma,12,ON,overt,0,0,0,0,
+SSTAR,Melanoma,12,ON,dormant,2,2,1,0,brain|skin
+SSTAR,Melanoma,12,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,12,ON,dormant,2,2,1,0,brain|skin
+RIM_STATIC,Melanoma,12,ON,overt,0,0,0,0,
+LATE_60,Melanoma,12,ON,dormant,2,2,1,0,brain|skin
+LATE_60,Melanoma,12,ON,overt,0,0,0,0,
+BASE,Melanoma,14,OFF,dormant,1,1,1,0,brain
+BASE,Melanoma,14,OFF,overt,0,0,0,0,
+SSTAR,Melanoma,14,OFF,dormant,1,1,1,0,brain
+SSTAR,Melanoma,14,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,14,OFF,dormant,1,1,1,0,brain
+RIM_STATIC,Melanoma,14,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,14,OFF,dormant,1,1,1,0,brain
+LATE_60,Melanoma,14,OFF,overt,0,0,0,0,
+BASE,Colorectal,10,OFF,dormant,1,1,1,0,liver
+BASE,Colorectal,10,OFF,overt,1,1,1,0,lung
+SSTAR,Colorectal,10,OFF,dormant,1,1,1,0,liver
+SSTAR,Colorectal,10,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,10,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,10,OFF,overt,1,1,1,0,lung
+LATE_60,Colorectal,10,OFF,dormant,1,1,1,0,liver
+LATE_60,Colorectal,10,OFF,overt,0,0,0,0,
+BASE,Colorectal,13,OFF,dormant,1,1,1,0,liver
+BASE,Colorectal,13,OFF,overt,0,0,0,0,
+SSTAR,Colorectal,13,OFF,dormant,1,1,1,0,liver
+SSTAR,Colorectal,13,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,13,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,13,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,13,OFF,dormant,1,1,1,0,liver
+LATE_60,Colorectal,13,OFF,overt,0,0,0,0,
+BASE,Colorectal,14,OFF,dormant,1,1,1,0,peritoneum
+BASE,Colorectal,14,OFF,overt,4,3,2,1,liver|lung|peritoneum
+SSTAR,Colorectal,14,OFF,dormant,3,3,1,0,lung|peritoneum
+SSTAR,Colorectal,14,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,14,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Colorectal,14,OFF,overt,2,2,1,0,peritoneum
+STUCK,Colorectal,14,OFF,dormant,1,1,1,0,peritoneum
+STUCK,Colorectal,14,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,14,OFF,dormant,1,1,1,0,peritoneum
+SSTAR_STUCK,Colorectal,14,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,14,OFF,dormant,2,2,1,0,lung|peritoneum
+LATE_60,Colorectal,14,OFF,overt,1,1,1,0,peritoneum
+BASE,Colorectal,14,ON,dormant,2,2,1,0,lung
+BASE,Colorectal,14,ON,overt,5,2,3,2,liver|lung
+SSTAR,Colorectal,14,ON,dormant,1,1,1,0,peritoneum
+SSTAR,Colorectal,14,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,14,ON,dormant,1,1,1,0,peritoneum
+RIM_STATIC,Colorectal,14,ON,overt,1,1,1,0,lung
+STUCK,Colorectal,14,ON,dormant,1,1,1,0,peritoneum
+STUCK,Colorectal,14,ON,overt,0,0,0,0,
+LATE_60,Colorectal,14,ON,dormant,1,1,1,0,peritoneum
+LATE_60,Colorectal,14,ON,overt,0,0,0,0,
+BASE,ER+ Breast,17,ON,dormant,1,1,1,0,brain
+BASE,ER+ Breast,17,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,17,ON,dormant,1,1,1,0,brain
+SSTAR,ER+ Breast,17,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,17,ON,dormant,1,1,1,0,brain
+RIM_STATIC,ER+ Breast,17,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,17,ON,dormant,1,1,1,0,brain
+LATE_60,ER+ Breast,17,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,15,OFF,dormant,2,2,1,0,brain|liver
+RIM_STATIC,Melanoma,15,OFF,overt,1,1,1,0,skin
+LATE_60,Melanoma,15,OFF,dormant,2,2,1,0,brain|liver
+LATE_60,Melanoma,15,OFF,overt,1,1,1,0,skin
+BASE,Melanoma,16,OFF,dormant,1,1,1,0,brain
+BASE,Melanoma,16,OFF,overt,0,0,0,0,
+SSTAR,Melanoma,16,OFF,dormant,1,1,1,0,brain
+SSTAR,Melanoma,16,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,16,OFF,dormant,1,1,1,0,brain
+RIM_STATIC,Melanoma,16,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,16,OFF,dormant,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,16,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,16,OFF,dormant,1,1,1,0,brain
+LATE_60,Melanoma,16,OFF,overt,0,0,0,0,
+BASE,Melanoma,16,ON,dormant,1,1,1,0,brain
+BASE,Melanoma,16,ON,overt,0,0,0,0,
+SSTAR,Melanoma,16,ON,dormant,1,1,1,0,brain
+SSTAR,Melanoma,16,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,16,ON,dormant,1,1,1,0,brain
+RIM_STATIC,Melanoma,16,ON,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,16,ON,dormant,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,16,ON,overt,0,0,0,0,
+LATE_60,Melanoma,16,ON,dormant,1,1,1,0,brain
+LATE_60,Melanoma,16,ON,overt,0,0,0,0,
+BASE,Melanoma,17,OFF,dormant,3,1,3,1,skin
+BASE,Melanoma,17,OFF,overt,11,9,2,2,brain|liver|lung|skin
+SSTAR,Melanoma,17,OFF,dormant,2,2,1,0,liver|skin
+SSTAR,Melanoma,17,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,17,OFF,dormant,2,2,1,0,liver|skin
+RIM_STATIC,Melanoma,17,OFF,overt,0,0,0,0,
+STUCK,Melanoma,17,OFF,dormant,2,2,1,0,brain|liver
+STUCK,Melanoma,17,OFF,overt,2,2,1,0,liver|skin
+LATE_60,Melanoma,17,OFF,dormant,2,2,1,0,liver|skin
+LATE_60,Melanoma,17,OFF,overt,0,0,0,0,
+BASE,Melanoma,17,ON,dormant,1,1,1,0,skin
+BASE,Melanoma,17,ON,overt,0,0,0,0,
+SSTAR,Melanoma,17,ON,dormant,1,1,1,0,skin
+SSTAR,Melanoma,17,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,17,ON,dormant,1,1,1,0,skin
+RIM_STATIC,Melanoma,17,ON,overt,0,0,0,0,
+LATE_60,Melanoma,17,ON,dormant,1,1,1,0,skin
+LATE_60,Melanoma,17,ON,overt,0,0,0,0,
+BASE,Colorectal,15,OFF,dormant,8,6,3,1,bone|liver|lung|peritoneum
+BASE,Colorectal,15,OFF,overt,12,7,3,4,bone|liver|lung|peritoneum
+SSTAR,Colorectal,15,OFF,dormant,10,6,4,2,liver|lung|peritoneum
+SSTAR,Colorectal,15,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,15,OFF,dormant,11,7,4,2,bone|liver|lung|peritoneum
+RIM_STATIC,Colorectal,15,OFF,overt,5,4,2,1,bone|liver|lung|peritoneum
+STUCK,Colorectal,15,OFF,dormant,4,2,3,1,liver|peritoneum
+STUCK,Colorectal,15,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,15,OFF,dormant,2,1,2,1,liver
+SSTAR_STUCK,Colorectal,15,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,15,OFF,dormant,13,8,5,2,bone|liver|lung|peritoneum
+LATE_60,Colorectal,15,OFF,overt,1,1,1,0,bone
+BASE,Colorectal,15,ON,dormant,2,2,1,0,liver|peritoneum
+BASE,Colorectal,15,ON,overt,3,1,3,1,lung
+SSTAR,Colorectal,15,ON,dormant,4,3,2,1,liver|peritoneum
+SSTAR,Colorectal,15,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,15,ON,dormant,4,2,3,1,liver|peritoneum
+RIM_STATIC,Colorectal,15,ON,overt,1,1,1,0,lung
+STUCK,Colorectal,15,ON,dormant,3,2,2,1,liver
+STUCK,Colorectal,15,ON,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,15,ON,dormant,3,2,2,1,liver
+SSTAR_STUCK,Colorectal,15,ON,overt,0,0,0,0,
+LATE_60,Colorectal,15,ON,dormant,4,3,2,1,liver|peritoneum
+LATE_60,Colorectal,15,ON,overt,0,0,0,0,
+BASE,Colorectal,17,OFF,dormant,0,0,0,0,
+BASE,Colorectal,17,OFF,overt,1,1,1,0,lung
+BASE,Colorectal,17,ON,dormant,1,1,1,0,lung
+BASE,Colorectal,17,ON,overt,0,0,0,0,
+SSTAR,Colorectal,17,ON,dormant,1,1,1,0,lung
+SSTAR,Colorectal,17,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,17,ON,dormant,1,1,1,0,lung
+RIM_STATIC,Colorectal,17,ON,overt,0,0,0,0,
+LATE_60,Colorectal,17,ON,dormant,1,1,1,0,lung
+LATE_60,Colorectal,17,ON,overt,0,0,0,0,
+BASE,Lung,22,OFF,dormant,4,3,2,1,bone|liver|lung
+BASE,Lung,22,OFF,overt,25,7,7,4,bone|brain|liver|lung
+SSTAR,Lung,22,OFF,dormant,13,8,3,4,bone|brain|liver|lung
+SSTAR,Lung,22,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,22,OFF,dormant,9,6,3,2,bone|brain|liver|lung
+RIM_STATIC,Lung,22,OFF,overt,13,7,5,2,bone|brain|lung
+STUCK,Lung,22,OFF,dormant,1,1,1,0,brain
+STUCK,Lung,22,OFF,overt,1,1,1,0,brain
+SSTAR_STUCK,Lung,22,OFF,dormant,2,2,1,0,brain
+SSTAR_STUCK,Lung,22,OFF,overt,0,0,0,0,
+LATE_60,Lung,22,OFF,dormant,15,8,4,4,bone|brain|liver|lung
+LATE_60,Lung,22,OFF,overt,4,3,2,1,bone|brain|lung
+BASE,Lung,22,ON,dormant,3,3,1,0,brain|liver
+BASE,Lung,22,ON,overt,19,7,5,4,bone|liver|lung
+SSTAR,Lung,22,ON,dormant,4,4,1,0,bone|brain|lung
+SSTAR,Lung,22,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,22,ON,dormant,4,3,2,1,bone|brain|lung
+RIM_STATIC,Lung,22,ON,overt,7,5,3,1,bone|liver|lung
+STUCK,Lung,22,ON,dormant,0,0,0,0,
+STUCK,Lung,22,ON,overt,2,2,1,0,liver|lung
+LATE_60,Lung,22,ON,dormant,6,5,2,1,bone|brain|lung
+LATE_60,Lung,22,ON,overt,2,2,1,0,bone|lung
+BASE,Lung,23,OFF,dormant,1,1,1,0,bone
+BASE,Lung,23,OFF,overt,13,6,4,3,bone|brain|liver|lung
+SSTAR,Lung,23,OFF,dormant,4,3,2,1,bone|liver|lung
+SSTAR,Lung,23,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,23,OFF,dormant,8,4,5,1,bone|brain|liver|lung
+RIM_STATIC,Lung,23,OFF,overt,1,1,1,0,lung
+LATE_60,Lung,23,OFF,dormant,8,4,5,1,bone|brain|liver|lung
+LATE_60,Lung,23,OFF,overt,1,1,1,0,lung
+BASE,Lung,23,ON,dormant,0,0,0,0,
+BASE,Lung,23,ON,overt,2,2,1,0,liver|lung
+SSTAR,Lung,23,ON,dormant,1,1,1,0,liver
+SSTAR,Lung,23,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,23,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Lung,23,ON,overt,0,0,0,0,
+LATE_60,Lung,23,ON,dormant,1,1,1,0,liver
+LATE_60,Lung,23,ON,overt,0,0,0,0,
+BASE,Lung,24,OFF,dormant,0,0,0,0,
+BASE,Lung,24,OFF,overt,4,4,1,0,bone|brain|liver
+RIM_STATIC,Lung,24,OFF,dormant,2,2,1,0,brain|liver
+RIM_STATIC,Lung,24,OFF,overt,2,2,1,0,bone
+STUCK,Lung,24,OFF,dormant,2,1,2,1,brain
+STUCK,Lung,24,OFF,overt,3,3,1,0,bone|liver
+BASE,Lung,24,ON,dormant,1,1,1,0,lung
+BASE,Lung,24,ON,overt,0,0,0,0,
+SSTAR,Lung,24,ON,dormant,2,2,1,0,bone|liver
+SSTAR,Lung,24,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,24,ON,dormant,2,2,1,0,bone|liver
+RIM_STATIC,Lung,24,ON,overt,0,0,0,0,
+STUCK,Lung,24,ON,dormant,0,0,0,0,
+STUCK,Lung,24,ON,overt,1,1,1,0,bone
+SSTAR_STUCK,Lung,24,ON,dormant,1,1,1,0,bone
+SSTAR_STUCK,Lung,24,ON,overt,0,0,0,0,
+LATE_60,Lung,24,ON,dormant,2,2,1,0,bone|liver
+LATE_60,Lung,24,ON,overt,0,0,0,0,
+BASE,Prostate,20,OFF,dormant,1,1,1,0,liver
+BASE,Prostate,20,OFF,overt,0,0,0,0,
+SSTAR,Prostate,20,OFF,dormant,1,1,1,0,liver
+SSTAR,Prostate,20,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,20,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Prostate,20,OFF,overt,0,0,0,0,
+STUCK,Prostate,20,OFF,dormant,1,1,1,0,bone
+STUCK,Prostate,20,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,20,OFF,dormant,1,1,1,0,bone
+SSTAR_STUCK,Prostate,20,OFF,overt,0,0,0,0,
+LATE_60,Prostate,20,OFF,dormant,1,1,1,0,liver
+LATE_60,Prostate,20,OFF,overt,0,0,0,0,
+BASE,Prostate,20,ON,dormant,1,1,1,0,liver
+BASE,Prostate,20,ON,overt,0,0,0,0,
+SSTAR,Prostate,20,ON,dormant,1,1,1,0,liver
+SSTAR,Prostate,20,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,20,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Prostate,20,ON,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,20,ON,dormant,1,1,1,0,bone
+SSTAR_STUCK,Prostate,20,ON,overt,0,0,0,0,
+LATE_60,Prostate,20,ON,dormant,1,1,1,0,liver
+LATE_60,Prostate,20,ON,overt,0,0,0,0,
+SSTAR,Prostate,21,OFF,dormant,1,1,1,0,liver
+SSTAR,Prostate,21,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,21,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Prostate,21,OFF,overt,0,0,0,0,
+LATE_60,Prostate,21,OFF,dormant,1,1,1,0,liver
+LATE_60,Prostate,21,OFF,overt,0,0,0,0,
+BASE,Prostate,21,ON,dormant,1,1,1,0,liver
+BASE,Prostate,21,ON,overt,0,0,0,0,
+SSTAR,Prostate,21,ON,dormant,1,1,1,0,bone
+SSTAR,Prostate,21,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,21,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,21,ON,overt,0,0,0,0,
+LATE_60,Prostate,21,ON,dormant,1,1,1,0,bone
+LATE_60,Prostate,21,ON,overt,0,0,0,0,
+BASE,Prostate,24,OFF,dormant,1,1,1,0,bone
+BASE,Prostate,24,OFF,overt,0,0,0,0,
+SSTAR,Prostate,24,OFF,dormant,1,1,1,0,liver
+SSTAR,Prostate,24,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,24,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Prostate,24,OFF,overt,0,0,0,0,
+LATE_60,Prostate,24,OFF,dormant,1,1,1,0,liver
+LATE_60,Prostate,24,OFF,overt,0,0,0,0,
+BASE,Prostate,24,ON,dormant,1,1,1,0,liver
+BASE,Prostate,24,ON,overt,0,0,0,0,
+SSTAR,Prostate,24,ON,dormant,1,1,1,0,liver
+SSTAR,Prostate,24,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,24,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Prostate,24,ON,overt,0,0,0,0,
+LATE_60,Prostate,24,ON,dormant,1,1,1,0,liver
+LATE_60,Prostate,24,ON,overt,0,0,0,0,
+BASE,Melanoma,20,OFF,dormant,1,1,1,0,lung
+BASE,Melanoma,20,OFF,overt,0,0,0,0,
+STUCK,Melanoma,20,OFF,dormant,1,1,1,0,lung
+STUCK,Melanoma,20,OFF,overt,0,0,0,0,
+BASE,Melanoma,22,OFF,dormant,4,4,1,0,brain|liver|skin
+BASE,Melanoma,22,OFF,overt,2,2,1,0,brain|lung
+SSTAR,Melanoma,22,OFF,dormant,3,2,2,1,brain|liver
+SSTAR,Melanoma,22,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,22,OFF,dormant,4,4,1,0,brain|liver|skin
+RIM_STATIC,Melanoma,22,OFF,overt,2,2,1,0,liver|skin
+STUCK,Melanoma,22,OFF,dormant,1,1,1,0,brain
+STUCK,Melanoma,22,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,22,OFF,dormant,2,2,1,0,brain|lung
+SSTAR_STUCK,Melanoma,22,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,22,OFF,dormant,3,2,2,1,brain|liver
+LATE_60,Melanoma,22,OFF,overt,0,0,0,0,
+BASE,Melanoma,22,ON,dormant,2,2,1,0,liver|lung
+BASE,Melanoma,22,ON,overt,0,0,0,0,
+SSTAR,Melanoma,22,ON,dormant,2,2,1,0,lung|skin
+SSTAR,Melanoma,22,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,22,ON,dormant,2,2,1,0,lung|skin
+RIM_STATIC,Melanoma,22,ON,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,22,ON,dormant,1,1,1,0,lung
+SSTAR_STUCK,Melanoma,22,ON,overt,0,0,0,0,
+LATE_60,Melanoma,22,ON,dormant,2,2,1,0,lung|skin
+LATE_60,Melanoma,22,ON,overt,0,0,0,0,
+BASE,Melanoma,23,OFF,dormant,3,2,2,1,brain
+BASE,Melanoma,23,OFF,overt,2,2,1,0,brain|liver
+SSTAR,Melanoma,23,OFF,dormant,4,4,1,0,brain|liver
+SSTAR,Melanoma,23,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,23,OFF,dormant,4,4,1,0,brain|liver
+RIM_STATIC,Melanoma,23,OFF,overt,0,0,0,0,
+STUCK,Melanoma,23,OFF,dormant,2,2,1,0,brain
+STUCK,Melanoma,23,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,23,OFF,dormant,2,2,1,0,brain
+SSTAR_STUCK,Melanoma,23,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,23,OFF,dormant,4,4,1,0,brain|liver
+LATE_60,Melanoma,23,OFF,overt,0,0,0,0,
+BASE,Melanoma,23,ON,dormant,2,2,1,0,brain
+BASE,Melanoma,23,ON,overt,0,0,0,0,
+SSTAR,Melanoma,23,ON,dormant,1,1,1,0,brain
+SSTAR,Melanoma,23,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,23,ON,dormant,1,1,1,0,brain
+RIM_STATIC,Melanoma,23,ON,overt,0,0,0,0,
+LATE_60,Melanoma,23,ON,dormant,1,1,1,0,brain
+LATE_60,Melanoma,23,ON,overt,0,0,0,0,
+BASE,Melanoma,24,OFF,dormant,1,1,1,0,lung
+BASE,Melanoma,24,OFF,overt,3,3,1,0,brain|skin
+SSTAR,Melanoma,24,OFF,dormant,3,3,1,0,brain|liver
+SSTAR,Melanoma,24,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,24,OFF,dormant,6,4,2,2,brain|liver|lung|skin
+RIM_STATIC,Melanoma,24,OFF,overt,2,2,1,0,brain
+STUCK,Melanoma,24,OFF,dormant,1,1,1,0,skin
+STUCK,Melanoma,24,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,24,OFF,dormant,2,2,1,0,brain|skin
+SSTAR_STUCK,Melanoma,24,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,24,OFF,dormant,7,4,2,3,brain|liver|lung|skin
+LATE_60,Melanoma,24,OFF,overt,1,1,1,0,brain
+BASE,Melanoma,24,ON,dormant,5,4,2,1,liver|lung|skin
+BASE,Melanoma,24,ON,overt,3,3,1,0,brain|lung
+SSTAR,Melanoma,24,ON,dormant,1,1,1,0,brain
+SSTAR,Melanoma,24,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,24,ON,dormant,3,3,1,0,liver|lung|skin
+RIM_STATIC,Melanoma,24,ON,overt,3,3,1,0,brain|liver|lung
+LATE_60,Melanoma,24,ON,dormant,3,3,1,0,liver|lung|skin
+LATE_60,Melanoma,24,ON,overt,1,1,1,0,brain
+BASE,Lung,15,OFF,dormant,11,6,4,2,bone|brain|liver|lung
+BASE,Lung,15,OFF,overt,17,8,8,3,bone|brain|liver|lung
+SSTAR,Lung,15,OFF,dormant,7,5,3,1,bone|brain|lung
+SSTAR,Lung,15,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,15,OFF,dormant,10,4,7,1,bone|brain|liver|lung
+RIM_STATIC,Lung,15,OFF,overt,14,5,5,4,bone|brain|liver|lung
+STUCK,Lung,15,OFF,dormant,0,0,0,0,
+STUCK,Lung,15,OFF,overt,1,1,1,0,lung
+SSTAR_STUCK,Lung,15,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,Lung,15,OFF,overt,0,0,0,0,
+LATE_60,Lung,15,OFF,dormant,14,5,6,4,bone|brain|lung
+LATE_60,Lung,15,OFF,overt,3,2,2,1,bone|liver
+BASE,Lung,15,ON,dormant,5,4,2,1,liver|lung
+BASE,Lung,15,ON,overt,4,4,1,0,bone|lung
+SSTAR,Lung,15,ON,dormant,6,6,1,0,bone|liver|lung
+SSTAR,Lung,15,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,15,ON,dormant,4,4,1,0,bone|liver|lung
+RIM_STATIC,Lung,15,ON,overt,1,1,1,0,lung
+LATE_60,Lung,15,ON,dormant,6,6,1,0,bone|liver|lung
+LATE_60,Lung,15,ON,overt,0,0,0,0,
+BASE,Lung,17,OFF,dormant,0,0,0,0,
+BASE,Lung,17,OFF,overt,7,3,4,2,bone|brain|lung
+BASE,Lung,17,ON,dormant,1,1,1,0,bone
+BASE,Lung,17,ON,overt,0,0,0,0,
+SSTAR,Lung,17,ON,dormant,1,1,1,0,bone
+SSTAR,Lung,17,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,17,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Lung,17,ON,overt,0,0,0,0,
+LATE_60,Lung,17,ON,dormant,1,1,1,0,bone
+LATE_60,Lung,17,ON,overt,0,0,0,0,
+BASE,Lung,18,OFF,dormant,0,0,0,0,
+BASE,Lung,18,OFF,overt,1,1,1,0,bone
+SSTAR,Lung,18,OFF,dormant,1,1,1,0,bone
+SSTAR,Lung,18,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,18,OFF,dormant,0,0,0,0,
+RIM_STATIC,Lung,18,OFF,overt,1,1,1,0,bone
+LATE_60,Lung,18,OFF,dormant,1,1,1,0,bone
+LATE_60,Lung,18,OFF,overt,0,0,0,0,
+BASE,Colorectal,23,OFF,dormant,0,0,0,0,
+BASE,Colorectal,23,OFF,overt,1,1,1,0,liver
+SSTAR,Colorectal,23,OFF,dormant,1,1,1,0,liver
+SSTAR,Colorectal,23,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,23,OFF,dormant,0,0,0,0,
+RIM_STATIC,Colorectal,23,OFF,overt,1,1,1,0,liver
+LATE_60,Colorectal,23,OFF,dormant,0,0,0,0,
+LATE_60,Colorectal,23,OFF,overt,1,1,1,0,liver
+BASE,Colorectal,23,ON,dormant,1,1,1,0,liver
+BASE,Colorectal,23,ON,overt,0,0,0,0,
+SSTAR,Colorectal,23,ON,dormant,1,1,1,0,liver
+SSTAR,Colorectal,23,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,23,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,23,ON,overt,0,0,0,0,
+LATE_60,Colorectal,23,ON,dormant,1,1,1,0,liver
+LATE_60,Colorectal,23,ON,overt,0,0,0,0,
+BASE,Colorectal,24,OFF,dormant,2,1,2,1,lung
+BASE,Colorectal,24,OFF,overt,1,1,1,0,peritoneum
+SSTAR,Colorectal,24,OFF,dormant,3,2,2,1,bone|lung
+SSTAR,Colorectal,24,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,24,OFF,dormant,3,2,2,1,bone|lung
+RIM_STATIC,Colorectal,24,OFF,overt,0,0,0,0,
+STUCK,Colorectal,24,OFF,dormant,1,1,1,0,lung
+STUCK,Colorectal,24,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,24,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,Colorectal,24,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,24,OFF,dormant,3,2,2,1,bone|lung
+LATE_60,Colorectal,24,OFF,overt,0,0,0,0,
+BASE,Colorectal,24,ON,dormant,3,3,1,0,bone|liver|lung
+BASE,Colorectal,24,ON,overt,1,1,1,0,liver
+SSTAR,Colorectal,24,ON,dormant,3,3,1,0,bone|liver|lung
+SSTAR,Colorectal,24,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,24,ON,dormant,3,3,1,0,bone|liver|lung
+RIM_STATIC,Colorectal,24,ON,overt,0,0,0,0,
+STUCK,Colorectal,24,ON,dormant,2,2,1,0,liver|lung
+STUCK,Colorectal,24,ON,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,24,ON,dormant,1,1,1,0,lung
+SSTAR_STUCK,Colorectal,24,ON,overt,0,0,0,0,
+LATE_60,Colorectal,24,ON,dormant,3,3,1,0,bone|liver|lung
+LATE_60,Colorectal,24,ON,overt,0,0,0,0,
+SSTAR,Prostate,25,OFF,dormant,1,1,1,0,bone
+SSTAR,Prostate,25,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,25,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,25,OFF,overt,0,0,0,0,
+LATE_60,Prostate,25,OFF,dormant,1,1,1,0,bone
+LATE_60,Prostate,25,OFF,overt,0,0,0,0,
+SSTAR,Prostate,25,ON,dormant,1,1,1,0,bone
+SSTAR,Prostate,25,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,25,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,25,ON,overt,0,0,0,0,
+LATE_60,Prostate,25,ON,dormant,1,1,1,0,bone
+LATE_60,Prostate,25,ON,overt,0,0,0,0,
+BASE,ER+ Breast,25,OFF,dormant,2,2,1,0,bone|brain
+BASE,ER+ Breast,25,OFF,overt,0,0,0,0,
+STUCK,ER+ Breast,25,OFF,dormant,2,1,2,1,brain
+STUCK,ER+ Breast,25,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,25,ON,dormant,2,2,1,0,bone|brain
+BASE,ER+ Breast,25,ON,overt,0,0,0,0,
+STUCK,ER+ Breast,25,ON,dormant,1,1,1,0,brain
+STUCK,ER+ Breast,25,ON,overt,0,0,0,0,
+BASE,ER+ Breast,26,OFF,dormant,7,5,3,1,bone|brain|liver
+BASE,ER+ Breast,26,OFF,overt,1,1,1,0,liver
+SSTAR,ER+ Breast,26,OFF,dormant,3,1,3,1,liver
+SSTAR,ER+ Breast,26,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,26,OFF,dormant,3,1,3,1,liver
+RIM_STATIC,ER+ Breast,26,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,26,OFF,dormant,3,1,3,1,liver
+LATE_60,ER+ Breast,26,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,26,ON,dormant,7,5,3,1,bone|brain|liver|lung
+BASE,ER+ Breast,26,ON,overt,1,1,1,0,bone
+SSTAR,ER+ Breast,26,ON,dormant,5,2,4,1,liver|lung
+SSTAR,ER+ Breast,26,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,26,ON,dormant,5,2,4,1,liver|lung
+RIM_STATIC,ER+ Breast,26,ON,overt,0,0,0,0,
+STUCK,ER+ Breast,26,ON,dormant,1,1,1,0,brain
+STUCK,ER+ Breast,26,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,26,ON,dormant,5,2,4,1,liver|lung
+LATE_60,ER+ Breast,26,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,27,OFF,dormant,2,2,1,0,liver
+SSTAR,ER+ Breast,27,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,27,OFF,dormant,2,2,1,0,liver
+RIM_STATIC,ER+ Breast,27,OFF,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,27,OFF,dormant,1,1,1,0,liver
+SSTAR_STUCK,ER+ Breast,27,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,27,OFF,dormant,2,2,1,0,liver
+LATE_60,ER+ Breast,27,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,27,ON,dormant,2,2,1,0,liver
+SSTAR,ER+ Breast,27,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,27,ON,dormant,2,2,1,0,liver
+RIM_STATIC,ER+ Breast,27,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,27,ON,dormant,2,2,1,0,liver
+LATE_60,ER+ Breast,27,ON,overt,0,0,0,0,
+BASE,ER+ Breast,31,OFF,dormant,0,0,0,0,
+BASE,ER+ Breast,31,OFF,overt,1,1,1,0,lung
+SSTAR,ER+ Breast,31,OFF,dormant,1,1,1,0,lung
+SSTAR,ER+ Breast,31,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,31,OFF,dormant,0,0,0,0,
+RIM_STATIC,ER+ Breast,31,OFF,overt,1,1,1,0,lung
+STUCK,ER+ Breast,31,OFF,dormant,1,1,1,0,bone
+STUCK,ER+ Breast,31,OFF,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,31,OFF,dormant,1,1,1,0,bone
+SSTAR_STUCK,ER+ Breast,31,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,31,OFF,dormant,1,1,1,0,lung
+LATE_60,ER+ Breast,31,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,31,ON,dormant,0,0,0,0,
+BASE,ER+ Breast,31,ON,overt,1,1,1,0,lung
+RIM_STATIC,ER+ Breast,31,ON,dormant,0,0,0,0,
+RIM_STATIC,ER+ Breast,31,ON,overt,1,1,1,0,lung
+BASE,Melanoma,25,OFF,dormant,3,2,2,1,lung|skin
+BASE,Melanoma,25,OFF,overt,1,1,1,0,skin
+SSTAR,Melanoma,25,OFF,dormant,2,2,1,0,brain|skin
+SSTAR,Melanoma,25,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,25,OFF,dormant,2,2,1,0,brain|skin
+RIM_STATIC,Melanoma,25,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,25,OFF,dormant,2,2,1,0,brain|skin
+LATE_60,Melanoma,25,OFF,overt,0,0,0,0,
+BASE,Melanoma,25,ON,dormant,7,6,2,1,brain|liver|lung|skin
+BASE,Melanoma,25,ON,overt,0,0,0,0,
+SSTAR,Melanoma,25,ON,dormant,2,2,1,0,liver|skin
+SSTAR,Melanoma,25,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,25,ON,dormant,2,2,1,0,liver|skin
+RIM_STATIC,Melanoma,25,ON,overt,0,0,0,0,
+LATE_60,Melanoma,25,ON,dormant,2,2,1,0,liver|skin
+LATE_60,Melanoma,25,ON,overt,0,0,0,0,
+BASE,Melanoma,26,OFF,dormant,1,1,1,0,lung
+BASE,Melanoma,26,OFF,overt,0,0,0,0,
+SSTAR,Melanoma,26,OFF,dormant,1,1,1,0,lung
+SSTAR,Melanoma,26,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,26,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Melanoma,26,OFF,overt,0,0,0,0,
+STUCK,Melanoma,26,OFF,dormant,1,1,1,0,lung
+STUCK,Melanoma,26,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,26,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,Melanoma,26,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,26,OFF,dormant,1,1,1,0,lung
+LATE_60,Melanoma,26,OFF,overt,0,0,0,0,
+BASE,Melanoma,26,ON,dormant,1,1,1,0,lung
+BASE,Melanoma,26,ON,overt,0,0,0,0,
+SSTAR,Melanoma,26,ON,dormant,1,1,1,0,lung
+SSTAR,Melanoma,26,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,26,ON,dormant,1,1,1,0,lung
+RIM_STATIC,Melanoma,26,ON,overt,0,0,0,0,
+STUCK,Melanoma,26,ON,dormant,1,1,1,0,lung
+STUCK,Melanoma,26,ON,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,26,ON,dormant,1,1,1,0,lung
+SSTAR_STUCK,Melanoma,26,ON,overt,0,0,0,0,
+LATE_60,Melanoma,26,ON,dormant,1,1,1,0,lung
+LATE_60,Melanoma,26,ON,overt,0,0,0,0,
+BASE,Melanoma,27,OFF,dormant,1,1,1,0,skin
+BASE,Melanoma,27,OFF,overt,0,0,0,0,
+BASE,Melanoma,27,ON,dormant,1,1,1,0,brain
+BASE,Melanoma,27,ON,overt,0,0,0,0,
+SSTAR,Melanoma,27,ON,dormant,1,1,1,0,brain
+SSTAR,Melanoma,27,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,27,ON,dormant,1,1,1,0,brain
+RIM_STATIC,Melanoma,27,ON,overt,0,0,0,0,
+LATE_60,Melanoma,27,ON,dormant,1,1,1,0,brain
+LATE_60,Melanoma,27,ON,overt,0,0,0,0,
+BASE,Lung,28,OFF,dormant,7,4,3,2,brain|liver|lung
+BASE,Lung,28,OFF,overt,23,6,11,4,bone|brain|liver|lung
+SSTAR,Lung,28,OFF,dormant,8,3,4,3,brain|lung
+SSTAR,Lung,28,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,28,OFF,dormant,11,2,6,2,brain|lung
+RIM_STATIC,Lung,28,OFF,overt,10,5,4,3,bone|brain|liver|lung
+STUCK,Lung,28,OFF,dormant,0,0,0,0,
+STUCK,Lung,28,OFF,overt,1,1,1,0,brain
+SSTAR_STUCK,Lung,28,OFF,dormant,1,1,1,0,brain
+SSTAR_STUCK,Lung,28,OFF,overt,0,0,0,0,
+LATE_60,Lung,28,OFF,dormant,10,3,5,2,brain|lung
+LATE_60,Lung,28,OFF,overt,3,2,2,1,bone|lung
+BASE,Lung,28,ON,dormant,3,2,2,1,brain
+BASE,Lung,28,ON,overt,11,5,5,2,brain|liver|lung
+SSTAR,Lung,28,ON,dormant,6,3,3,2,brain|lung
+SSTAR,Lung,28,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,28,ON,dormant,4,3,2,1,bone|brain|lung
+RIM_STATIC,Lung,28,ON,overt,4,4,1,0,brain|liver|lung
+STUCK,Lung,28,ON,dormant,2,2,1,0,brain|liver
+STUCK,Lung,28,ON,overt,0,0,0,0,
+SSTAR_STUCK,Lung,28,ON,dormant,2,2,1,0,brain|liver
+SSTAR_STUCK,Lung,28,ON,overt,0,0,0,0,
+LATE_60,Lung,28,ON,dormant,6,3,3,2,brain|lung
+LATE_60,Lung,28,ON,overt,0,0,0,0,
+BASE,Prostate,30,OFF,dormant,1,1,1,0,liver
+BASE,Prostate,30,OFF,overt,0,0,0,0,
+SSTAR,Prostate,30,OFF,dormant,1,1,1,0,liver
+SSTAR,Prostate,30,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,30,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Prostate,30,OFF,overt,0,0,0,0,
+LATE_60,Prostate,30,OFF,dormant,1,1,1,0,liver
+LATE_60,Prostate,30,OFF,overt,0,0,0,0,
+BASE,Prostate,30,ON,dormant,1,1,1,0,liver
+BASE,Prostate,30,ON,overt,0,0,0,0,
+SSTAR,Prostate,30,ON,dormant,1,1,1,0,liver
+SSTAR,Prostate,30,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,30,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Prostate,30,ON,overt,0,0,0,0,
+LATE_60,Prostate,30,ON,dormant,1,1,1,0,liver
+LATE_60,Prostate,30,ON,overt,0,0,0,0,
+BASE,Prostate,32,OFF,dormant,5,4,2,1,bone|liver|lung
+BASE,Prostate,32,OFF,overt,0,0,0,0,
+SSTAR,Prostate,32,OFF,dormant,5,4,2,1,bone|liver|lung
+SSTAR,Prostate,32,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,32,OFF,dormant,5,4,2,1,bone|liver|lung
+RIM_STATIC,Prostate,32,OFF,overt,0,0,0,0,
+LATE_60,Prostate,32,OFF,dormant,5,4,2,1,bone|liver|lung
+LATE_60,Prostate,32,OFF,overt,0,0,0,0,
+BASE,Prostate,32,ON,dormant,5,4,2,1,bone|liver|lung
+BASE,Prostate,32,ON,overt,0,0,0,0,
+SSTAR,Prostate,32,ON,dormant,5,4,2,1,bone|liver|lung
+SSTAR,Prostate,32,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,32,ON,dormant,5,4,2,1,bone|liver|lung
+RIM_STATIC,Prostate,32,ON,overt,0,0,0,0,
+LATE_60,Prostate,32,ON,dormant,5,4,2,1,bone|liver|lung
+LATE_60,Prostate,32,ON,overt,0,0,0,0,
+BASE,Colorectal,25,OFF,dormant,8,7,2,1,bone|liver|lung|peritoneum
+BASE,Colorectal,25,OFF,overt,30,7,16,4,liver|lung|peritoneum
+SSTAR,Colorectal,25,OFF,dormant,12,6,6,2,liver|peritoneum
+SSTAR,Colorectal,25,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,25,OFF,dormant,8,8,1,0,liver|lung|peritoneum
+RIM_STATIC,Colorectal,25,OFF,overt,9,6,3,2,liver|lung|peritoneum
+STUCK,Colorectal,25,OFF,dormant,0,0,0,0,
+STUCK,Colorectal,25,OFF,overt,1,1,1,0,liver
+SSTAR_STUCK,Colorectal,25,OFF,dormant,2,2,1,0,liver|peritoneum
+SSTAR_STUCK,Colorectal,25,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,25,OFF,dormant,13,8,3,3,liver|lung|peritoneum
+LATE_60,Colorectal,25,OFF,overt,3,2,2,1,liver|lung
+BASE,Colorectal,25,ON,dormant,3,3,1,0,liver|peritoneum
+BASE,Colorectal,25,ON,overt,12,6,6,2,liver|lung|peritoneum
+SSTAR,Colorectal,25,ON,dormant,5,4,2,1,liver|peritoneum
+SSTAR,Colorectal,25,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,25,ON,dormant,6,6,1,0,liver|peritoneum
+RIM_STATIC,Colorectal,25,ON,overt,1,1,1,0,liver
+LATE_60,Colorectal,25,ON,dormant,6,6,1,0,liver|peritoneum
+LATE_60,Colorectal,25,ON,overt,1,1,1,0,liver
+BASE,Colorectal,27,OFF,dormant,2,1,2,1,liver
+BASE,Colorectal,27,OFF,overt,3,2,2,1,lung|peritoneum
+SSTAR,Colorectal,27,OFF,dormant,3,3,1,0,liver|lung
+SSTAR,Colorectal,27,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,27,OFF,dormant,3,3,1,0,liver|lung
+RIM_STATIC,Colorectal,27,OFF,overt,0,0,0,0,
+STUCK,Colorectal,27,OFF,dormant,1,1,1,0,lung
+STUCK,Colorectal,27,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,27,OFF,dormant,3,3,1,0,liver|lung
+LATE_60,Colorectal,27,OFF,overt,0,0,0,0,
+BASE,Colorectal,27,ON,dormant,2,1,2,1,liver
+BASE,Colorectal,27,ON,overt,1,1,1,0,lung
+RIM_STATIC,Colorectal,27,ON,dormant,3,2,2,1,liver|lung
+RIM_STATIC,Colorectal,27,ON,overt,1,1,1,0,peritoneum
+BASE,Colorectal,28,OFF,dormant,1,1,1,0,peritoneum
+BASE,Colorectal,28,OFF,overt,1,1,1,0,liver
+SSTAR,Colorectal,28,OFF,dormant,2,1,2,1,liver
+SSTAR,Colorectal,28,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,28,OFF,dormant,1,1,1,0,peritoneum
+RIM_STATIC,Colorectal,28,OFF,overt,1,1,1,0,liver
+STUCK,Colorectal,28,OFF,dormant,1,1,1,0,liver
+STUCK,Colorectal,28,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,28,OFF,dormant,1,1,1,0,liver
+SSTAR_STUCK,Colorectal,28,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,28,OFF,dormant,1,1,1,0,peritoneum
+LATE_60,Colorectal,28,OFF,overt,1,1,1,0,liver
+BASE,Colorectal,28,ON,dormant,2,2,1,0,liver|peritoneum
+BASE,Colorectal,28,ON,overt,1,1,1,0,liver
+SSTAR,Colorectal,28,ON,dormant,2,1,2,1,liver
+SSTAR,Colorectal,28,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,28,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,28,ON,overt,1,1,1,0,liver
+LATE_60,Colorectal,28,ON,dormant,1,1,1,0,liver
+LATE_60,Colorectal,28,ON,overt,1,1,1,0,liver
+BASE,Colorectal,29,OFF,dormant,0,0,0,0,
+BASE,Colorectal,29,OFF,overt,3,3,1,0,liver|lung
+SSTAR,Colorectal,29,OFF,dormant,1,1,1,0,lung
+SSTAR,Colorectal,29,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,29,OFF,dormant,0,0,0,0,
+RIM_STATIC,Colorectal,29,OFF,overt,3,3,1,0,liver|lung
+LATE_60,Colorectal,29,OFF,dormant,1,1,1,0,lung
+LATE_60,Colorectal,29,OFF,overt,0,0,0,0,
+SSTAR,Colorectal,29,ON,dormant,1,1,1,0,liver
+SSTAR,Colorectal,29,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,29,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,29,ON,overt,0,0,0,0,
+LATE_60,Colorectal,29,ON,dormant,1,1,1,0,liver
+LATE_60,Colorectal,29,ON,overt,0,0,0,0,
+BASE,Lung,30,ON,dormant,0,0,0,0,
+BASE,Lung,30,ON,overt,1,1,1,0,brain
+BASE,Lung,34,OFF,dormant,0,0,0,0,
+BASE,Lung,34,OFF,overt,1,1,1,0,lung
+SSTAR,Lung,34,OFF,dormant,1,1,1,0,lung
+SSTAR,Lung,34,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,34,OFF,dormant,0,0,0,0,
+RIM_STATIC,Lung,34,OFF,overt,1,1,1,0,lung
+LATE_60,Lung,34,OFF,dormant,1,1,1,0,lung
+LATE_60,Lung,34,OFF,overt,0,0,0,0,
+BASE,Melanoma,30,OFF,dormant,14,10,2,4,brain|liver|lung|skin
+BASE,Melanoma,30,OFF,overt,9,6,3,2,liver|lung|skin
+SSTAR,Melanoma,30,OFF,dormant,8,4,3,2,brain|liver|lung|skin
+SSTAR,Melanoma,30,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,30,OFF,dormant,6,3,3,2,brain|liver|lung
+RIM_STATIC,Melanoma,30,OFF,overt,2,2,1,0,liver|skin
+STUCK,Melanoma,30,OFF,dormant,5,4,2,1,brain|liver|lung|skin
+STUCK,Melanoma,30,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,30,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,Melanoma,30,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,30,OFF,dormant,8,4,3,2,brain|liver|lung|skin
+LATE_60,Melanoma,30,OFF,overt,0,0,0,0,
+BASE,Melanoma,30,ON,dormant,14,9,4,3,brain|liver|lung|skin
+BASE,Melanoma,30,ON,overt,6,5,2,1,brain|liver|lung
+SSTAR,Melanoma,30,ON,dormant,6,4,3,1,brain|lung|skin
+SSTAR,Melanoma,30,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,30,ON,dormant,7,5,3,1,brain|liver|lung|skin
+RIM_STATIC,Melanoma,30,ON,overt,1,1,1,0,liver
+STUCK,Melanoma,30,ON,dormant,3,3,1,0,brain|skin
+STUCK,Melanoma,30,ON,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,30,ON,dormant,1,1,1,0,lung
+SSTAR_STUCK,Melanoma,30,ON,overt,0,0,0,0,
+LATE_60,Melanoma,30,ON,dormant,6,4,3,1,brain|lung|skin
+LATE_60,Melanoma,30,ON,overt,0,0,0,0,
+BASE,Melanoma,31,OFF,dormant,0,0,0,0,
+BASE,Melanoma,31,OFF,overt,1,1,1,0,liver
+SSTAR,Melanoma,31,OFF,dormant,1,1,1,0,liver
+SSTAR,Melanoma,31,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,31,OFF,dormant,1,1,1,0,skin
+RIM_STATIC,Melanoma,31,OFF,overt,1,1,1,0,liver
+LATE_60,Melanoma,31,OFF,dormant,1,1,1,0,liver
+LATE_60,Melanoma,31,OFF,overt,0,0,0,0,
+BASE,Melanoma,31,ON,dormant,0,0,0,0,
+BASE,Melanoma,31,ON,overt,1,1,1,0,liver
+SSTAR,Melanoma,31,ON,dormant,1,1,1,0,liver
+SSTAR,Melanoma,31,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,31,ON,dormant,0,0,0,0,
+RIM_STATIC,Melanoma,31,ON,overt,1,1,1,0,liver
+LATE_60,Melanoma,31,ON,dormant,1,1,1,0,liver
+LATE_60,Melanoma,31,ON,overt,0,0,0,0,
+SSTAR,Melanoma,33,OFF,dormant,1,1,1,0,lung
+SSTAR,Melanoma,33,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,33,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Melanoma,33,OFF,overt,1,1,1,0,brain
+LATE_60,Melanoma,33,OFF,dormant,1,1,1,0,lung
+LATE_60,Melanoma,33,OFF,overt,0,0,0,0,
+BASE,Melanoma,37,OFF,dormant,2,2,1,0,brain
+BASE,Melanoma,37,OFF,overt,1,1,1,0,lung
+SSTAR,Melanoma,37,OFF,dormant,3,3,1,0,brain|lung|skin
+SSTAR,Melanoma,37,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,37,OFF,dormant,3,3,1,0,brain|lung|skin
+RIM_STATIC,Melanoma,37,OFF,overt,0,0,0,0,
+STUCK,Melanoma,37,OFF,dormant,1,1,1,0,lung
+STUCK,Melanoma,37,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,37,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,Melanoma,37,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,37,OFF,dormant,3,3,1,0,brain|lung|skin
+LATE_60,Melanoma,37,OFF,overt,0,0,0,0,
+BASE,Melanoma,37,ON,dormant,2,2,1,0,brain|liver
+BASE,Melanoma,37,ON,overt,0,0,0,0,
+BASE,Melanoma,39,OFF,dormant,2,2,1,0,brain|skin
+BASE,Melanoma,39,OFF,overt,2,2,1,0,lung|skin
+BASE,Melanoma,39,ON,dormant,1,1,1,0,skin
+BASE,Melanoma,39,ON,overt,1,1,1,0,skin
+SSTAR,Melanoma,39,ON,dormant,1,1,1,0,skin
+SSTAR,Melanoma,39,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,39,ON,dormant,2,2,1,0,skin
+RIM_STATIC,Melanoma,39,ON,overt,1,1,1,0,skin
+LATE_60,Melanoma,39,ON,dormant,2,2,1,0,skin
+LATE_60,Melanoma,39,ON,overt,1,1,1,0,skin
+BASE,Colorectal,31,OFF,dormant,5,5,1,0,liver|lung|peritoneum
+BASE,Colorectal,31,OFF,overt,18,5,11,3,liver|lung|peritoneum
+SSTAR,Colorectal,31,OFF,dormant,3,2,2,1,liver|lung
+SSTAR,Colorectal,31,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,31,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,31,OFF,overt,2,2,1,0,liver|lung
+LATE_60,Colorectal,31,OFF,dormant,3,2,2,1,liver|lung
+LATE_60,Colorectal,31,OFF,overt,0,0,0,0,
+BASE,Colorectal,31,ON,dormant,2,2,1,0,liver
+BASE,Colorectal,31,ON,overt,2,1,2,1,liver
+SSTAR,Colorectal,31,ON,dormant,2,2,1,0,liver|peritoneum
+SSTAR,Colorectal,31,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,31,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,31,ON,overt,2,2,1,0,liver
+LATE_60,Colorectal,31,ON,dormant,1,1,1,0,liver
+LATE_60,Colorectal,31,ON,overt,1,1,1,0,liver
+BASE,Colorectal,34,OFF,dormant,0,0,0,0,
+BASE,Colorectal,34,OFF,overt,2,2,1,0,liver|lung
+SSTAR,Colorectal,34,OFF,dormant,2,2,1,0,liver|lung
+SSTAR,Colorectal,34,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,34,OFF,dormant,0,0,0,0,
+RIM_STATIC,Colorectal,34,OFF,overt,2,2,1,0,liver|lung
+STUCK,Colorectal,34,OFF,dormant,0,0,0,0,
+STUCK,Colorectal,34,OFF,overt,1,1,1,0,liver
+LATE_60,Colorectal,34,OFF,dormant,0,0,0,0,
+LATE_60,Colorectal,34,OFF,overt,2,2,1,0,liver|lung
+BASE,Colorectal,34,ON,dormant,1,1,1,0,bone
+BASE,Colorectal,34,ON,overt,1,1,1,0,lung
+SSTAR,Colorectal,34,ON,dormant,1,1,1,0,liver
+SSTAR,Colorectal,34,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,34,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,34,ON,overt,0,0,0,0,
+LATE_60,Colorectal,34,ON,dormant,1,1,1,0,liver
+LATE_60,Colorectal,34,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,35,OFF,dormant,1,1,1,0,liver
+SSTAR,ER+ Breast,35,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,35,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,ER+ Breast,35,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,35,OFF,dormant,1,1,1,0,liver
+LATE_60,ER+ Breast,35,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,35,ON,dormant,1,1,1,0,lung
+SSTAR,ER+ Breast,35,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,35,ON,dormant,1,1,1,0,lung
+RIM_STATIC,ER+ Breast,35,ON,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,35,ON,dormant,1,1,1,0,brain
+SSTAR_STUCK,ER+ Breast,35,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,35,ON,dormant,1,1,1,0,lung
+LATE_60,ER+ Breast,35,ON,overt,0,0,0,0,
+SSTAR,Prostate,39,OFF,dormant,1,1,1,0,lymph
+SSTAR,Prostate,39,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,39,OFF,dormant,1,1,1,0,lymph
+RIM_STATIC,Prostate,39,OFF,overt,0,0,0,0,
+LATE_60,Prostate,39,OFF,dormant,1,1,1,0,lymph
+LATE_60,Prostate,39,OFF,overt,0,0,0,0,
+BASE,Lung,35,OFF,dormant,1,1,1,0,lung
+BASE,Lung,35,OFF,overt,11,6,5,2,bone|brain|liver|lung
+SSTAR,Lung,35,OFF,dormant,4,4,1,0,bone|brain|lung
+SSTAR,Lung,35,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,35,OFF,dormant,3,2,2,1,lung
+RIM_STATIC,Lung,35,OFF,overt,3,3,1,0,bone|brain|liver
+LATE_60,Lung,35,OFF,dormant,5,3,2,2,brain|lung
+LATE_60,Lung,35,OFF,overt,2,2,1,0,bone|liver
+BASE,Lung,35,ON,dormant,1,1,1,0,lung
+BASE,Lung,35,ON,overt,1,1,1,0,lung
+SSTAR,Lung,35,ON,dormant,1,1,1,0,lung
+SSTAR,Lung,35,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,35,ON,dormant,0,0,0,0,
+RIM_STATIC,Lung,35,ON,overt,1,1,1,0,lung
+STUCK,Lung,35,ON,dormant,1,1,1,0,lung
+STUCK,Lung,35,ON,overt,0,0,0,0,
+LATE_60,Lung,35,ON,dormant,0,0,0,0,
+LATE_60,Lung,35,ON,overt,1,1,1,0,lung
+BASE,Lung,36,OFF,dormant,3,3,1,0,brain|liver|lung
+BASE,Lung,36,OFF,overt,1,1,1,0,liver
+SSTAR,Lung,36,OFF,dormant,2,2,1,0,brain|liver
+SSTAR,Lung,36,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,36,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Lung,36,OFF,overt,1,1,1,0,liver
+LATE_60,Lung,36,OFF,dormant,2,2,1,0,brain|liver
+LATE_60,Lung,36,OFF,overt,0,0,0,0,
+SSTAR,Lung,37,OFF,dormant,1,1,1,0,brain
+SSTAR,Lung,37,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,37,OFF,dormant,1,1,1,0,brain
+RIM_STATIC,Lung,37,OFF,overt,0,0,0,0,
+LATE_60,Lung,37,OFF,dormant,1,1,1,0,brain
+LATE_60,Lung,37,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,37,ON,dormant,1,1,1,0,lung
+RIM_STATIC,Lung,37,ON,overt,2,1,2,1,brain
+LATE_60,Lung,37,ON,dormant,1,1,1,0,lung
+LATE_60,Lung,37,ON,overt,1,1,1,0,brain
+BASE,Lung,39,OFF,dormant,0,0,0,0,
+BASE,Lung,39,OFF,overt,3,3,1,0,liver|lung
+RIM_STATIC,Lung,39,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Lung,39,OFF,overt,2,2,1,0,brain|liver
+LATE_60,Lung,39,OFF,dormant,2,2,1,0,brain|lung
+LATE_60,Lung,39,OFF,overt,1,1,1,0,liver
+BASE,ER+ Breast,41,OFF,dormant,2,2,1,0,brain|liver
+BASE,ER+ Breast,41,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,41,OFF,dormant,1,1,1,0,brain
+SSTAR,ER+ Breast,41,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,41,OFF,dormant,1,1,1,0,brain
+RIM_STATIC,ER+ Breast,41,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,41,OFF,dormant,1,1,1,0,brain
+LATE_60,ER+ Breast,41,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,41,ON,dormant,2,2,1,0,brain|liver
+BASE,ER+ Breast,41,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,41,ON,dormant,1,1,1,0,brain
+SSTAR,ER+ Breast,41,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,41,ON,dormant,1,1,1,0,brain
+RIM_STATIC,ER+ Breast,41,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,41,ON,dormant,1,1,1,0,brain
+LATE_60,ER+ Breast,41,ON,overt,0,0,0,0,
+BASE,ER+ Breast,42,OFF,dormant,0,0,0,0,
+BASE,ER+ Breast,42,OFF,overt,1,1,1,0,liver
+SSTAR,ER+ Breast,42,OFF,dormant,1,1,1,0,liver
+SSTAR,ER+ Breast,42,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,42,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,ER+ Breast,42,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,42,OFF,dormant,1,1,1,0,liver
+LATE_60,ER+ Breast,42,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,43,OFF,dormant,1,1,1,0,liver
+SSTAR,ER+ Breast,43,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,43,OFF,dormant,2,1,2,1,liver
+RIM_STATIC,ER+ Breast,43,OFF,overt,1,1,1,0,liver
+LATE_60,ER+ Breast,43,OFF,dormant,2,1,2,1,liver
+LATE_60,ER+ Breast,43,OFF,overt,1,1,1,0,liver
+SSTAR,ER+ Breast,43,ON,dormant,1,1,1,0,brain
+SSTAR,ER+ Breast,43,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,43,ON,dormant,1,1,1,0,brain
+RIM_STATIC,ER+ Breast,43,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,43,ON,dormant,1,1,1,0,brain
+LATE_60,ER+ Breast,43,ON,overt,0,0,0,0,
+BASE,Colorectal,41,OFF,dormant,1,1,1,0,liver
+BASE,Colorectal,41,OFF,overt,0,0,0,0,
+SSTAR,Colorectal,41,OFF,dormant,1,1,1,0,liver
+SSTAR,Colorectal,41,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,41,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,41,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,41,OFF,dormant,1,1,1,0,liver
+LATE_60,Colorectal,41,OFF,overt,0,0,0,0,
+BASE,Colorectal,42,OFF,dormant,2,2,1,0,peritoneum
+BASE,Colorectal,42,OFF,overt,0,0,0,0,
+SSTAR,Colorectal,42,OFF,dormant,2,2,1,0,liver|peritoneum
+SSTAR,Colorectal,42,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,42,OFF,dormant,1,1,1,0,peritoneum
+RIM_STATIC,Colorectal,42,OFF,overt,2,2,1,0,bone|liver
+STUCK,Colorectal,42,OFF,dormant,1,1,1,0,peritoneum
+STUCK,Colorectal,42,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,42,OFF,dormant,1,1,1,0,peritoneum
+SSTAR_STUCK,Colorectal,42,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,42,OFF,dormant,2,2,1,0,liver|peritoneum
+LATE_60,Colorectal,42,OFF,overt,0,0,0,0,
+BASE,Colorectal,42,ON,dormant,1,1,1,0,peritoneum
+BASE,Colorectal,42,ON,overt,0,0,0,0,
+SSTAR,Colorectal,42,ON,dormant,1,1,1,0,liver
+SSTAR,Colorectal,42,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,42,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Colorectal,42,ON,overt,1,1,1,0,liver
+STUCK,Colorectal,42,ON,dormant,1,1,1,0,peritoneum
+STUCK,Colorectal,42,ON,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,42,ON,dormant,1,1,1,0,peritoneum
+SSTAR_STUCK,Colorectal,42,ON,overt,0,0,0,0,
+LATE_60,Colorectal,42,ON,dormant,1,1,1,0,liver
+LATE_60,Colorectal,42,ON,overt,0,0,0,0,
+BASE,Colorectal,43,OFF,dormant,0,0,0,0,
+BASE,Colorectal,43,OFF,overt,1,1,1,0,bone
+SSTAR,Colorectal,43,OFF,dormant,1,1,1,0,liver
+SSTAR,Colorectal,43,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,43,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,43,OFF,overt,1,1,1,0,liver
+LATE_60,Colorectal,43,OFF,dormant,1,1,1,0,liver
+LATE_60,Colorectal,43,OFF,overt,0,0,0,0,
+BASE,Colorectal,43,ON,dormant,0,0,0,0,
+BASE,Colorectal,43,ON,overt,1,1,1,0,bone
+SSTAR,Colorectal,43,ON,dormant,1,1,1,0,liver
+SSTAR,Colorectal,43,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,43,ON,dormant,0,0,0,0,
+RIM_STATIC,Colorectal,43,ON,overt,1,1,1,0,liver
+LATE_60,Colorectal,43,ON,dormant,1,1,1,0,liver
+LATE_60,Colorectal,43,ON,overt,0,0,0,0,
+BASE,Colorectal,44,OFF,dormant,0,0,0,0,
+BASE,Colorectal,44,OFF,overt,1,1,1,0,liver
+SSTAR,Colorectal,44,OFF,dormant,1,1,1,0,peritoneum
+SSTAR,Colorectal,44,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,44,OFF,dormant,1,1,1,0,peritoneum
+RIM_STATIC,Colorectal,44,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,44,OFF,dormant,1,1,1,0,peritoneum
+LATE_60,Colorectal,44,OFF,overt,0,0,0,0,
+SSTAR,Colorectal,44,ON,dormant,1,1,1,0,peritoneum
+SSTAR,Colorectal,44,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,44,ON,dormant,1,1,1,0,peritoneum
+RIM_STATIC,Colorectal,44,ON,overt,0,0,0,0,
+LATE_60,Colorectal,44,ON,dormant,1,1,1,0,peritoneum
+LATE_60,Colorectal,44,ON,overt,0,0,0,0,
+BASE,Prostate,48,ON,dormant,1,1,1,0,bone
+BASE,Prostate,48,ON,overt,0,0,0,0,
+BASE,Prostate,49,OFF,dormant,1,1,1,0,bone
+BASE,Prostate,49,OFF,overt,0,0,0,0,
+SSTAR,Prostate,49,OFF,dormant,2,1,2,1,bone
+SSTAR,Prostate,49,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,49,OFF,dormant,2,1,2,1,bone
+RIM_STATIC,Prostate,49,OFF,overt,0,0,0,0,
+LATE_60,Prostate,49,OFF,dormant,2,1,2,1,bone
+LATE_60,Prostate,49,OFF,overt,0,0,0,0,
+BASE,Prostate,49,ON,dormant,2,2,1,0,bone|lung
+BASE,Prostate,49,ON,overt,0,0,0,0,
+SSTAR,Prostate,49,ON,dormant,3,2,2,1,bone|liver
+SSTAR,Prostate,49,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,49,ON,dormant,3,2,2,1,bone|liver
+RIM_STATIC,Prostate,49,ON,overt,0,0,0,0,
+LATE_60,Prostate,49,ON,dormant,3,2,2,1,bone|liver
+LATE_60,Prostate,49,ON,overt,0,0,0,0,
+BASE,Melanoma,43,OFF,dormant,2,2,1,0,lung|skin
+BASE,Melanoma,43,OFF,overt,2,2,1,0,brain|lung
+SSTAR,Melanoma,43,OFF,dormant,4,2,3,1,brain|lung
+SSTAR,Melanoma,43,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,43,OFF,dormant,2,2,1,0,brain|lung
+RIM_STATIC,Melanoma,43,OFF,overt,1,1,1,0,lung
+STUCK,Melanoma,43,OFF,dormant,1,1,1,0,brain
+STUCK,Melanoma,43,OFF,overt,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,43,OFF,dormant,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,43,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,43,OFF,dormant,4,2,3,1,brain|lung
+LATE_60,Melanoma,43,OFF,overt,0,0,0,0,
+BASE,Melanoma,43,ON,dormant,2,1,2,1,skin
+BASE,Melanoma,43,ON,overt,1,1,1,0,brain
+SSTAR,Melanoma,43,ON,dormant,2,2,1,0,brain|lung
+SSTAR,Melanoma,43,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,43,ON,dormant,2,2,1,0,brain|lung
+RIM_STATIC,Melanoma,43,ON,overt,0,0,0,0,
+STUCK,Melanoma,43,ON,dormant,1,1,1,0,brain
+STUCK,Melanoma,43,ON,overt,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,43,ON,dormant,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,43,ON,overt,0,0,0,0,
+LATE_60,Melanoma,43,ON,dormant,2,2,1,0,brain|lung
+LATE_60,Melanoma,43,ON,overt,0,0,0,0,
+SSTAR,Melanoma,44,OFF,dormant,1,1,1,0,lung
+SSTAR,Melanoma,44,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,44,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Melanoma,44,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,44,OFF,dormant,1,1,1,0,lung
+LATE_60,Melanoma,44,OFF,overt,0,0,0,0,
+BASE,Lung,40,OFF,dormant,2,2,1,0,bone|lung
+BASE,Lung,40,OFF,overt,6,5,2,1,bone|liver|lung
+SSTAR,Lung,40,OFF,dormant,5,5,1,0,bone|liver|lung
+SSTAR,Lung,40,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,40,OFF,dormant,3,3,1,0,bone|liver|lung
+RIM_STATIC,Lung,40,OFF,overt,3,3,1,0,bone|brain|liver
+STUCK,Lung,40,OFF,dormant,0,0,0,0,
+STUCK,Lung,40,OFF,overt,1,1,1,0,bone
+LATE_60,Lung,40,OFF,dormant,5,5,1,0,bone|brain|liver|lung
+LATE_60,Lung,40,OFF,overt,1,1,1,0,liver
+BASE,Lung,40,ON,dormant,1,1,1,0,lung
+BASE,Lung,40,ON,overt,2,2,1,0,bone|liver
+SSTAR,Lung,40,ON,dormant,1,1,1,0,bone
+SSTAR,Lung,40,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,40,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Lung,40,ON,overt,1,1,1,0,bone
+LATE_60,Lung,40,ON,dormant,1,1,1,0,bone
+LATE_60,Lung,40,ON,overt,0,0,0,0,
+BASE,Lung,41,OFF,dormant,1,1,1,0,brain
+BASE,Lung,41,OFF,overt,0,0,0,0,
+BASE,Lung,41,ON,dormant,1,1,1,0,brain
+BASE,Lung,41,ON,overt,0,0,0,0,
+BASE,Lung,42,OFF,dormant,12,7,3,4,bone|brain|liver|lung
+BASE,Lung,42,OFF,overt,53,8,20,7,bone|brain|liver|lung
+SSTAR,Lung,42,OFF,dormant,14,6,4,4,bone|brain|liver|lung
+SSTAR,Lung,42,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,42,OFF,dormant,13,7,5,3,bone|brain|liver|lung
+RIM_STATIC,Lung,42,OFF,overt,9,6,3,2,bone|brain|liver|lung
+STUCK,Lung,42,OFF,dormant,0,0,0,0,
+STUCK,Lung,42,OFF,overt,1,1,1,0,brain
+SSTAR_STUCK,Lung,42,OFF,dormant,3,2,2,1,brain|lung
+SSTAR_STUCK,Lung,42,OFF,overt,0,0,0,0,
+LATE_60,Lung,42,OFF,dormant,17,7,5,5,bone|brain|liver|lung
+LATE_60,Lung,42,OFF,overt,2,2,1,0,bone
+BASE,Lung,42,ON,dormant,5,5,1,0,bone|brain|liver|lung
+BASE,Lung,42,ON,overt,3,3,1,0,bone|liver
+SSTAR,Lung,42,ON,dormant,5,5,1,0,bone|brain|liver|lung
+SSTAR,Lung,42,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,42,ON,dormant,4,4,1,0,bone|brain|liver|lung
+RIM_STATIC,Lung,42,ON,overt,2,2,1,0,bone|brain
+STUCK,Lung,42,ON,dormant,1,1,1,0,brain
+STUCK,Lung,42,ON,overt,0,0,0,0,
+SSTAR_STUCK,Lung,42,ON,dormant,1,1,1,0,brain
+SSTAR_STUCK,Lung,42,ON,overt,0,0,0,0,
+LATE_60,Lung,42,ON,dormant,5,5,1,0,bone|brain|liver|lung
+LATE_60,Lung,42,ON,overt,0,0,0,0,
+BASE,Lung,44,OFF,dormant,3,3,1,0,brain|liver
+BASE,Lung,44,OFF,overt,2,2,1,0,liver
+SSTAR,Lung,44,OFF,dormant,3,3,1,0,brain|liver
+SSTAR,Lung,44,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,44,OFF,dormant,3,3,1,0,brain|liver
+RIM_STATIC,Lung,44,OFF,overt,2,2,1,0,liver
+STUCK,Lung,44,OFF,dormant,0,0,0,0,
+STUCK,Lung,44,OFF,overt,2,2,1,0,bone|liver
+SSTAR_STUCK,Lung,44,OFF,dormant,1,1,1,0,brain
+SSTAR_STUCK,Lung,44,OFF,overt,0,0,0,0,
+LATE_60,Lung,44,OFF,dormant,3,3,1,0,brain|liver
+LATE_60,Lung,44,OFF,overt,0,0,0,0,
+BASE,Lung,44,ON,dormant,1,1,1,0,liver
+BASE,Lung,44,ON,overt,0,0,0,0,
+SSTAR,Lung,44,ON,dormant,1,1,1,0,liver
+SSTAR,Lung,44,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,44,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Lung,44,ON,overt,0,0,0,0,
+LATE_60,Lung,44,ON,dormant,1,1,1,0,liver
+LATE_60,Lung,44,ON,overt,0,0,0,0,
+BASE,Melanoma,48,OFF,dormant,1,1,1,0,skin
+BASE,Melanoma,48,OFF,overt,1,1,1,0,brain
+SSTAR,Melanoma,48,OFF,dormant,2,2,1,0,brain|liver
+SSTAR,Melanoma,48,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,48,OFF,dormant,1,1,1,0,skin
+RIM_STATIC,Melanoma,48,OFF,overt,1,1,1,0,brain
+STUCK,Melanoma,48,OFF,dormant,2,1,2,1,brain
+STUCK,Melanoma,48,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,48,OFF,dormant,2,1,2,1,brain
+SSTAR_STUCK,Melanoma,48,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,48,OFF,dormant,2,2,1,0,brain|liver
+LATE_60,Melanoma,48,OFF,overt,0,0,0,0,
+BASE,Melanoma,48,ON,dormant,1,1,1,0,lung
+BASE,Melanoma,48,ON,overt,0,0,0,0,
+SSTAR,Melanoma,48,ON,dormant,1,1,1,0,lung
+SSTAR,Melanoma,48,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,48,ON,dormant,1,1,1,0,lung
+RIM_STATIC,Melanoma,48,ON,overt,0,0,0,0,
+LATE_60,Melanoma,48,ON,dormant,1,1,1,0,lung
+LATE_60,Melanoma,48,ON,overt,0,0,0,0,
+BASE,ER+ Breast,50,OFF,dormant,1,1,1,0,lung
+BASE,ER+ Breast,50,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,50,OFF,dormant,1,1,1,0,lung
+SSTAR,ER+ Breast,50,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,50,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,ER+ Breast,50,OFF,overt,0,0,0,0,
+STUCK,ER+ Breast,50,OFF,dormant,1,1,1,0,lung
+STUCK,ER+ Breast,50,OFF,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,50,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,ER+ Breast,50,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,50,OFF,dormant,1,1,1,0,lung
+LATE_60,ER+ Breast,50,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,50,ON,dormant,1,1,1,0,lung
+BASE,ER+ Breast,50,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,50,ON,dormant,1,1,1,0,lung
+SSTAR,ER+ Breast,50,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,50,ON,dormant,1,1,1,0,lung
+RIM_STATIC,ER+ Breast,50,ON,overt,0,0,0,0,
+STUCK,ER+ Breast,50,ON,dormant,1,1,1,0,lung
+STUCK,ER+ Breast,50,ON,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,50,ON,dormant,1,1,1,0,lung
+SSTAR_STUCK,ER+ Breast,50,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,50,ON,dormant,1,1,1,0,lung
+LATE_60,ER+ Breast,50,ON,overt,0,0,0,0,
+BASE,ER+ Breast,51,OFF,dormant,4,4,1,0,bone|brain|liver
+BASE,ER+ Breast,51,OFF,overt,1,1,1,0,bone
+SSTAR,ER+ Breast,51,OFF,dormant,3,3,1,0,bone|brain|liver
+SSTAR,ER+ Breast,51,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,51,OFF,dormant,3,3,1,0,bone|brain|liver
+RIM_STATIC,ER+ Breast,51,OFF,overt,0,0,0,0,
+STUCK,ER+ Breast,51,OFF,dormant,0,0,0,0,
+STUCK,ER+ Breast,51,OFF,overt,1,1,1,0,bone
+LATE_60,ER+ Breast,51,OFF,dormant,3,3,1,0,bone|brain|liver
+LATE_60,ER+ Breast,51,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,51,ON,dormant,5,4,2,1,bone|brain|liver
+BASE,ER+ Breast,51,ON,overt,1,1,1,0,bone
+SSTAR,ER+ Breast,51,ON,dormant,3,2,2,1,bone|brain
+SSTAR,ER+ Breast,51,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,51,ON,dormant,3,2,2,1,bone|brain
+RIM_STATIC,ER+ Breast,51,ON,overt,0,0,0,0,
+STUCK,ER+ Breast,51,ON,dormant,0,0,0,0,
+STUCK,ER+ Breast,51,ON,overt,1,1,1,0,bone
+LATE_60,ER+ Breast,51,ON,dormant,3,2,2,1,bone|brain
+LATE_60,ER+ Breast,51,ON,overt,0,0,0,0,
+BASE,ER+ Breast,53,OFF,dormant,2,2,1,0,brain|lung
+BASE,ER+ Breast,53,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,53,OFF,dormant,1,1,1,0,lung
+SSTAR,ER+ Breast,53,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,53,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,ER+ Breast,53,OFF,overt,0,0,0,0,
+STUCK,ER+ Breast,53,OFF,dormant,1,1,1,0,brain
+STUCK,ER+ Breast,53,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,53,OFF,dormant,1,1,1,0,lung
+LATE_60,ER+ Breast,53,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,53,ON,dormant,1,1,1,0,lung
+BASE,ER+ Breast,53,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,53,ON,dormant,1,1,1,0,lung
+SSTAR,ER+ Breast,53,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,53,ON,dormant,1,1,1,0,lung
+RIM_STATIC,ER+ Breast,53,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,53,ON,dormant,1,1,1,0,lung
+LATE_60,ER+ Breast,53,ON,overt,0,0,0,0,
+BASE,Prostate,50,OFF,dormant,2,2,1,0,liver|lung
+BASE,Prostate,50,OFF,overt,0,0,0,0,
+STUCK,Prostate,50,OFF,dormant,2,2,1,0,liver|lung
+STUCK,Prostate,50,OFF,overt,0,0,0,0,
+BASE,Prostate,50,ON,dormant,2,2,1,0,liver|lung
+BASE,Prostate,50,ON,overt,0,0,0,0,
+STUCK,Prostate,50,ON,dormant,2,2,1,0,liver|lung
+STUCK,Prostate,50,ON,overt,0,0,0,0,
+BASE,Prostate,53,OFF,dormant,1,1,1,0,bone
+BASE,Prostate,53,OFF,overt,0,0,0,0,
+SSTAR,Prostate,53,OFF,dormant,2,2,1,0,bone|lymph
+SSTAR,Prostate,53,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,53,OFF,dormant,2,2,1,0,bone|lymph
+RIM_STATIC,Prostate,53,OFF,overt,0,0,0,0,
+LATE_60,Prostate,53,OFF,dormant,2,2,1,0,bone|lymph
+LATE_60,Prostate,53,OFF,overt,0,0,0,0,
+BASE,Prostate,53,ON,dormant,1,1,1,0,bone
+BASE,Prostate,53,ON,overt,0,0,0,0,
+SSTAR,Prostate,53,ON,dormant,1,1,1,0,bone
+SSTAR,Prostate,53,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,53,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,53,ON,overt,0,0,0,0,
+LATE_60,Prostate,53,ON,dormant,1,1,1,0,bone
+LATE_60,Prostate,53,ON,overt,0,0,0,0,
+BASE,Colorectal,45,OFF,dormant,1,1,1,0,liver
+BASE,Colorectal,45,OFF,overt,0,0,0,0,
+SSTAR,Colorectal,45,OFF,dormant,2,2,1,0,liver|lung
+SSTAR,Colorectal,45,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,45,OFF,dormant,2,2,1,0,liver|lung
+RIM_STATIC,Colorectal,45,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,45,OFF,dormant,2,2,1,0,liver|lung
+LATE_60,Colorectal,45,OFF,overt,0,0,0,0,
+BASE,Colorectal,45,ON,dormant,1,1,1,0,liver
+BASE,Colorectal,45,ON,overt,0,0,0,0,
+SSTAR,Colorectal,45,ON,dormant,2,2,1,0,liver|lung
+SSTAR,Colorectal,45,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,45,ON,dormant,2,2,1,0,liver|lung
+RIM_STATIC,Colorectal,45,ON,overt,0,0,0,0,
+LATE_60,Colorectal,45,ON,dormant,2,2,1,0,liver|lung
+LATE_60,Colorectal,45,ON,overt,0,0,0,0,
+BASE,Colorectal,47,OFF,dormant,3,3,1,0,peritoneum
+BASE,Colorectal,47,OFF,overt,0,0,0,0,
+SSTAR,Colorectal,47,OFF,dormant,3,3,1,0,peritoneum
+SSTAR,Colorectal,47,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,47,OFF,dormant,3,3,1,0,peritoneum
+RIM_STATIC,Colorectal,47,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,47,OFF,dormant,3,3,1,0,peritoneum
+LATE_60,Colorectal,47,OFF,overt,0,0,0,0,
+BASE,Colorectal,47,ON,dormant,2,2,1,0,liver|peritoneum
+BASE,Colorectal,47,ON,overt,0,0,0,0,
+SSTAR,Colorectal,47,ON,dormant,2,2,1,0,liver|peritoneum
+SSTAR,Colorectal,47,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,47,ON,dormant,2,2,1,0,liver|peritoneum
+RIM_STATIC,Colorectal,47,ON,overt,0,0,0,0,
+LATE_60,Colorectal,47,ON,dormant,2,2,1,0,liver|peritoneum
+LATE_60,Colorectal,47,ON,overt,0,0,0,0,
+BASE,Colorectal,48,OFF,dormant,16,11,3,4,bone|liver|lung|peritoneum
+BASE,Colorectal,48,OFF,overt,58,9,32,6,bone|liver|lung|peritoneum
+SSTAR,Colorectal,48,OFF,dormant,28,7,14,6,liver|lung|peritoneum
+SSTAR,Colorectal,48,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,48,OFF,dormant,24,10,11,5,bone|liver|lung|peritoneum
+RIM_STATIC,Colorectal,48,OFF,overt,16,5,11,2,liver|lung|peritoneum
+LATE_60,Colorectal,48,OFF,dormant,25,5,14,4,liver|lung|peritoneum
+LATE_60,Colorectal,48,OFF,overt,8,4,3,2,liver|lung|peritoneum
+BASE,Colorectal,48,ON,dormant,17,9,4,5,liver|lung|peritoneum
+BASE,Colorectal,48,ON,overt,12,5,4,4,liver|peritoneum
+SSTAR,Colorectal,48,ON,dormant,15,8,5,3,bone|liver|lung|peritoneum
+SSTAR,Colorectal,48,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,48,ON,dormant,16,9,6,2,bone|liver|lung|peritoneum
+RIM_STATIC,Colorectal,48,ON,overt,2,2,1,0,liver|peritoneum
+STUCK,Colorectal,48,ON,dormant,1,1,1,0,liver
+STUCK,Colorectal,48,ON,overt,0,0,0,0,
+LATE_60,Colorectal,48,ON,dormant,16,9,6,2,bone|liver|lung|peritoneum
+LATE_60,Colorectal,48,ON,overt,1,1,1,0,peritoneum
+BASE,Colorectal,49,OFF,dormant,1,1,1,0,liver
+BASE,Colorectal,49,OFF,overt,1,1,1,0,lung
+SSTAR,Colorectal,49,OFF,dormant,1,1,1,0,lung
+SSTAR,Colorectal,49,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,49,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Colorectal,49,OFF,overt,0,0,0,0,
+STUCK,Colorectal,49,OFF,dormant,1,1,1,0,lung
+STUCK,Colorectal,49,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,49,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,Colorectal,49,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,49,OFF,dormant,1,1,1,0,lung
+LATE_60,Colorectal,49,OFF,overt,0,0,0,0,
+BASE,Colorectal,49,ON,dormant,1,1,1,0,peritoneum
+BASE,Colorectal,49,ON,overt,0,0,0,0,
+SSTAR,Colorectal,49,ON,dormant,1,1,1,0,peritoneum
+SSTAR,Colorectal,49,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,49,ON,dormant,1,1,1,0,peritoneum
+RIM_STATIC,Colorectal,49,ON,overt,0,0,0,0,
+LATE_60,Colorectal,49,ON,dormant,1,1,1,0,peritoneum
+LATE_60,Colorectal,49,ON,overt,0,0,0,0,
+BASE,Lung,53,OFF,dormant,0,0,0,0,
+BASE,Lung,53,OFF,overt,3,2,2,1,bone|liver
+SSTAR,Lung,53,OFF,dormant,7,4,2,3,bone|brain|liver|lung
+SSTAR,Lung,53,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,53,OFF,dormant,6,4,2,2,bone|brain|liver|lung
+RIM_STATIC,Lung,53,OFF,overt,1,1,1,0,bone
+STUCK,Lung,53,OFF,dormant,0,0,0,0,
+STUCK,Lung,53,OFF,overt,1,1,1,0,lung
+SSTAR_STUCK,Lung,53,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,Lung,53,OFF,overt,0,0,0,0,
+LATE_60,Lung,53,OFF,dormant,7,4,2,3,bone|brain|liver|lung
+LATE_60,Lung,53,OFF,overt,0,0,0,0,
+BASE,Lung,53,ON,dormant,2,2,1,0,liver
+BASE,Lung,53,ON,overt,5,2,3,2,liver|lung
+SSTAR,Lung,53,ON,dormant,1,1,1,0,liver
+SSTAR,Lung,53,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,53,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Lung,53,ON,overt,2,2,1,0,liver
+LATE_60,Lung,53,ON,dormant,1,1,1,0,liver
+LATE_60,Lung,53,ON,overt,0,0,0,0,
+BASE,Melanoma,50,OFF,dormant,5,5,1,0,brain|liver|skin
+BASE,Melanoma,50,OFF,overt,2,2,1,0,skin
+SSTAR,Melanoma,50,OFF,dormant,8,6,3,1,liver|skin
+SSTAR,Melanoma,50,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,50,OFF,dormant,8,6,2,2,brain|liver|lung|skin
+RIM_STATIC,Melanoma,50,OFF,overt,2,2,1,0,liver|skin
+SSTAR_STUCK,Melanoma,50,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,Melanoma,50,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,50,OFF,dormant,9,6,3,2,brain|liver|skin
+LATE_60,Melanoma,50,OFF,overt,1,1,1,0,skin
+BASE,Melanoma,50,ON,dormant,5,3,3,1,brain|liver|skin
+BASE,Melanoma,50,ON,overt,0,0,0,0,
+SSTAR,Melanoma,50,ON,dormant,6,3,4,1,brain|liver|skin
+SSTAR,Melanoma,50,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,50,ON,dormant,4,3,2,1,brain|liver|skin
+RIM_STATIC,Melanoma,50,ON,overt,1,1,1,0,brain
+STUCK,Melanoma,50,ON,dormant,1,1,1,0,brain
+STUCK,Melanoma,50,ON,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,50,ON,dormant,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,50,ON,overt,0,0,0,0,
+LATE_60,Melanoma,50,ON,dormant,6,3,4,1,brain|liver|skin
+LATE_60,Melanoma,50,ON,overt,0,0,0,0,
+BASE,Melanoma,51,OFF,dormant,0,0,0,0,
+BASE,Melanoma,51,OFF,overt,1,1,1,0,brain
+BASE,Melanoma,51,ON,dormant,2,2,1,0,lung|skin
+BASE,Melanoma,51,ON,overt,0,0,0,0,
+SSTAR,Melanoma,51,ON,dormant,3,3,1,0,lung|skin
+SSTAR,Melanoma,51,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,51,ON,dormant,3,3,1,0,lung|skin
+RIM_STATIC,Melanoma,51,ON,overt,0,0,0,0,
+LATE_60,Melanoma,51,ON,dormant,3,3,1,0,lung|skin
+LATE_60,Melanoma,51,ON,overt,0,0,0,0,
+SSTAR,Prostate,56,OFF,dormant,3,3,1,0,bone|lymph
+SSTAR,Prostate,56,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,56,OFF,dormant,3,3,1,0,bone|lymph
+RIM_STATIC,Prostate,56,OFF,overt,0,0,0,0,
+LATE_60,Prostate,56,OFF,dormant,3,3,1,0,bone|lymph
+LATE_60,Prostate,56,OFF,overt,0,0,0,0,
+SSTAR,Prostate,56,ON,dormant,3,3,1,0,bone|lymph
+SSTAR,Prostate,56,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,56,ON,dormant,3,3,1,0,bone|lymph
+RIM_STATIC,Prostate,56,ON,overt,0,0,0,0,
+LATE_60,Prostate,56,ON,dormant,3,3,1,0,bone|lymph
+LATE_60,Prostate,56,ON,overt,0,0,0,0,
+BASE,Colorectal,50,OFF,dormant,15,7,4,4,liver|lung|peritoneum
+BASE,Colorectal,50,OFF,overt,11,7,3,3,liver|lung|peritoneum
+SSTAR,Colorectal,50,OFF,dormant,7,4,4,1,liver|lung|peritoneum
+SSTAR,Colorectal,50,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,50,OFF,dormant,8,5,3,2,liver|lung|peritoneum
+RIM_STATIC,Colorectal,50,OFF,overt,2,1,2,1,liver
+STUCK,Colorectal,50,OFF,dormant,2,1,2,1,liver
+STUCK,Colorectal,50,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,50,OFF,dormant,1,1,1,0,liver
+SSTAR_STUCK,Colorectal,50,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,50,OFF,dormant,9,5,3,2,liver|lung|peritoneum
+LATE_60,Colorectal,50,OFF,overt,1,1,1,0,liver
+BASE,Colorectal,50,ON,dormant,5,3,3,1,liver|lung|peritoneum
+BASE,Colorectal,50,ON,overt,2,2,1,0,lung|peritoneum
+SSTAR,Colorectal,50,ON,dormant,5,4,2,1,liver|lung|peritoneum
+SSTAR,Colorectal,50,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,50,ON,dormant,5,4,2,1,liver|lung|peritoneum
+RIM_STATIC,Colorectal,50,ON,overt,0,0,0,0,
+LATE_60,Colorectal,50,ON,dormant,5,4,2,1,liver|lung|peritoneum
+LATE_60,Colorectal,50,ON,overt,0,0,0,0,
+BASE,Colorectal,52,OFF,dormant,2,2,1,0,lung|peritoneum
+BASE,Colorectal,52,OFF,overt,4,4,1,0,liver|lung|peritoneum
+SSTAR,Colorectal,52,OFF,dormant,5,3,2,2,lung|peritoneum
+SSTAR,Colorectal,52,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,52,OFF,dormant,5,3,2,2,lung|peritoneum
+RIM_STATIC,Colorectal,52,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,52,OFF,dormant,5,3,2,2,lung|peritoneum
+LATE_60,Colorectal,52,OFF,overt,0,0,0,0,
+BASE,Colorectal,52,ON,dormant,2,2,1,0,liver|peritoneum
+BASE,Colorectal,52,ON,overt,1,1,1,0,liver
+SSTAR,Colorectal,52,ON,dormant,1,1,1,0,peritoneum
+SSTAR,Colorectal,52,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,52,ON,dormant,2,2,1,0,liver|peritoneum
+RIM_STATIC,Colorectal,52,ON,overt,1,1,1,0,liver
+STUCK,Colorectal,52,ON,dormant,0,0,0,0,
+STUCK,Colorectal,52,ON,overt,1,1,1,0,liver
+SSTAR_STUCK,Colorectal,52,ON,dormant,1,1,1,0,liver
+SSTAR_STUCK,Colorectal,52,ON,overt,0,0,0,0,
+LATE_60,Colorectal,52,ON,dormant,2,2,1,0,liver|peritoneum
+LATE_60,Colorectal,52,ON,overt,1,1,1,0,liver
+BASE,Colorectal,53,OFF,dormant,4,4,1,0,bone|liver
+BASE,Colorectal,53,OFF,overt,10,7,2,3,liver|lung|peritoneum
+SSTAR,Colorectal,53,OFF,dormant,2,2,1,0,liver
+SSTAR,Colorectal,53,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,53,OFF,dormant,3,2,2,1,lung|peritoneum
+RIM_STATIC,Colorectal,53,OFF,overt,1,1,1,0,liver
+STUCK,Colorectal,53,OFF,dormant,0,0,0,0,
+STUCK,Colorectal,53,OFF,overt,1,1,1,0,peritoneum
+LATE_60,Colorectal,53,OFF,dormant,3,2,2,1,lung|peritoneum
+LATE_60,Colorectal,53,OFF,overt,1,1,1,0,liver
+BASE,Colorectal,53,ON,dormant,3,3,1,0,bone|liver|lung
+BASE,Colorectal,53,ON,overt,6,4,2,2,liver|peritoneum
+SSTAR,Colorectal,53,ON,dormant,1,1,1,0,peritoneum
+SSTAR,Colorectal,53,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,53,ON,dormant,0,0,0,0,
+RIM_STATIC,Colorectal,53,ON,overt,1,1,1,0,peritoneum
+LATE_60,Colorectal,53,ON,dormant,0,0,0,0,
+LATE_60,Colorectal,53,ON,overt,1,1,1,0,peritoneum
+BASE,Colorectal,54,OFF,dormant,0,0,0,0,
+BASE,Colorectal,54,OFF,overt,1,1,1,0,liver
+BASE,Colorectal,54,ON,dormant,1,1,1,0,liver
+BASE,Colorectal,54,ON,overt,1,1,1,0,liver
+BASE,ER+ Breast,55,OFF,dormant,1,1,1,0,lung
+BASE,ER+ Breast,55,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,55,OFF,dormant,1,1,1,0,lung
+SSTAR,ER+ Breast,55,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,55,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,ER+ Breast,55,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,55,OFF,dormant,1,1,1,0,lung
+LATE_60,ER+ Breast,55,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,55,ON,dormant,1,1,1,0,lung
+BASE,ER+ Breast,55,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,55,ON,dormant,1,1,1,0,lung
+SSTAR,ER+ Breast,55,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,55,ON,dormant,1,1,1,0,lung
+RIM_STATIC,ER+ Breast,55,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,55,ON,dormant,1,1,1,0,lung
+LATE_60,ER+ Breast,55,ON,overt,0,0,0,0,
+BASE,ER+ Breast,56,OFF,dormant,2,2,1,0,liver|lung
+BASE,ER+ Breast,56,OFF,overt,2,2,1,0,bone|brain
+SSTAR,ER+ Breast,56,OFF,dormant,2,2,1,0,bone|brain
+SSTAR,ER+ Breast,56,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,56,OFF,dormant,3,3,1,0,brain|liver|lung
+RIM_STATIC,ER+ Breast,56,OFF,overt,1,1,1,0,bone
+STUCK,ER+ Breast,56,OFF,dormant,0,0,0,0,
+STUCK,ER+ Breast,56,OFF,overt,1,1,1,0,liver
+LATE_60,ER+ Breast,56,OFF,dormant,3,3,1,0,brain|liver|lung
+LATE_60,ER+ Breast,56,OFF,overt,1,1,1,0,bone
+BASE,ER+ Breast,56,ON,dormant,3,3,1,0,liver|lung
+BASE,ER+ Breast,56,ON,overt,2,2,1,0,bone|brain
+SSTAR,ER+ Breast,56,ON,dormant,2,2,1,0,bone|brain
+SSTAR,ER+ Breast,56,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,56,ON,dormant,3,3,1,0,brain|liver|lung
+RIM_STATIC,ER+ Breast,56,ON,overt,1,1,1,0,bone
+STUCK,ER+ Breast,56,ON,dormant,0,0,0,0,
+STUCK,ER+ Breast,56,ON,overt,1,1,1,0,liver
+LATE_60,ER+ Breast,56,ON,dormant,3,3,1,0,brain|liver|lung
+LATE_60,ER+ Breast,56,ON,overt,1,1,1,0,bone
+BASE,ER+ Breast,57,OFF,dormant,1,1,1,0,liver
+BASE,ER+ Breast,57,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,57,OFF,dormant,1,1,1,0,liver
+SSTAR,ER+ Breast,57,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,57,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,ER+ Breast,57,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,57,OFF,dormant,1,1,1,0,liver
+LATE_60,ER+ Breast,57,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,59,OFF,dormant,1,1,1,0,liver
+BASE,ER+ Breast,59,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,59,OFF,dormant,2,2,1,0,brain|liver
+SSTAR,ER+ Breast,59,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,59,OFF,dormant,2,2,1,0,brain|liver
+RIM_STATIC,ER+ Breast,59,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,59,OFF,dormant,2,2,1,0,brain|liver
+LATE_60,ER+ Breast,59,OFF,overt,0,0,0,0,
+BASE,Lung,55,OFF,dormant,0,0,0,0,
+BASE,Lung,55,OFF,overt,4,3,2,1,bone|liver|lung
+RIM_STATIC,Lung,55,OFF,dormant,3,3,1,0,brain|liver
+RIM_STATIC,Lung,55,OFF,overt,2,2,1,0,liver
+BASE,Lung,55,ON,dormant,1,1,1,0,lung
+BASE,Lung,55,ON,overt,2,2,1,0,bone|lung
+SSTAR,Lung,56,ON,dormant,1,1,1,0,bone
+SSTAR,Lung,56,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,56,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Lung,56,ON,overt,0,0,0,0,
+LATE_60,Lung,56,ON,dormant,1,1,1,0,bone
+LATE_60,Lung,56,ON,overt,0,0,0,0,
+BASE,Lung,57,OFF,dormant,1,1,1,0,liver
+BASE,Lung,57,OFF,overt,1,1,1,0,bone
+SSTAR,Lung,57,OFF,dormant,1,1,1,0,bone
+SSTAR,Lung,57,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,57,OFF,dormant,0,0,0,0,
+RIM_STATIC,Lung,57,OFF,overt,1,1,1,0,bone
+STUCK,Lung,57,OFF,dormant,1,1,1,0,bone
+STUCK,Lung,57,OFF,overt,0,0,0,0,
+LATE_60,Lung,57,OFF,dormant,1,1,1,0,bone
+LATE_60,Lung,57,OFF,overt,0,0,0,0,
+BASE,Lung,57,ON,dormant,1,1,1,0,liver
+BASE,Lung,57,ON,overt,1,1,1,0,brain
+SSTAR,Lung,57,ON,dormant,1,1,1,0,bone
+SSTAR,Lung,57,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,57,ON,dormant,0,0,0,0,
+RIM_STATIC,Lung,57,ON,overt,1,1,1,0,bone
+LATE_60,Lung,57,ON,dormant,1,1,1,0,bone
+LATE_60,Lung,57,ON,overt,0,0,0,0,
+BASE,Lung,58,OFF,dormant,0,0,0,0,
+BASE,Lung,58,OFF,overt,1,1,1,0,lung
+SSTAR,Lung,58,OFF,dormant,1,1,1,0,lung
+SSTAR,Lung,58,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,58,OFF,dormant,0,0,0,0,
+RIM_STATIC,Lung,58,OFF,overt,1,1,1,0,lung
+LATE_60,Lung,58,OFF,dormant,0,0,0,0,
+LATE_60,Lung,58,OFF,overt,1,1,1,0,lung
+BASE,Lung,59,ON,dormant,1,1,1,0,bone
+BASE,Lung,59,ON,overt,1,1,1,0,lung
+SSTAR,Lung,59,ON,dormant,1,1,1,0,lung
+SSTAR,Lung,59,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,59,ON,dormant,1,1,1,0,lung
+RIM_STATIC,Lung,59,ON,overt,0,0,0,0,
+LATE_60,Lung,59,ON,dormant,1,1,1,0,lung
+LATE_60,Lung,59,ON,overt,0,0,0,0,
+BASE,Melanoma,58,OFF,dormant,1,1,1,0,brain
+BASE,Melanoma,58,OFF,overt,1,1,1,0,liver
+SSTAR,Melanoma,58,OFF,dormant,5,4,2,1,brain|lung|skin
+SSTAR,Melanoma,58,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,58,OFF,dormant,6,4,3,1,brain|lung|skin
+RIM_STATIC,Melanoma,58,OFF,overt,2,2,1,0,lung
+LATE_60,Melanoma,58,OFF,dormant,6,4,3,1,brain|lung|skin
+LATE_60,Melanoma,58,OFF,overt,1,1,1,0,lung
+SSTAR,Melanoma,58,ON,dormant,3,2,2,1,lung|skin
+SSTAR,Melanoma,58,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,58,ON,dormant,2,2,1,0,lung|skin
+RIM_STATIC,Melanoma,58,ON,overt,1,1,1,0,lung
+LATE_60,Melanoma,58,ON,dormant,3,2,2,1,lung|skin
+LATE_60,Melanoma,58,ON,overt,0,0,0,0,
+BASE,Melanoma,59,OFF,dormant,0,0,0,0,
+BASE,Melanoma,59,OFF,overt,1,1,1,0,brain
+SSTAR,Melanoma,59,OFF,dormant,1,1,1,0,brain
+SSTAR,Melanoma,59,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,59,OFF,dormant,1,1,1,0,brain
+RIM_STATIC,Melanoma,59,OFF,overt,0,0,0,0,
+STUCK,Melanoma,59,OFF,dormant,1,1,1,0,brain
+STUCK,Melanoma,59,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,59,OFF,dormant,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,59,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,59,OFF,dormant,1,1,1,0,brain
+LATE_60,Melanoma,59,OFF,overt,0,0,0,0,
+BASE,Melanoma,59,ON,dormant,2,2,1,0,lung|skin
+BASE,Melanoma,59,ON,overt,1,1,1,0,brain
+SSTAR,Melanoma,59,ON,dormant,1,1,1,0,skin
+SSTAR,Melanoma,59,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,59,ON,dormant,1,1,1,0,skin
+RIM_STATIC,Melanoma,59,ON,overt,0,0,0,0,
+STUCK,Melanoma,59,ON,dormant,1,1,1,0,brain
+STUCK,Melanoma,59,ON,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,59,ON,dormant,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,59,ON,overt,0,0,0,0,
+LATE_60,Melanoma,59,ON,dormant,1,1,1,0,skin
+LATE_60,Melanoma,59,ON,overt,0,0,0,0,
+BASE,Lung,61,OFF,dormant,1,1,1,0,bone
+BASE,Lung,61,OFF,overt,2,2,1,0,brain|lung
+SSTAR,Lung,61,OFF,dormant,2,1,2,1,brain
+SSTAR,Lung,61,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,61,OFF,dormant,2,1,2,1,brain
+RIM_STATIC,Lung,61,OFF,overt,0,0,0,0,
+STUCK,Lung,61,OFF,dormant,0,0,0,0,
+STUCK,Lung,61,OFF,overt,1,1,1,0,brain
+SSTAR_STUCK,Lung,61,OFF,dormant,1,1,1,0,brain
+SSTAR_STUCK,Lung,61,OFF,overt,0,0,0,0,
+LATE_60,Lung,61,OFF,dormant,2,1,2,1,brain
+LATE_60,Lung,61,OFF,overt,0,0,0,0,
+BASE,Lung,61,ON,dormant,0,0,0,0,
+BASE,Lung,61,ON,overt,1,1,1,0,brain
+SSTAR,Lung,61,ON,dormant,1,1,1,0,brain
+SSTAR,Lung,61,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,61,ON,dormant,0,0,0,0,
+RIM_STATIC,Lung,61,ON,overt,1,1,1,0,brain
+STUCK,Lung,61,ON,dormant,0,0,0,0,
+STUCK,Lung,61,ON,overt,1,1,1,0,brain
+SSTAR_STUCK,Lung,61,ON,dormant,1,1,1,0,brain
+SSTAR_STUCK,Lung,61,ON,overt,0,0,0,0,
+LATE_60,Lung,61,ON,dormant,1,1,1,0,brain
+LATE_60,Lung,61,ON,overt,0,0,0,0,
+BASE,Lung,63,OFF,dormant,1,1,1,0,lung
+BASE,Lung,63,OFF,overt,0,0,0,0,
+BASE,Lung,63,ON,dormant,1,1,1,0,lung
+BASE,Lung,63,ON,overt,0,0,0,0,
+BASE,Prostate,62,OFF,dormant,1,1,1,0,bone
+BASE,Prostate,62,OFF,overt,0,0,0,0,
+BASE,Prostate,62,ON,dormant,1,1,1,0,bone
+BASE,Prostate,62,ON,overt,0,0,0,0,
+SSTAR,Prostate,63,OFF,dormant,3,3,1,0,bone
+SSTAR,Prostate,63,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,63,OFF,dormant,3,3,1,0,bone
+RIM_STATIC,Prostate,63,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,63,OFF,dormant,1,1,1,0,bone
+SSTAR_STUCK,Prostate,63,OFF,overt,0,0,0,0,
+LATE_60,Prostate,63,OFF,dormant,3,3,1,0,bone
+LATE_60,Prostate,63,OFF,overt,0,0,0,0,
+SSTAR,Prostate,63,ON,dormant,1,1,1,0,bone
+SSTAR,Prostate,63,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,63,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,63,ON,overt,0,0,0,0,
+LATE_60,Prostate,63,ON,dormant,1,1,1,0,bone
+LATE_60,Prostate,63,ON,overt,0,0,0,0,
+BASE,Prostate,64,OFF,dormant,1,1,1,0,bone
+BASE,Prostate,64,OFF,overt,0,0,0,0,
+SSTAR,Prostate,64,OFF,dormant,1,1,1,0,liver
+SSTAR,Prostate,64,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,64,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Prostate,64,OFF,overt,0,0,0,0,
+LATE_60,Prostate,64,OFF,dormant,1,1,1,0,liver
+LATE_60,Prostate,64,OFF,overt,0,0,0,0,
+BASE,Prostate,64,ON,dormant,3,2,2,1,bone|lung
+BASE,Prostate,64,ON,overt,0,0,0,0,
+SSTAR,Prostate,64,ON,dormant,2,2,1,0,bone|lung
+SSTAR,Prostate,64,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,64,ON,dormant,2,2,1,0,bone|lung
+RIM_STATIC,Prostate,64,ON,overt,0,0,0,0,
+LATE_60,Prostate,64,ON,dormant,2,2,1,0,bone|lung
+LATE_60,Prostate,64,ON,overt,0,0,0,0,
+BASE,Colorectal,56,OFF,dormant,3,3,1,0,liver|lung|peritoneum
+BASE,Colorectal,56,OFF,overt,4,4,1,0,liver|peritoneum
+SSTAR,Colorectal,56,OFF,dormant,7,6,2,1,liver|lung|peritoneum
+SSTAR,Colorectal,56,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,56,OFF,dormant,4,4,1,0,liver|peritoneum
+RIM_STATIC,Colorectal,56,OFF,overt,4,4,1,0,bone|liver|lung
+LATE_60,Colorectal,56,OFF,dormant,7,6,2,1,liver|lung|peritoneum
+LATE_60,Colorectal,56,OFF,overt,0,0,0,0,
+BASE,Colorectal,56,ON,dormant,5,3,3,1,bone|liver|peritoneum
+BASE,Colorectal,56,ON,overt,1,1,1,0,peritoneum
+SSTAR,Colorectal,56,ON,dormant,5,3,2,2,bone|liver|peritoneum
+SSTAR,Colorectal,56,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,56,ON,dormant,5,3,3,1,bone|liver|peritoneum
+RIM_STATIC,Colorectal,56,ON,overt,1,1,1,0,peritoneum
+LATE_60,Colorectal,56,ON,dormant,5,3,2,2,bone|liver|peritoneum
+LATE_60,Colorectal,56,ON,overt,0,0,0,0,
+BASE,Colorectal,57,OFF,dormant,0,0,0,0,
+BASE,Colorectal,57,OFF,overt,1,1,1,0,lung
+SSTAR,Colorectal,57,OFF,dormant,1,1,1,0,peritoneum
+SSTAR,Colorectal,57,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,57,OFF,dormant,1,1,1,0,peritoneum
+RIM_STATIC,Colorectal,57,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,57,OFF,dormant,1,1,1,0,peritoneum
+LATE_60,Colorectal,57,OFF,overt,0,0,0,0,
+SSTAR,Colorectal,58,ON,dormant,2,2,1,0,lung|peritoneum
+SSTAR,Colorectal,58,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,58,ON,dormant,2,2,1,0,lung|peritoneum
+RIM_STATIC,Colorectal,58,ON,overt,0,0,0,0,
+LATE_60,Colorectal,58,ON,dormant,2,2,1,0,lung|peritoneum
+LATE_60,Colorectal,58,ON,overt,0,0,0,0,
+BASE,Colorectal,59,OFF,dormant,0,0,0,0,
+BASE,Colorectal,59,OFF,overt,1,1,1,0,liver
+SSTAR,Colorectal,59,OFF,dormant,1,1,1,0,liver
+SSTAR,Colorectal,59,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,59,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,59,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,59,OFF,dormant,1,1,1,0,liver
+LATE_60,Colorectal,59,OFF,overt,0,0,0,0,
+BASE,Colorectal,59,ON,dormant,2,2,1,0,liver|peritoneum
+BASE,Colorectal,59,ON,overt,0,0,0,0,
+SSTAR,Colorectal,59,ON,dormant,2,2,1,0,liver|peritoneum
+SSTAR,Colorectal,59,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,59,ON,dormant,2,2,1,0,liver|peritoneum
+RIM_STATIC,Colorectal,59,ON,overt,0,0,0,0,
+LATE_60,Colorectal,59,ON,dormant,2,2,1,0,liver|peritoneum
+LATE_60,Colorectal,59,ON,overt,0,0,0,0,
+BASE,ER+ Breast,60,ON,dormant,1,1,1,0,lung
+BASE,ER+ Breast,60,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,60,ON,dormant,1,1,1,0,lung
+SSTAR,ER+ Breast,60,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,60,ON,dormant,1,1,1,0,lung
+RIM_STATIC,ER+ Breast,60,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,60,ON,dormant,1,1,1,0,lung
+LATE_60,ER+ Breast,60,ON,overt,0,0,0,0,
+BASE,ER+ Breast,61,OFF,dormant,1,1,1,0,liver
+BASE,ER+ Breast,61,OFF,overt,2,2,1,0,liver|lung
+SSTAR,ER+ Breast,61,OFF,dormant,8,5,3,2,liver|lung
+SSTAR,ER+ Breast,61,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,61,OFF,dormant,5,3,3,1,liver|lung
+RIM_STATIC,ER+ Breast,61,OFF,overt,2,2,1,0,liver|lung
+LATE_60,ER+ Breast,61,OFF,dormant,8,5,3,2,liver|lung
+LATE_60,ER+ Breast,61,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,61,ON,dormant,1,1,1,0,bone
+BASE,ER+ Breast,61,ON,overt,1,1,1,0,lung
+SSTAR,ER+ Breast,61,ON,dormant,2,1,2,1,lung
+SSTAR,ER+ Breast,61,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,61,ON,dormant,1,1,1,0,lung
+RIM_STATIC,ER+ Breast,61,ON,overt,1,1,1,0,lung
+LATE_60,ER+ Breast,61,ON,dormant,2,1,2,1,lung
+LATE_60,ER+ Breast,61,ON,overt,0,0,0,0,
+BASE,ER+ Breast,62,OFF,dormant,6,5,2,1,bone|brain|liver|lung
+BASE,ER+ Breast,62,OFF,overt,6,5,2,1,bone|liver|lung
+SSTAR,ER+ Breast,62,OFF,dormant,11,6,4,3,bone|liver|lung
+SSTAR,ER+ Breast,62,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,62,OFF,dormant,12,8,4,2,bone|brain|liver|lung
+RIM_STATIC,ER+ Breast,62,OFF,overt,4,3,2,1,bone|liver
+STUCK,ER+ Breast,62,OFF,dormant,1,1,1,0,brain
+STUCK,ER+ Breast,62,OFF,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,62,OFF,dormant,2,1,2,1,bone
+SSTAR_STUCK,ER+ Breast,62,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,62,OFF,dormant,14,7,4,3,bone|brain|liver|lung
+LATE_60,ER+ Breast,62,OFF,overt,1,1,1,0,bone
+BASE,ER+ Breast,62,ON,dormant,7,6,2,1,bone|liver|lung
+BASE,ER+ Breast,62,ON,overt,2,2,1,0,bone|liver
+SSTAR,ER+ Breast,62,ON,dormant,12,7,3,3,bone|brain|liver|lung
+SSTAR,ER+ Breast,62,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,62,ON,dormant,12,6,4,3,bone|brain|liver|lung
+RIM_STATIC,ER+ Breast,62,ON,overt,1,1,1,0,bone
+STUCK,ER+ Breast,62,ON,dormant,2,2,1,0,brain
+STUCK,ER+ Breast,62,ON,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,62,ON,dormant,3,3,1,0,bone|brain
+SSTAR_STUCK,ER+ Breast,62,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,62,ON,dormant,12,7,3,3,bone|brain|liver|lung
+LATE_60,ER+ Breast,62,ON,overt,0,0,0,0,
+BASE,ER+ Breast,63,OFF,dormant,1,1,1,0,bone
+BASE,ER+ Breast,63,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,63,OFF,dormant,1,1,1,0,bone
+SSTAR,ER+ Breast,63,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,63,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,ER+ Breast,63,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,63,OFF,dormant,1,1,1,0,bone
+LATE_60,ER+ Breast,63,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,63,ON,dormant,1,1,1,0,bone
+BASE,ER+ Breast,63,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,63,ON,dormant,1,1,1,0,bone
+SSTAR,ER+ Breast,63,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,63,ON,dormant,1,1,1,0,bone
+RIM_STATIC,ER+ Breast,63,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,63,ON,dormant,1,1,1,0,bone
+LATE_60,ER+ Breast,63,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,64,OFF,dormant,1,1,1,0,bone
+SSTAR,ER+ Breast,64,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,64,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,ER+ Breast,64,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,64,OFF,dormant,1,1,1,0,bone
+LATE_60,ER+ Breast,64,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,64,ON,dormant,1,1,1,0,bone
+SSTAR,ER+ Breast,64,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,64,ON,dormant,1,1,1,0,bone
+RIM_STATIC,ER+ Breast,64,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,64,ON,dormant,1,1,1,0,bone
+LATE_60,ER+ Breast,64,ON,overt,0,0,0,0,
+BASE,Melanoma,61,OFF,dormant,4,4,1,0,brain|lung|skin
+BASE,Melanoma,61,OFF,overt,6,6,1,0,brain|lung|skin
+SSTAR,Melanoma,61,OFF,dormant,5,5,1,0,brain|lung|skin
+SSTAR,Melanoma,61,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,61,OFF,dormant,5,5,1,0,brain|lung|skin
+RIM_STATIC,Melanoma,61,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,61,OFF,dormant,5,5,1,0,brain|lung|skin
+LATE_60,Melanoma,61,OFF,overt,0,0,0,0,
+BASE,Melanoma,61,ON,dormant,5,4,2,1,lung|skin
+BASE,Melanoma,61,ON,overt,6,5,2,1,brain|liver|lung|skin
+SSTAR,Melanoma,61,ON,dormant,2,2,1,0,lung|skin
+SSTAR,Melanoma,61,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,61,ON,dormant,2,2,1,0,lung|skin
+RIM_STATIC,Melanoma,61,ON,overt,0,0,0,0,
+LATE_60,Melanoma,61,ON,dormant,2,2,1,0,lung|skin
+LATE_60,Melanoma,61,ON,overt,0,0,0,0,
+BASE,Melanoma,62,OFF,dormant,2,2,1,0,lung|skin
+BASE,Melanoma,62,OFF,overt,0,0,0,0,
+SSTAR,Melanoma,62,OFF,dormant,2,2,1,0,lung|skin
+SSTAR,Melanoma,62,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,62,OFF,dormant,2,2,1,0,lung|skin
+RIM_STATIC,Melanoma,62,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,62,OFF,dormant,2,2,1,0,lung|skin
+LATE_60,Melanoma,62,OFF,overt,0,0,0,0,
+BASE,Melanoma,62,ON,dormant,2,2,1,0,lung|skin
+BASE,Melanoma,62,ON,overt,0,0,0,0,
+SSTAR,Melanoma,62,ON,dormant,2,2,1,0,lung|skin
+SSTAR,Melanoma,62,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,62,ON,dormant,2,2,1,0,lung|skin
+RIM_STATIC,Melanoma,62,ON,overt,0,0,0,0,
+LATE_60,Melanoma,62,ON,dormant,2,2,1,0,lung|skin
+LATE_60,Melanoma,62,ON,overt,0,0,0,0,
+BASE,Colorectal,62,OFF,dormant,0,0,0,0,
+BASE,Colorectal,62,OFF,overt,1,1,1,0,liver
+SSTAR,Colorectal,62,OFF,dormant,3,3,1,0,bone|liver
+SSTAR,Colorectal,62,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,62,OFF,dormant,2,2,1,0,bone|liver
+RIM_STATIC,Colorectal,62,OFF,overt,1,1,1,0,liver
+SSTAR_STUCK,Colorectal,62,OFF,dormant,1,1,1,0,liver
+SSTAR_STUCK,Colorectal,62,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,62,OFF,dormant,3,3,1,0,bone|liver
+LATE_60,Colorectal,62,OFF,overt,0,0,0,0,
+BASE,Colorectal,62,ON,dormant,1,1,1,0,liver
+BASE,Colorectal,62,ON,overt,0,0,0,0,
+SSTAR,Colorectal,62,ON,dormant,2,2,1,0,liver|lung
+SSTAR,Colorectal,62,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,62,ON,dormant,2,2,1,0,liver|lung
+RIM_STATIC,Colorectal,62,ON,overt,1,1,1,0,liver
+SSTAR_STUCK,Colorectal,62,ON,dormant,1,1,1,0,liver
+SSTAR_STUCK,Colorectal,62,ON,overt,0,0,0,0,
+LATE_60,Colorectal,62,ON,dormant,2,2,1,0,liver|lung
+LATE_60,Colorectal,62,ON,overt,0,0,0,0,
+BASE,Colorectal,64,OFF,dormant,6,5,2,1,bone|liver|lung|peritoneum
+BASE,Colorectal,64,OFF,overt,15,8,5,3,liver|lung|peritoneum
+SSTAR,Colorectal,64,OFF,dormant,10,6,4,2,bone|liver|lung|peritoneum
+SSTAR,Colorectal,64,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,64,OFF,dormant,12,7,4,3,bone|liver|lung|peritoneum
+RIM_STATIC,Colorectal,64,OFF,overt,4,4,1,0,liver|lung
+LATE_60,Colorectal,64,OFF,dormant,10,6,4,2,bone|liver|lung|peritoneum
+LATE_60,Colorectal,64,OFF,overt,1,1,1,0,liver
+BASE,Colorectal,64,ON,dormant,7,6,2,1,bone|liver|lung|peritoneum
+BASE,Colorectal,64,ON,overt,3,3,1,0,liver|peritoneum
+SSTAR,Colorectal,64,ON,dormant,8,6,2,2,liver|lung|peritoneum
+SSTAR,Colorectal,64,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,64,ON,dormant,7,5,2,2,liver|lung
+RIM_STATIC,Colorectal,64,ON,overt,2,2,1,0,liver|peritoneum
+STUCK,Colorectal,64,ON,dormant,1,1,1,0,liver
+STUCK,Colorectal,64,ON,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,64,ON,dormant,1,1,1,0,liver
+SSTAR_STUCK,Colorectal,64,ON,overt,0,0,0,0,
+LATE_60,Colorectal,64,ON,dormant,8,6,2,2,liver|lung|peritoneum
+LATE_60,Colorectal,64,ON,overt,0,0,0,0,
+BASE,Prostate,66,OFF,dormant,11,5,5,3,bone|liver|lung
+BASE,Prostate,66,OFF,overt,0,0,0,0,
+SSTAR,Prostate,66,OFF,dormant,10,6,3,3,bone|liver|lymph
+SSTAR,Prostate,66,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,66,OFF,dormant,10,6,3,3,bone|liver|lymph
+RIM_STATIC,Prostate,66,OFF,overt,0,0,0,0,
+LATE_60,Prostate,66,OFF,dormant,10,6,3,3,bone|liver|lymph
+LATE_60,Prostate,66,OFF,overt,0,0,0,0,
+BASE,Prostate,66,ON,dormant,8,5,2,3,bone|liver|lymph
+BASE,Prostate,66,ON,overt,0,0,0,0,
+SSTAR,Prostate,66,ON,dormant,9,6,3,2,bone|liver|lymph
+SSTAR,Prostate,66,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,66,ON,dormant,9,6,3,2,bone|liver|lymph
+RIM_STATIC,Prostate,66,ON,overt,0,0,0,0,
+LATE_60,Prostate,66,ON,dormant,9,6,3,2,bone|liver|lymph
+LATE_60,Prostate,66,ON,overt,0,0,0,0,
+BASE,Prostate,67,OFF,dormant,1,1,1,0,lymph
+BASE,Prostate,67,OFF,overt,0,0,0,0,
+SSTAR,Prostate,67,OFF,dormant,6,3,2,3,bone|liver|lymph
+SSTAR,Prostate,67,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,67,OFF,dormant,6,3,2,3,bone|liver|lymph
+RIM_STATIC,Prostate,67,OFF,overt,0,0,0,0,
+LATE_60,Prostate,67,OFF,dormant,6,3,2,3,bone|liver|lymph
+LATE_60,Prostate,67,OFF,overt,0,0,0,0,
+BASE,Prostate,67,ON,dormant,2,2,1,0,bone|lung
+BASE,Prostate,67,ON,overt,0,0,0,0,
+SSTAR,Prostate,67,ON,dormant,7,4,3,2,bone|liver|lung|lymph
+SSTAR,Prostate,67,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,67,ON,dormant,7,4,3,2,bone|liver|lung|lymph
+RIM_STATIC,Prostate,67,ON,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,67,ON,dormant,1,1,1,0,bone
+SSTAR_STUCK,Prostate,67,ON,overt,0,0,0,0,
+LATE_60,Prostate,67,ON,dormant,7,4,3,2,bone|liver|lung|lymph
+LATE_60,Prostate,67,ON,overt,0,0,0,0,
+BASE,Prostate,68,OFF,dormant,0,0,0,0,
+BASE,Prostate,68,OFF,overt,1,1,1,0,bone
+BASE,ER+ Breast,65,OFF,dormant,2,2,1,0,bone|brain
+BASE,ER+ Breast,65,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,65,OFF,dormant,1,1,1,0,bone
+SSTAR,ER+ Breast,65,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,65,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,ER+ Breast,65,OFF,overt,0,0,0,0,
+STUCK,ER+ Breast,65,OFF,dormant,1,1,1,0,brain
+STUCK,ER+ Breast,65,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,65,OFF,dormant,1,1,1,0,bone
+LATE_60,ER+ Breast,65,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,65,ON,dormant,1,1,1,0,liver
+BASE,ER+ Breast,65,ON,overt,0,0,0,0,
+BASE,ER+ Breast,66,OFF,dormant,13,8,3,4,bone|brain|liver|lung
+BASE,ER+ Breast,66,OFF,overt,8,4,2,4,bone|liver|lung
+SSTAR,ER+ Breast,66,OFF,dormant,7,6,2,1,bone|brain|liver|lung
+SSTAR,ER+ Breast,66,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,66,OFF,dormant,12,7,3,3,bone|brain|liver|lung
+RIM_STATIC,ER+ Breast,66,OFF,overt,7,5,2,2,bone|liver|lung
+LATE_60,ER+ Breast,66,OFF,dormant,12,5,4,3,bone|brain|liver|lung
+LATE_60,ER+ Breast,66,OFF,overt,3,3,1,0,liver|lung
+BASE,ER+ Breast,66,ON,dormant,4,3,2,1,bone|brain|liver
+BASE,ER+ Breast,66,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,66,ON,dormant,5,4,2,1,bone|brain|liver|lung
+SSTAR,ER+ Breast,66,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,66,ON,dormant,5,4,2,1,bone|brain|liver|lung
+RIM_STATIC,ER+ Breast,66,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,66,ON,dormant,5,4,2,1,bone|brain|liver|lung
+LATE_60,ER+ Breast,66,ON,overt,0,0,0,0,
+BASE,ER+ Breast,67,OFF,dormant,0,0,0,0,
+BASE,ER+ Breast,67,OFF,overt,1,1,1,0,liver
+BASE,ER+ Breast,67,ON,dormant,0,0,0,0,
+BASE,ER+ Breast,67,ON,overt,1,1,1,0,liver
+BASE,Lung,66,OFF,dormant,2,2,1,0,brain|liver
+BASE,Lung,66,OFF,overt,1,1,1,0,brain
+SSTAR,Lung,66,OFF,dormant,2,2,1,0,brain|liver
+SSTAR,Lung,66,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,66,OFF,dormant,2,2,1,0,brain|liver
+RIM_STATIC,Lung,66,OFF,overt,0,0,0,0,
+STUCK,Lung,66,OFF,dormant,2,2,1,0,brain|liver
+STUCK,Lung,66,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Lung,66,OFF,dormant,2,2,1,0,brain|liver
+SSTAR_STUCK,Lung,66,OFF,overt,0,0,0,0,
+LATE_60,Lung,66,OFF,dormant,2,2,1,0,brain|liver
+LATE_60,Lung,66,OFF,overt,0,0,0,0,
+BASE,Lung,66,ON,dormant,1,1,1,0,lung
+BASE,Lung,66,ON,overt,2,2,1,0,liver|lung
+SSTAR,Lung,66,ON,dormant,2,2,1,0,liver|lung
+SSTAR,Lung,66,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,66,ON,dormant,1,1,1,0,lung
+RIM_STATIC,Lung,66,ON,overt,1,1,1,0,lung
+STUCK,Lung,66,ON,dormant,1,1,1,0,lung
+STUCK,Lung,66,ON,overt,0,0,0,0,
+SSTAR_STUCK,Lung,66,ON,dormant,1,1,1,0,lung
+SSTAR_STUCK,Lung,66,ON,overt,0,0,0,0,
+LATE_60,Lung,66,ON,dormant,2,2,1,0,liver|lung
+LATE_60,Lung,66,ON,overt,0,0,0,0,
+BASE,Melanoma,65,OFF,dormant,0,0,0,0,
+BASE,Melanoma,65,OFF,overt,1,1,1,0,lung
+SSTAR,Melanoma,65,OFF,dormant,1,1,1,0,lung
+SSTAR,Melanoma,65,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,65,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Melanoma,65,OFF,overt,0,0,0,0,
+STUCK,Melanoma,65,OFF,dormant,0,0,0,0,
+STUCK,Melanoma,65,OFF,overt,1,1,1,0,lung
+SSTAR_STUCK,Melanoma,65,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,Melanoma,65,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,65,OFF,dormant,1,1,1,0,lung
+LATE_60,Melanoma,65,OFF,overt,0,0,0,0,
+BASE,Melanoma,65,ON,dormant,2,2,1,0,lung|skin
+BASE,Melanoma,65,ON,overt,0,0,0,0,
+SSTAR,Melanoma,65,ON,dormant,3,2,2,1,lung|skin
+SSTAR,Melanoma,65,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,65,ON,dormant,3,2,2,1,lung|skin
+RIM_STATIC,Melanoma,65,ON,overt,0,0,0,0,
+STUCK,Melanoma,65,ON,dormant,1,1,1,0,lung
+STUCK,Melanoma,65,ON,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,65,ON,dormant,1,1,1,0,lung
+SSTAR_STUCK,Melanoma,65,ON,overt,0,0,0,0,
+LATE_60,Melanoma,65,ON,dormant,3,2,2,1,lung|skin
+LATE_60,Melanoma,65,ON,overt,0,0,0,0,
+SSTAR,Melanoma,67,OFF,dormant,1,1,1,0,lung
+SSTAR,Melanoma,67,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,67,OFF,dormant,0,0,0,0,
+RIM_STATIC,Melanoma,67,OFF,overt,1,1,1,0,lung
+LATE_60,Melanoma,67,OFF,dormant,0,0,0,0,
+LATE_60,Melanoma,67,OFF,overt,1,1,1,0,lung
+BASE,Melanoma,68,OFF,dormant,1,1,1,0,skin
+BASE,Melanoma,68,OFF,overt,0,0,0,0,
+BASE,Melanoma,68,ON,dormant,2,2,1,0,lung|skin
+BASE,Melanoma,68,ON,overt,0,0,0,0,
+SSTAR,Melanoma,68,ON,dormant,2,2,1,0,brain|skin
+SSTAR,Melanoma,68,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,68,ON,dormant,2,2,1,0,brain|skin
+RIM_STATIC,Melanoma,68,ON,overt,0,0,0,0,
+LATE_60,Melanoma,68,ON,dormant,2,2,1,0,brain|skin
+LATE_60,Melanoma,68,ON,overt,0,0,0,0,
+BASE,Prostate,71,ON,dormant,1,1,1,0,bone
+BASE,Prostate,71,ON,overt,0,0,0,0,
+BASE,Prostate,72,OFF,dormant,30,10,12,5,bone|liver|lung|lymph
+BASE,Prostate,72,OFF,overt,1,1,1,0,bone
+SSTAR,Prostate,72,OFF,dormant,14,7,4,3,bone|liver|lung|lymph
+SSTAR,Prostate,72,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,72,OFF,dormant,14,7,4,3,bone|liver|lung|lymph
+RIM_STATIC,Prostate,72,OFF,overt,0,0,0,0,
+STUCK,Prostate,72,OFF,dormant,5,5,1,0,bone
+STUCK,Prostate,72,OFF,overt,0,0,0,0,
+LATE_60,Prostate,72,OFF,dormant,14,7,4,3,bone|liver|lung|lymph
+LATE_60,Prostate,72,OFF,overt,0,0,0,0,
+BASE,Prostate,72,ON,dormant,36,9,12,8,bone|liver|lung|lymph
+BASE,Prostate,72,ON,overt,0,0,0,0,
+SSTAR,Prostate,72,ON,dormant,20,9,6,5,bone|liver|lung|lymph
+SSTAR,Prostate,72,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,72,ON,dormant,20,9,6,5,bone|liver|lung|lymph
+RIM_STATIC,Prostate,72,ON,overt,0,0,0,0,
+STUCK,Prostate,72,ON,dormant,4,3,2,1,bone
+STUCK,Prostate,72,ON,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,72,ON,dormant,2,2,1,0,bone|liver
+SSTAR_STUCK,Prostate,72,ON,overt,0,0,0,0,
+LATE_60,Prostate,72,ON,dormant,20,9,6,5,bone|liver|lung|lymph
+LATE_60,Prostate,72,ON,overt,0,0,0,0,
+BASE,Colorectal,65,OFF,dormant,7,5,3,1,liver|peritoneum
+BASE,Colorectal,65,OFF,overt,13,8,3,3,liver|lung|peritoneum
+SSTAR,Colorectal,65,OFF,dormant,7,4,3,2,liver|peritoneum
+SSTAR,Colorectal,65,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,65,OFF,dormant,8,4,4,2,liver|lung|peritoneum
+RIM_STATIC,Colorectal,65,OFF,overt,1,1,1,0,liver
+STUCK,Colorectal,65,OFF,dormant,1,1,1,0,liver
+STUCK,Colorectal,65,OFF,overt,1,1,1,0,lung
+SSTAR_STUCK,Colorectal,65,OFF,dormant,1,1,1,0,liver
+SSTAR_STUCK,Colorectal,65,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,65,OFF,dormant,8,4,4,2,liver|lung|peritoneum
+LATE_60,Colorectal,65,OFF,overt,1,1,1,0,liver
+BASE,Colorectal,65,ON,dormant,9,4,6,1,liver|lung|peritoneum
+BASE,Colorectal,65,ON,overt,2,2,1,0,liver|lung
+SSTAR,Colorectal,65,ON,dormant,8,5,4,1,liver|peritoneum
+SSTAR,Colorectal,65,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,65,ON,dormant,9,4,6,1,liver|peritoneum
+RIM_STATIC,Colorectal,65,ON,overt,1,1,1,0,peritoneum
+STUCK,Colorectal,65,ON,dormant,3,3,1,0,lung|peritoneum
+STUCK,Colorectal,65,ON,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,65,ON,dormant,3,3,1,0,liver|peritoneum
+SSTAR_STUCK,Colorectal,65,ON,overt,0,0,0,0,
+LATE_60,Colorectal,65,ON,dormant,9,4,6,1,liver|peritoneum
+LATE_60,Colorectal,65,ON,overt,1,1,1,0,peritoneum
+BASE,Colorectal,66,OFF,dormant,8,5,4,1,liver|lung|peritoneum
+BASE,Colorectal,66,OFF,overt,50,6,32,5,bone|liver|lung|peritoneum
+SSTAR,Colorectal,66,OFF,dormant,14,5,9,2,liver|lung|peritoneum
+SSTAR,Colorectal,66,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,66,OFF,dormant,19,8,11,2,bone|liver|lung|peritoneum
+RIM_STATIC,Colorectal,66,OFF,overt,12,4,5,3,liver|lung|peritoneum
+STUCK,Colorectal,66,OFF,dormant,1,1,1,0,peritoneum
+STUCK,Colorectal,66,OFF,overt,3,2,2,1,liver|peritoneum
+LATE_60,Colorectal,66,OFF,dormant,23,7,13,4,bone|liver|lung|peritoneum
+LATE_60,Colorectal,66,OFF,overt,3,2,2,1,liver
+BASE,Colorectal,66,ON,dormant,7,4,4,1,bone|liver|peritoneum
+BASE,Colorectal,66,ON,overt,14,9,3,3,bone|liver|lung|peritoneum
+SSTAR,Colorectal,66,ON,dormant,6,3,3,2,liver|peritoneum
+SSTAR,Colorectal,66,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,66,ON,dormant,6,3,3,2,liver
+RIM_STATIC,Colorectal,66,ON,overt,7,4,4,1,liver|lung|peritoneum
+STUCK,Colorectal,66,ON,dormant,2,1,2,1,liver
+STUCK,Colorectal,66,ON,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,66,ON,dormant,1,1,1,0,liver
+SSTAR_STUCK,Colorectal,66,ON,overt,0,0,0,0,
+LATE_60,Colorectal,66,ON,dormant,6,3,3,2,liver
+LATE_60,Colorectal,66,ON,overt,2,2,1,0,liver|lung
+SSTAR,Colorectal,67,OFF,dormant,1,1,1,0,lung
+SSTAR,Colorectal,67,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,67,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Colorectal,67,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,67,OFF,dormant,1,1,1,0,lung
+LATE_60,Colorectal,67,OFF,overt,0,0,0,0,
+SSTAR,Colorectal,67,ON,dormant,1,1,1,0,lung
+SSTAR,Colorectal,67,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,67,ON,dormant,1,1,1,0,lung
+RIM_STATIC,Colorectal,67,ON,overt,0,0,0,0,
+LATE_60,Colorectal,67,ON,dormant,1,1,1,0,lung
+LATE_60,Colorectal,67,ON,overt,0,0,0,0,
+BASE,Colorectal,68,OFF,dormant,1,1,1,0,bone
+BASE,Colorectal,68,OFF,overt,1,1,1,0,lung
+SSTAR,Colorectal,68,OFF,dormant,2,2,1,0,bone|lung
+SSTAR,Colorectal,68,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,68,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,Colorectal,68,OFF,overt,1,1,1,0,lung
+LATE_60,Colorectal,68,OFF,dormant,2,2,1,0,bone|lung
+LATE_60,Colorectal,68,OFF,overt,0,0,0,0,
+BASE,Colorectal,68,ON,dormant,1,1,1,0,bone
+BASE,Colorectal,68,ON,overt,0,0,0,0,
+SSTAR,Colorectal,68,ON,dormant,1,1,1,0,bone
+SSTAR,Colorectal,68,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,68,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Colorectal,68,ON,overt,0,0,0,0,
+LATE_60,Colorectal,68,ON,dormant,1,1,1,0,bone
+LATE_60,Colorectal,68,ON,overt,0,0,0,0,
+BASE,Colorectal,69,OFF,dormant,1,1,1,0,liver
+BASE,Colorectal,69,OFF,overt,0,0,0,0,
+SSTAR,Colorectal,69,OFF,dormant,1,1,1,0,liver
+SSTAR,Colorectal,69,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,69,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,69,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,69,OFF,dormant,1,1,1,0,liver
+LATE_60,Colorectal,69,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,72,OFF,dormant,0,0,0,0,
+BASE,ER+ Breast,72,OFF,overt,1,1,1,0,bone
+SSTAR,ER+ Breast,72,OFF,dormant,1,1,1,0,bone
+SSTAR,ER+ Breast,72,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,72,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,ER+ Breast,72,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,72,OFF,dormant,1,1,1,0,bone
+LATE_60,ER+ Breast,72,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,72,ON,dormant,2,2,1,0,bone|brain
+BASE,ER+ Breast,72,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,72,ON,dormant,2,2,1,0,bone|brain
+SSTAR,ER+ Breast,72,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,72,ON,dormant,2,2,1,0,bone|brain
+RIM_STATIC,ER+ Breast,72,ON,overt,0,0,0,0,
+STUCK,ER+ Breast,72,ON,dormant,1,1,1,0,brain
+STUCK,ER+ Breast,72,ON,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,72,ON,dormant,1,1,1,0,brain
+SSTAR_STUCK,ER+ Breast,72,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,72,ON,dormant,2,2,1,0,bone|brain
+LATE_60,ER+ Breast,72,ON,overt,0,0,0,0,
+BASE,ER+ Breast,73,OFF,dormant,5,5,1,0,bone|brain|liver|lung
+BASE,ER+ Breast,73,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,73,OFF,dormant,8,6,3,1,bone|brain|liver|lung
+SSTAR,ER+ Breast,73,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,73,OFF,dormant,8,6,3,1,bone|brain|liver|lung
+RIM_STATIC,ER+ Breast,73,OFF,overt,0,0,0,0,
+STUCK,ER+ Breast,73,OFF,dormant,1,1,1,0,lung
+STUCK,ER+ Breast,73,OFF,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,73,OFF,dormant,2,2,1,0,brain|lung
+SSTAR_STUCK,ER+ Breast,73,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,73,OFF,dormant,8,6,3,1,bone|brain|liver|lung
+LATE_60,ER+ Breast,73,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,73,ON,dormant,3,3,1,0,brain|liver|lung
+BASE,ER+ Breast,73,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,73,ON,dormant,5,4,2,1,brain|liver|lung
+SSTAR,ER+ Breast,73,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,73,ON,dormant,5,4,2,1,brain|liver|lung
+RIM_STATIC,ER+ Breast,73,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,73,ON,dormant,5,4,2,1,brain|liver|lung
+LATE_60,ER+ Breast,73,ON,overt,0,0,0,0,
+BASE,ER+ Breast,74,OFF,dormant,2,2,1,0,bone|brain
+BASE,ER+ Breast,74,OFF,overt,1,1,1,0,brain
+SSTAR,ER+ Breast,74,OFF,dormant,2,2,1,0,brain|lung
+SSTAR,ER+ Breast,74,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,74,OFF,dormant,2,2,1,0,brain|lung
+RIM_STATIC,ER+ Breast,74,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,74,OFF,dormant,2,2,1,0,brain|lung
+LATE_60,ER+ Breast,74,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,74,ON,dormant,3,2,2,1,liver|lung
+SSTAR,ER+ Breast,74,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,74,ON,dormant,2,2,1,0,liver|lung
+RIM_STATIC,ER+ Breast,74,ON,overt,1,1,1,0,liver
+LATE_60,ER+ Breast,74,ON,dormant,3,2,2,1,liver|lung
+LATE_60,ER+ Breast,74,ON,overt,0,0,0,0,
+BASE,Colorectal,71,OFF,dormant,0,0,0,0,
+BASE,Colorectal,71,OFF,overt,1,1,1,0,liver
+SSTAR,Colorectal,71,OFF,dormant,1,1,1,0,liver
+SSTAR,Colorectal,71,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,71,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,71,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,71,OFF,dormant,1,1,1,0,liver
+LATE_60,Colorectal,71,OFF,overt,0,0,0,0,
+BASE,Colorectal,71,ON,dormant,1,1,1,0,lung
+BASE,Colorectal,71,ON,overt,0,0,0,0,
+SSTAR,Colorectal,71,ON,dormant,1,1,1,0,lung
+SSTAR,Colorectal,71,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,71,ON,dormant,1,1,1,0,lung
+RIM_STATIC,Colorectal,71,ON,overt,0,0,0,0,
+LATE_60,Colorectal,71,ON,dormant,1,1,1,0,lung
+LATE_60,Colorectal,71,ON,overt,0,0,0,0,
+BASE,Prostate,75,OFF,dormant,2,2,1,0,bone|liver
+BASE,Prostate,75,OFF,overt,0,0,0,0,
+SSTAR,Prostate,75,OFF,dormant,2,2,1,0,bone|liver
+SSTAR,Prostate,75,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,75,OFF,dormant,2,2,1,0,bone|liver
+RIM_STATIC,Prostate,75,OFF,overt,0,0,0,0,
+LATE_60,Prostate,75,OFF,dormant,2,2,1,0,bone|liver
+LATE_60,Prostate,75,OFF,overt,0,0,0,0,
+BASE,Prostate,75,ON,dormant,5,4,2,1,bone|liver|lung|lymph
+BASE,Prostate,75,ON,overt,0,0,0,0,
+SSTAR,Prostate,75,ON,dormant,5,4,2,1,bone|liver|lung|lymph
+SSTAR,Prostate,75,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,75,ON,dormant,5,4,2,1,bone|liver|lung|lymph
+RIM_STATIC,Prostate,75,ON,overt,0,0,0,0,
+LATE_60,Prostate,75,ON,dormant,5,4,2,1,bone|liver|lung|lymph
+LATE_60,Prostate,75,ON,overt,0,0,0,0,
+BASE,Prostate,77,OFF,dormant,1,1,1,0,bone
+BASE,Prostate,77,OFF,overt,0,0,0,0,
+SSTAR,Prostate,77,OFF,dormant,1,1,1,0,bone
+SSTAR,Prostate,77,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,77,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,77,OFF,overt,0,0,0,0,
+LATE_60,Prostate,77,OFF,dormant,1,1,1,0,bone
+LATE_60,Prostate,77,OFF,overt,0,0,0,0,
+BASE,Prostate,77,ON,dormant,1,1,1,0,bone
+BASE,Prostate,77,ON,overt,0,0,0,0,
+SSTAR,Prostate,77,ON,dormant,1,1,1,0,bone
+SSTAR,Prostate,77,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,77,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,77,ON,overt,0,0,0,0,
+LATE_60,Prostate,77,ON,dormant,1,1,1,0,bone
+LATE_60,Prostate,77,ON,overt,0,0,0,0,
+BASE,Prostate,78,OFF,dormant,11,6,4,2,bone|liver|lung|lymph
+BASE,Prostate,78,OFF,overt,1,1,1,0,liver
+SSTAR,Prostate,78,OFF,dormant,6,4,3,1,bone|liver|lung|lymph
+SSTAR,Prostate,78,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,78,OFF,dormant,6,4,3,1,bone|liver|lung|lymph
+RIM_STATIC,Prostate,78,OFF,overt,0,0,0,0,
+STUCK,Prostate,78,OFF,dormant,2,1,2,1,lung
+STUCK,Prostate,78,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,78,OFF,dormant,2,1,2,1,lung
+SSTAR_STUCK,Prostate,78,OFF,overt,0,0,0,0,
+LATE_60,Prostate,78,OFF,dormant,6,4,3,1,bone|liver|lung|lymph
+LATE_60,Prostate,78,OFF,overt,0,0,0,0,
+BASE,Prostate,78,ON,dormant,8,6,2,2,bone|liver|lung|lymph
+BASE,Prostate,78,ON,overt,0,0,0,0,
+SSTAR,Prostate,78,ON,dormant,6,4,3,1,bone|liver|lung|lymph
+SSTAR,Prostate,78,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,78,ON,dormant,6,4,3,1,bone|liver|lung|lymph
+RIM_STATIC,Prostate,78,ON,overt,0,0,0,0,
+STUCK,Prostate,78,ON,dormant,1,1,1,0,lung
+STUCK,Prostate,78,ON,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,78,ON,dormant,1,1,1,0,lung
+SSTAR_STUCK,Prostate,78,ON,overt,0,0,0,0,
+LATE_60,Prostate,78,ON,dormant,6,4,3,1,bone|liver|lung|lymph
+LATE_60,Prostate,78,ON,overt,0,0,0,0,
+BASE,Melanoma,78,OFF,dormant,1,1,1,0,brain
+BASE,Melanoma,78,OFF,overt,1,1,1,0,liver
+SSTAR,Melanoma,78,OFF,dormant,2,2,1,0,brain|liver
+SSTAR,Melanoma,78,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,78,OFF,dormant,1,1,1,0,brain
+RIM_STATIC,Melanoma,78,OFF,overt,1,1,1,0,liver
+STUCK,Melanoma,78,OFF,dormant,1,1,1,0,brain
+STUCK,Melanoma,78,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,78,OFF,dormant,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,78,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,78,OFF,dormant,2,2,1,0,brain|liver
+LATE_60,Melanoma,78,OFF,overt,0,0,0,0,
+BASE,Melanoma,79,OFF,dormant,1,1,1,0,skin
+BASE,Melanoma,79,OFF,overt,0,0,0,0,
+SSTAR,Melanoma,79,OFF,dormant,1,1,1,0,skin
+SSTAR,Melanoma,79,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,79,OFF,dormant,1,1,1,0,skin
+RIM_STATIC,Melanoma,79,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,79,OFF,dormant,1,1,1,0,skin
+LATE_60,Melanoma,79,OFF,overt,0,0,0,0,
+BASE,Lung,75,OFF,dormant,1,1,1,0,bone
+BASE,Lung,75,OFF,overt,0,0,0,0,
+SSTAR,Lung,75,OFF,dormant,1,1,1,0,bone
+SSTAR,Lung,75,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,75,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,Lung,75,OFF,overt,0,0,0,0,
+LATE_60,Lung,75,OFF,dormant,1,1,1,0,bone
+LATE_60,Lung,75,OFF,overt,0,0,0,0,
+BASE,Lung,76,OFF,dormant,1,1,1,0,liver
+BASE,Lung,76,OFF,overt,1,1,1,0,bone
+SSTAR,Lung,76,OFF,dormant,2,2,1,0,bone
+SSTAR,Lung,76,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,76,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,Lung,76,OFF,overt,1,1,1,0,bone
+LATE_60,Lung,76,OFF,dormant,2,2,1,0,bone
+LATE_60,Lung,76,OFF,overt,0,0,0,0,
+BASE,Lung,76,ON,dormant,0,0,0,0,
+BASE,Lung,76,ON,overt,1,1,1,0,lung
+STUCK,Lung,76,ON,dormant,1,1,1,0,lung
+STUCK,Lung,76,ON,overt,0,0,0,0,
+SSTAR_STUCK,Lung,76,ON,dormant,1,1,1,0,lung
+SSTAR_STUCK,Lung,76,ON,overt,0,0,0,0,
+BASE,Lung,77,OFF,dormant,1,1,1,0,liver
+BASE,Lung,77,OFF,overt,13,8,3,4,bone|brain|liver|lung
+SSTAR,Lung,77,OFF,dormant,3,3,1,0,brain|lung
+SSTAR,Lung,77,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,77,OFF,dormant,8,6,3,1,bone|brain|liver|lung
+RIM_STATIC,Lung,77,OFF,overt,8,5,2,3,bone|brain|lung
+STUCK,Lung,77,OFF,dormant,0,0,0,0,
+STUCK,Lung,77,OFF,overt,7,5,2,2,brain|liver|lung
+LATE_60,Lung,77,OFF,dormant,12,8,3,3,bone|brain|liver|lung
+LATE_60,Lung,77,OFF,overt,3,3,1,0,brain|lung
+BASE,Lung,77,ON,dormant,0,0,0,0,
+BASE,Lung,77,ON,overt,1,1,1,0,brain
+SSTAR,Lung,77,ON,dormant,1,1,1,0,brain
+SSTAR,Lung,77,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,77,ON,dormant,1,1,1,0,brain
+RIM_STATIC,Lung,77,ON,overt,0,0,0,0,
+LATE_60,Lung,77,ON,dormant,1,1,1,0,brain
+LATE_60,Lung,77,ON,overt,0,0,0,0,
+BASE,Colorectal,75,OFF,dormant,2,1,2,1,liver
+BASE,Colorectal,75,OFF,overt,2,2,1,0,liver|lung
+SSTAR,Colorectal,75,OFF,dormant,5,5,1,0,bone|liver|lung
+SSTAR,Colorectal,75,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,75,OFF,dormant,4,4,1,0,bone|liver|lung
+RIM_STATIC,Colorectal,75,OFF,overt,2,2,1,0,liver
+STUCK,Colorectal,75,OFF,dormant,1,1,1,0,bone
+STUCK,Colorectal,75,OFF,overt,1,1,1,0,lung
+SSTAR_STUCK,Colorectal,75,OFF,dormant,3,3,1,0,bone|liver|lung
+SSTAR_STUCK,Colorectal,75,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,75,OFF,dormant,5,5,1,0,bone|liver|lung
+LATE_60,Colorectal,75,OFF,overt,0,0,0,0,
+BASE,Colorectal,75,ON,dormant,1,1,1,0,bone
+BASE,Colorectal,75,ON,overt,0,0,0,0,
+SSTAR,Colorectal,75,ON,dormant,2,2,1,0,bone|lung
+SSTAR,Colorectal,75,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,75,ON,dormant,2,2,1,0,bone|lung
+RIM_STATIC,Colorectal,75,ON,overt,0,0,0,0,
+STUCK,Colorectal,75,ON,dormant,1,1,1,0,bone
+STUCK,Colorectal,75,ON,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,75,ON,dormant,2,2,1,0,bone|lung
+SSTAR_STUCK,Colorectal,75,ON,overt,0,0,0,0,
+LATE_60,Colorectal,75,ON,dormant,2,2,1,0,bone|lung
+LATE_60,Colorectal,75,ON,overt,0,0,0,0,
+BASE,Colorectal,78,OFF,dormant,1,1,1,0,liver
+BASE,Colorectal,78,OFF,overt,1,1,1,0,liver
+SSTAR,Colorectal,78,OFF,dormant,2,2,1,0,liver|peritoneum
+SSTAR,Colorectal,78,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,78,OFF,dormant,2,2,1,0,liver|peritoneum
+RIM_STATIC,Colorectal,78,OFF,overt,0,0,0,0,
+STUCK,Colorectal,78,OFF,dormant,0,0,0,0,
+STUCK,Colorectal,78,OFF,overt,1,1,1,0,liver
+LATE_60,Colorectal,78,OFF,dormant,2,2,1,0,liver|peritoneum
+LATE_60,Colorectal,78,OFF,overt,0,0,0,0,
+BASE,Colorectal,78,ON,dormant,1,1,1,0,peritoneum
+BASE,Colorectal,78,ON,overt,1,1,1,0,liver
+SSTAR,Colorectal,78,ON,dormant,1,1,1,0,peritoneum
+SSTAR,Colorectal,78,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,78,ON,dormant,1,1,1,0,peritoneum
+RIM_STATIC,Colorectal,78,ON,overt,0,0,0,0,
+LATE_60,Colorectal,78,ON,dormant,1,1,1,0,peritoneum
+LATE_60,Colorectal,78,ON,overt,0,0,0,0,
+BASE,Prostate,80,OFF,dormant,2,1,2,1,bone
+BASE,Prostate,80,OFF,overt,1,1,1,0,lymph
+SSTAR,Prostate,80,OFF,dormant,3,2,2,1,bone|lymph
+SSTAR,Prostate,80,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,80,OFF,dormant,2,1,2,1,bone
+RIM_STATIC,Prostate,80,OFF,overt,1,1,1,0,lymph
+LATE_60,Prostate,80,OFF,dormant,3,2,2,1,bone|lymph
+LATE_60,Prostate,80,OFF,overt,0,0,0,0,
+BASE,Prostate,80,ON,dormant,1,1,1,0,bone
+BASE,Prostate,80,ON,overt,0,0,0,0,
+SSTAR,Prostate,80,ON,dormant,1,1,1,0,bone
+SSTAR,Prostate,80,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,80,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,80,ON,overt,0,0,0,0,
+LATE_60,Prostate,80,ON,dormant,1,1,1,0,bone
+LATE_60,Prostate,80,ON,overt,0,0,0,0,
+BASE,Prostate,84,OFF,dormant,1,1,1,0,bone
+BASE,Prostate,84,OFF,overt,0,0,0,0,
+SSTAR,Prostate,84,OFF,dormant,1,1,1,0,bone
+SSTAR,Prostate,84,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,84,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,84,OFF,overt,0,0,0,0,
+LATE_60,Prostate,84,OFF,dormant,1,1,1,0,bone
+LATE_60,Prostate,84,OFF,overt,0,0,0,0,
+BASE,Prostate,84,ON,dormant,1,1,1,0,bone
+BASE,Prostate,84,ON,overt,0,0,0,0,
+SSTAR,Prostate,84,ON,dormant,1,1,1,0,bone
+SSTAR,Prostate,84,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,84,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,84,ON,overt,0,0,0,0,
+LATE_60,Prostate,84,ON,dormant,1,1,1,0,bone
+LATE_60,Prostate,84,ON,overt,0,0,0,0,
+BASE,Lung,81,OFF,dormant,0,0,0,0,
+BASE,Lung,81,OFF,overt,8,5,3,2,bone|brain|liver|lung
+SSTAR,Lung,81,OFF,dormant,3,3,1,0,bone|brain|lung
+SSTAR,Lung,81,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,81,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,Lung,81,OFF,overt,2,2,1,0,brain|lung
+LATE_60,Lung,81,OFF,dormant,2,2,1,0,bone|brain
+LATE_60,Lung,81,OFF,overt,1,1,1,0,lung
+BASE,Lung,81,ON,dormant,1,1,1,0,lung
+BASE,Lung,81,ON,overt,3,3,1,0,brain|liver|lung
+SSTAR,Lung,81,ON,dormant,2,2,1,0,brain|lung
+SSTAR,Lung,81,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,81,ON,dormant,2,2,1,0,brain|lung
+RIM_STATIC,Lung,81,ON,overt,1,1,1,0,liver
+LATE_60,Lung,81,ON,dormant,2,2,1,0,brain|lung
+LATE_60,Lung,81,ON,overt,0,0,0,0,
+BASE,Melanoma,81,OFF,dormant,3,3,1,0,brain|skin
+BASE,Melanoma,81,OFF,overt,2,2,1,0,liver|skin
+STUCK,Melanoma,81,OFF,dormant,1,1,1,0,brain
+STUCK,Melanoma,81,OFF,overt,0,0,0,0,
+BASE,Melanoma,81,ON,dormant,1,1,1,0,brain
+BASE,Melanoma,81,ON,overt,1,1,1,0,liver
+SSTAR,Melanoma,81,ON,dormant,1,1,1,0,liver
+SSTAR,Melanoma,81,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,81,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Melanoma,81,ON,overt,0,0,0,0,
+STUCK,Melanoma,81,ON,dormant,1,1,1,0,brain
+STUCK,Melanoma,81,ON,overt,0,0,0,0,
+LATE_60,Melanoma,81,ON,dormant,1,1,1,0,liver
+LATE_60,Melanoma,81,ON,overt,0,0,0,0,
+BASE,Melanoma,83,OFF,dormant,2,2,1,0,lung|skin
+BASE,Melanoma,83,OFF,overt,1,1,1,0,brain
+SSTAR,Melanoma,83,OFF,dormant,6,4,2,2,brain|liver|lung|skin
+SSTAR,Melanoma,83,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,83,OFF,dormant,4,3,2,1,brain|skin
+RIM_STATIC,Melanoma,83,OFF,overt,2,1,2,1,lung
+LATE_60,Melanoma,83,OFF,dormant,6,4,2,2,brain|liver|lung|skin
+LATE_60,Melanoma,83,OFF,overt,0,0,0,0,
+BASE,Melanoma,83,ON,dormant,2,2,1,0,brain|lung
+BASE,Melanoma,83,ON,overt,1,1,1,0,brain
+SSTAR,Melanoma,83,ON,dormant,5,4,2,1,brain|lung|skin
+SSTAR,Melanoma,83,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,83,ON,dormant,5,4,2,1,brain|lung|skin
+RIM_STATIC,Melanoma,83,ON,overt,0,0,0,0,
+LATE_60,Melanoma,83,ON,dormant,5,4,2,1,brain|lung|skin
+LATE_60,Melanoma,83,ON,overt,0,0,0,0,
+BASE,ER+ Breast,83,OFF,dormant,6,6,1,0,bone|brain|liver|lung
+BASE,ER+ Breast,83,OFF,overt,10,7,3,2,bone|brain|liver|lung
+SSTAR,ER+ Breast,83,OFF,dormant,6,4,2,2,bone|lung
+SSTAR,ER+ Breast,83,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,83,OFF,dormant,8,7,2,1,bone|brain|liver|lung
+RIM_STATIC,ER+ Breast,83,OFF,overt,1,1,1,0,bone
+LATE_60,ER+ Breast,83,OFF,dormant,8,7,2,1,bone|brain|liver|lung
+LATE_60,ER+ Breast,83,OFF,overt,1,1,1,0,bone
+BASE,ER+ Breast,83,ON,dormant,5,5,1,0,bone|brain|liver|lung
+BASE,ER+ Breast,83,ON,overt,2,2,1,0,bone|liver
+SSTAR,ER+ Breast,83,ON,dormant,6,6,1,0,bone|liver|lung
+SSTAR,ER+ Breast,83,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,83,ON,dormant,6,6,1,0,bone|liver|lung
+RIM_STATIC,ER+ Breast,83,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,83,ON,dormant,6,6,1,0,bone|liver|lung
+LATE_60,ER+ Breast,83,ON,overt,0,0,0,0,
+BASE,Colorectal,80,OFF,dormant,1,1,1,0,lung
+BASE,Colorectal,80,OFF,overt,0,0,0,0,
+SSTAR,Colorectal,80,OFF,dormant,1,1,1,0,lung
+SSTAR,Colorectal,80,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,80,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Colorectal,80,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,80,OFF,dormant,1,1,1,0,lung
+LATE_60,Colorectal,80,OFF,overt,0,0,0,0,
+BASE,Colorectal,82,OFF,dormant,3,3,1,0,liver|lung
+BASE,Colorectal,82,OFF,overt,6,5,2,1,bone|liver|peritoneum
+SSTAR,Colorectal,82,OFF,dormant,4,3,2,1,liver|peritoneum
+SSTAR,Colorectal,82,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,82,OFF,dormant,4,3,2,1,liver|peritoneum
+RIM_STATIC,Colorectal,82,OFF,overt,1,1,1,0,liver
+STUCK,Colorectal,82,OFF,dormant,0,0,0,0,
+STUCK,Colorectal,82,OFF,overt,1,1,1,0,peritoneum
+LATE_60,Colorectal,82,OFF,dormant,4,3,2,1,liver|peritoneum
+LATE_60,Colorectal,82,OFF,overt,0,0,0,0,
+BASE,Colorectal,82,ON,dormant,0,0,0,0,
+BASE,Colorectal,82,ON,overt,5,3,2,2,liver|peritoneum
+SSTAR,Colorectal,82,ON,dormant,1,1,1,0,liver
+SSTAR,Colorectal,82,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,82,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,82,ON,overt,0,0,0,0,
+STUCK,Colorectal,82,ON,dormant,0,0,0,0,
+STUCK,Colorectal,82,ON,overt,1,1,1,0,peritoneum
+LATE_60,Colorectal,82,ON,dormant,1,1,1,0,liver
+LATE_60,Colorectal,82,ON,overt,0,0,0,0,
+BASE,Colorectal,83,OFF,dormant,1,1,1,0,liver
+BASE,Colorectal,83,OFF,overt,2,2,1,0,liver|lung
+SSTAR,Colorectal,83,OFF,dormant,1,1,1,0,liver
+SSTAR,Colorectal,83,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,83,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,83,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,83,OFF,dormant,1,1,1,0,liver
+LATE_60,Colorectal,83,OFF,overt,0,0,0,0,
+BASE,Colorectal,83,ON,dormant,1,1,1,0,lung
+BASE,Colorectal,83,ON,overt,1,1,1,0,liver
+SSTAR,Colorectal,83,ON,dormant,2,2,1,0,liver|lung
+SSTAR,Colorectal,83,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,83,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,83,ON,overt,1,1,1,0,liver
+LATE_60,Colorectal,83,ON,dormant,1,1,1,0,liver
+LATE_60,Colorectal,83,ON,overt,1,1,1,0,liver
+BASE,Colorectal,84,OFF,dormant,1,1,1,0,peritoneum
+BASE,Colorectal,84,OFF,overt,2,1,2,1,lung
+SSTAR,Colorectal,84,OFF,dormant,2,2,1,0,liver|peritoneum
+SSTAR,Colorectal,84,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,84,OFF,dormant,2,2,1,0,lung|peritoneum
+RIM_STATIC,Colorectal,84,OFF,overt,2,2,1,0,liver|lung
+STUCK,Colorectal,84,OFF,dormant,1,1,1,0,peritoneum
+STUCK,Colorectal,84,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,84,OFF,dormant,1,1,1,0,peritoneum
+SSTAR_STUCK,Colorectal,84,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,84,OFF,dormant,2,2,1,0,liver|peritoneum
+LATE_60,Colorectal,84,OFF,overt,0,0,0,0,
+BASE,Colorectal,84,ON,dormant,0,0,0,0,
+BASE,Colorectal,84,ON,overt,1,1,1,0,lung
+SSTAR,Colorectal,84,ON,dormant,1,1,1,0,liver
+SSTAR,Colorectal,84,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,84,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Colorectal,84,ON,overt,1,1,1,0,lung
+STUCK,Colorectal,84,ON,dormant,1,1,1,0,liver
+STUCK,Colorectal,84,ON,overt,0,0,0,0,
+SSTAR_STUCK,Colorectal,84,ON,dormant,1,1,1,0,liver
+SSTAR_STUCK,Colorectal,84,ON,overt,0,0,0,0,
+LATE_60,Colorectal,84,ON,dormant,1,1,1,0,liver
+LATE_60,Colorectal,84,ON,overt,0,0,0,0,
+BASE,Prostate,86,OFF,dormant,2,1,2,1,liver
+BASE,Prostate,86,OFF,overt,0,0,0,0,
+SSTAR,Prostate,86,OFF,dormant,1,1,1,0,bone
+SSTAR,Prostate,86,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,86,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,86,OFF,overt,0,0,0,0,
+LATE_60,Prostate,86,OFF,dormant,1,1,1,0,bone
+LATE_60,Prostate,86,OFF,overt,0,0,0,0,
+BASE,Prostate,86,ON,dormant,2,2,1,0,liver|lymph
+BASE,Prostate,86,ON,overt,0,0,0,0,
+SSTAR,Prostate,86,ON,dormant,1,1,1,0,lymph
+SSTAR,Prostate,86,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,86,ON,dormant,1,1,1,0,lymph
+RIM_STATIC,Prostate,86,ON,overt,0,0,0,0,
+LATE_60,Prostate,86,ON,dormant,1,1,1,0,lymph
+LATE_60,Prostate,86,ON,overt,0,0,0,0,
+SSTAR,Prostate,88,OFF,dormant,1,1,1,0,bone
+SSTAR,Prostate,88,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,88,OFF,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,88,OFF,overt,0,0,0,0,
+LATE_60,Prostate,88,OFF,dormant,1,1,1,0,bone
+LATE_60,Prostate,88,OFF,overt,0,0,0,0,
+SSTAR,Prostate,88,ON,dormant,1,1,1,0,bone
+SSTAR,Prostate,88,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,88,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,88,ON,overt,0,0,0,0,
+LATE_60,Prostate,88,ON,dormant,1,1,1,0,bone
+LATE_60,Prostate,88,ON,overt,0,0,0,0,
+BASE,ER+ Breast,85,OFF,dormant,0,0,0,0,
+BASE,ER+ Breast,85,OFF,overt,1,1,1,0,liver
+SSTAR,ER+ Breast,85,OFF,dormant,1,1,1,0,liver
+SSTAR,ER+ Breast,85,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,85,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,ER+ Breast,85,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,85,OFF,dormant,1,1,1,0,liver
+LATE_60,ER+ Breast,85,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,85,ON,dormant,1,1,1,0,liver
+SSTAR,ER+ Breast,85,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,85,ON,dormant,1,1,1,0,liver
+RIM_STATIC,ER+ Breast,85,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,85,ON,dormant,1,1,1,0,liver
+LATE_60,ER+ Breast,85,ON,overt,0,0,0,0,
+BASE,ER+ Breast,86,OFF,dormant,2,2,1,0,bone|lung
+BASE,ER+ Breast,86,OFF,overt,1,1,1,0,brain
+SSTAR,ER+ Breast,86,OFF,dormant,3,3,1,0,bone|brain|liver
+SSTAR,ER+ Breast,86,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,86,OFF,dormant,2,2,1,0,bone|liver
+RIM_STATIC,ER+ Breast,86,OFF,overt,1,1,1,0,brain
+STUCK,ER+ Breast,86,OFF,dormant,1,1,1,0,lung
+STUCK,ER+ Breast,86,OFF,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,86,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,ER+ Breast,86,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,86,OFF,dormant,3,3,1,0,bone|brain|liver
+LATE_60,ER+ Breast,86,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,86,ON,dormant,4,4,1,0,bone|brain|lung
+BASE,ER+ Breast,86,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,86,ON,dormant,4,4,1,0,bone|brain|lung
+SSTAR,ER+ Breast,86,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,86,ON,dormant,4,4,1,0,bone|brain|lung
+RIM_STATIC,ER+ Breast,86,ON,overt,0,0,0,0,
+STUCK,ER+ Breast,86,ON,dormant,1,1,1,0,lung
+STUCK,ER+ Breast,86,ON,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,86,ON,dormant,1,1,1,0,lung
+SSTAR_STUCK,ER+ Breast,86,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,86,ON,dormant,4,4,1,0,bone|brain|lung
+LATE_60,ER+ Breast,86,ON,overt,0,0,0,0,
+BASE,ER+ Breast,87,OFF,dormant,1,1,1,0,liver
+BASE,ER+ Breast,87,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,87,OFF,dormant,1,1,1,0,liver
+SSTAR,ER+ Breast,87,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,87,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,ER+ Breast,87,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,87,OFF,dormant,1,1,1,0,liver
+LATE_60,ER+ Breast,87,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,87,ON,dormant,1,1,1,0,liver
+BASE,ER+ Breast,87,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,87,ON,dormant,1,1,1,0,liver
+SSTAR,ER+ Breast,87,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,87,ON,dormant,1,1,1,0,liver
+RIM_STATIC,ER+ Breast,87,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,87,ON,dormant,1,1,1,0,liver
+LATE_60,ER+ Breast,87,ON,overt,0,0,0,0,
+BASE,Lung,88,OFF,dormant,2,2,1,0,lung
+BASE,Lung,88,OFF,overt,5,4,2,1,bone|lung
+SSTAR,Lung,88,OFF,dormant,2,1,2,1,lung
+SSTAR,Lung,88,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,88,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Lung,88,OFF,overt,1,1,1,0,lung
+LATE_60,Lung,88,OFF,dormant,1,1,1,0,lung
+LATE_60,Lung,88,OFF,overt,1,1,1,0,lung
+BASE,Lung,88,ON,dormant,2,2,1,0,liver|lung
+BASE,Lung,88,ON,overt,3,2,2,1,liver|lung
+SSTAR,Lung,88,ON,dormant,2,2,1,0,brain|lung
+SSTAR,Lung,88,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,88,ON,dormant,2,2,1,0,brain|lung
+RIM_STATIC,Lung,88,ON,overt,0,0,0,0,
+LATE_60,Lung,88,ON,dormant,2,2,1,0,brain|lung
+LATE_60,Lung,88,ON,overt,0,0,0,0,
+BASE,Melanoma,85,OFF,dormant,5,4,2,1,brain|liver|skin
+BASE,Melanoma,85,OFF,overt,1,1,1,0,lung
+SSTAR,Melanoma,85,OFF,dormant,5,4,2,1,brain|liver|skin
+SSTAR,Melanoma,85,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,85,OFF,dormant,5,4,2,1,brain|liver|skin
+RIM_STATIC,Melanoma,85,OFF,overt,0,0,0,0,
+STUCK,Melanoma,85,OFF,dormant,1,1,1,0,brain
+STUCK,Melanoma,85,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,85,OFF,dormant,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,85,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,85,OFF,dormant,5,4,2,1,brain|liver|skin
+LATE_60,Melanoma,85,OFF,overt,0,0,0,0,
+BASE,Melanoma,85,ON,dormant,6,5,2,1,brain|liver|skin
+BASE,Melanoma,85,ON,overt,0,0,0,0,
+SSTAR,Melanoma,85,ON,dormant,5,5,1,0,brain|liver|skin
+SSTAR,Melanoma,85,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,85,ON,dormant,5,5,1,0,brain|liver|skin
+RIM_STATIC,Melanoma,85,ON,overt,0,0,0,0,
+STUCK,Melanoma,85,ON,dormant,1,1,1,0,brain
+STUCK,Melanoma,85,ON,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,85,ON,dormant,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,85,ON,overt,0,0,0,0,
+LATE_60,Melanoma,85,ON,dormant,5,5,1,0,brain|liver|skin
+LATE_60,Melanoma,85,ON,overt,0,0,0,0,
+SSTAR,Melanoma,88,OFF,dormant,1,1,1,0,lung
+SSTAR,Melanoma,88,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,88,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Melanoma,88,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,88,OFF,dormant,1,1,1,0,lung
+LATE_60,Melanoma,88,OFF,overt,0,0,0,0,
+SSTAR,Melanoma,88,ON,dormant,1,1,1,0,lung
+SSTAR,Melanoma,88,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,88,ON,dormant,1,1,1,0,lung
+RIM_STATIC,Melanoma,88,ON,overt,0,0,0,0,
+LATE_60,Melanoma,88,ON,dormant,1,1,1,0,lung
+LATE_60,Melanoma,88,ON,overt,0,0,0,0,
+BASE,Colorectal,86,OFF,dormant,1,1,1,0,liver
+BASE,Colorectal,86,OFF,overt,1,1,1,0,liver
+SSTAR,Colorectal,86,OFF,dormant,1,1,1,0,liver
+SSTAR,Colorectal,86,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,86,OFF,dormant,0,0,0,0,
+RIM_STATIC,Colorectal,86,OFF,overt,1,1,1,0,liver
+LATE_60,Colorectal,86,OFF,dormant,1,1,1,0,liver
+LATE_60,Colorectal,86,OFF,overt,0,0,0,0,
+BASE,Colorectal,87,OFF,dormant,0,0,0,0,
+BASE,Colorectal,87,OFF,overt,1,1,1,0,lung
+SSTAR,Colorectal,87,OFF,dormant,1,1,1,0,lung
+SSTAR,Colorectal,87,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,87,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Colorectal,87,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,87,OFF,dormant,1,1,1,0,lung
+LATE_60,Colorectal,87,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,89,OFF,dormant,2,2,1,0,liver
+RIM_STATIC,Colorectal,89,OFF,overt,1,1,1,0,liver
+LATE_60,Colorectal,89,OFF,dormant,2,2,1,0,liver
+LATE_60,Colorectal,89,OFF,overt,1,1,1,0,liver
+BASE,Colorectal,89,ON,dormant,1,1,1,0,peritoneum
+BASE,Colorectal,89,ON,overt,0,0,0,0,
+SSTAR,Colorectal,89,ON,dormant,1,1,1,0,peritoneum
+SSTAR,Colorectal,89,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,89,ON,dormant,2,2,1,0,liver|peritoneum
+RIM_STATIC,Colorectal,89,ON,overt,1,1,1,0,liver
+LATE_60,Colorectal,89,ON,dormant,2,2,1,0,liver|peritoneum
+LATE_60,Colorectal,89,ON,overt,1,1,1,0,liver
+BASE,ER+ Breast,92,OFF,dormant,7,5,3,1,bone|brain|liver|lung
+BASE,ER+ Breast,92,OFF,overt,1,1,1,0,brain
+SSTAR,ER+ Breast,92,OFF,dormant,6,4,2,2,bone|brain|liver
+SSTAR,ER+ Breast,92,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,92,OFF,dormant,6,4,2,2,bone|brain|liver
+RIM_STATIC,ER+ Breast,92,OFF,overt,0,0,0,0,
+STUCK,ER+ Breast,92,OFF,dormant,2,1,2,1,brain
+STUCK,ER+ Breast,92,OFF,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,92,OFF,dormant,2,1,2,1,brain
+SSTAR_STUCK,ER+ Breast,92,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,92,OFF,dormant,6,4,2,2,bone|brain|liver
+LATE_60,ER+ Breast,92,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,92,ON,dormant,5,5,1,0,bone|brain|liver|lung
+BASE,ER+ Breast,92,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,92,ON,dormant,3,3,1,0,bone|lung
+SSTAR,ER+ Breast,92,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,92,ON,dormant,3,3,1,0,bone|lung
+RIM_STATIC,ER+ Breast,92,ON,overt,0,0,0,0,
+STUCK,ER+ Breast,92,ON,dormant,1,1,1,0,liver
+STUCK,ER+ Breast,92,ON,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,92,ON,dormant,1,1,1,0,liver
+SSTAR_STUCK,ER+ Breast,92,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,92,ON,dormant,3,3,1,0,bone|lung
+LATE_60,ER+ Breast,92,ON,overt,0,0,0,0,
+BASE,ER+ Breast,94,OFF,dormant,2,2,1,0,bone|liver
+BASE,ER+ Breast,94,OFF,overt,2,1,2,1,lung
+SSTAR,ER+ Breast,94,OFF,dormant,1,1,1,0,lung
+SSTAR,ER+ Breast,94,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,94,OFF,dormant,3,2,2,1,bone|lung
+RIM_STATIC,ER+ Breast,94,OFF,overt,1,1,1,0,lung
+LATE_60,ER+ Breast,94,OFF,dormant,3,2,2,1,bone|lung
+LATE_60,ER+ Breast,94,OFF,overt,1,1,1,0,lung
+BASE,ER+ Breast,94,ON,dormant,1,1,1,0,brain
+BASE,ER+ Breast,94,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,94,ON,dormant,1,1,1,0,liver
+SSTAR,ER+ Breast,94,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,94,ON,dormant,1,1,1,0,liver
+RIM_STATIC,ER+ Breast,94,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,94,ON,dormant,1,1,1,0,liver
+LATE_60,ER+ Breast,94,ON,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,91,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,Prostate,91,OFF,overt,0,0,0,0,
+BASE,Prostate,92,OFF,dormant,23,11,7,4,bone|liver|lung|lymph
+BASE,Prostate,92,OFF,overt,2,2,1,0,bone|lymph
+SSTAR,Prostate,92,OFF,dormant,26,11,5,8,bone|liver|lung|lymph
+SSTAR,Prostate,92,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,92,OFF,dormant,25,11,5,8,bone|liver|lung|lymph
+RIM_STATIC,Prostate,92,OFF,overt,1,1,1,0,lymph
+STUCK,Prostate,92,OFF,dormant,4,4,1,0,bone|liver|lymph
+STUCK,Prostate,92,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,92,OFF,dormant,4,3,2,1,bone|liver
+SSTAR_STUCK,Prostate,92,OFF,overt,0,0,0,0,
+LATE_60,Prostate,92,OFF,dormant,26,11,5,8,bone|liver|lung|lymph
+LATE_60,Prostate,92,OFF,overt,0,0,0,0,
+BASE,Prostate,92,ON,dormant,25,6,10,5,bone|liver|lymph
+BASE,Prostate,92,ON,overt,0,0,0,0,
+SSTAR,Prostate,92,ON,dormant,28,7,9,5,bone|liver|lymph
+SSTAR,Prostate,92,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,92,ON,dormant,27,9,10,7,bone|liver|lymph
+RIM_STATIC,Prostate,92,ON,overt,1,1,1,0,lymph
+STUCK,Prostate,92,ON,dormant,4,2,3,1,bone|liver
+STUCK,Prostate,92,ON,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,92,ON,dormant,4,2,3,1,bone|liver
+SSTAR_STUCK,Prostate,92,ON,overt,0,0,0,0,
+LATE_60,Prostate,92,ON,dormant,28,7,9,5,bone|liver|lymph
+LATE_60,Prostate,92,ON,overt,0,0,0,0,
+SSTAR,Lung,91,OFF,dormant,1,1,1,0,lung
+SSTAR,Lung,91,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,91,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Lung,91,OFF,overt,0,0,0,0,
+LATE_60,Lung,91,OFF,dormant,1,1,1,0,lung
+LATE_60,Lung,91,OFF,overt,0,0,0,0,
+BASE,Lung,91,ON,dormant,0,0,0,0,
+BASE,Lung,91,ON,overt,1,1,1,0,lung
+SSTAR,Lung,91,ON,dormant,1,1,1,0,lung
+SSTAR,Lung,91,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,91,ON,dormant,1,1,1,0,lung
+RIM_STATIC,Lung,91,ON,overt,0,0,0,0,
+LATE_60,Lung,91,ON,dormant,1,1,1,0,lung
+LATE_60,Lung,91,ON,overt,0,0,0,0,
+BASE,Lung,92,OFF,dormant,0,0,0,0,
+BASE,Lung,92,OFF,overt,1,1,1,0,brain
+BASE,Melanoma,92,OFF,dormant,2,2,1,0,lung|skin
+BASE,Melanoma,92,OFF,overt,0,0,0,0,
+BASE,Melanoma,93,OFF,dormant,1,1,1,0,lung
+BASE,Melanoma,93,OFF,overt,0,0,0,0,
+SSTAR,Melanoma,93,OFF,dormant,1,1,1,0,lung
+SSTAR,Melanoma,93,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,93,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,Melanoma,93,OFF,overt,0,0,0,0,
+STUCK,Melanoma,93,OFF,dormant,1,1,1,0,lung
+STUCK,Melanoma,93,OFF,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,93,OFF,dormant,1,1,1,0,lung
+SSTAR_STUCK,Melanoma,93,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,93,OFF,dormant,1,1,1,0,lung
+LATE_60,Melanoma,93,OFF,overt,0,0,0,0,
+BASE,Melanoma,93,ON,dormant,1,1,1,0,liver
+BASE,Melanoma,93,ON,overt,0,0,0,0,
+SSTAR,Melanoma,93,ON,dormant,1,1,1,0,liver
+SSTAR,Melanoma,93,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,93,ON,dormant,1,1,1,0,liver
+RIM_STATIC,Melanoma,93,ON,overt,0,0,0,0,
+LATE_60,Melanoma,93,ON,dormant,1,1,1,0,liver
+LATE_60,Melanoma,93,ON,overt,0,0,0,0,
+BASE,Melanoma,94,OFF,dormant,1,1,1,0,liver
+BASE,Melanoma,94,OFF,overt,0,0,0,0,
+SSTAR,Melanoma,94,OFF,dormant,1,1,1,0,brain
+SSTAR,Melanoma,94,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,94,OFF,dormant,1,1,1,0,brain
+RIM_STATIC,Melanoma,94,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,94,OFF,dormant,1,1,1,0,brain
+LATE_60,Melanoma,94,OFF,overt,0,0,0,0,
+BASE,Melanoma,94,ON,dormant,1,1,1,0,skin
+BASE,Melanoma,94,ON,overt,1,1,1,0,lung
+SSTAR_STUCK,Melanoma,94,ON,dormant,1,1,1,0,lung
+SSTAR_STUCK,Melanoma,94,ON,overt,0,0,0,0,
+BASE,Colorectal,90,OFF,dormant,0,0,0,0,
+BASE,Colorectal,90,OFF,overt,1,1,1,0,liver
+BASE,Colorectal,93,OFF,dormant,0,0,0,0,
+BASE,Colorectal,93,OFF,overt,1,1,1,0,lung
+BASE,Prostate,95,ON,dormant,2,2,1,0,bone
+BASE,Prostate,95,ON,overt,0,0,0,0,
+SSTAR,Prostate,95,ON,dormant,2,2,1,0,bone
+SSTAR,Prostate,95,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,95,ON,dormant,2,2,1,0,bone
+RIM_STATIC,Prostate,95,ON,overt,0,0,0,0,
+LATE_60,Prostate,95,ON,dormant,2,2,1,0,bone
+LATE_60,Prostate,95,ON,overt,0,0,0,0,
+SSTAR,Prostate,98,ON,dormant,1,1,1,0,bone
+SSTAR,Prostate,98,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,98,ON,dormant,1,1,1,0,bone
+RIM_STATIC,Prostate,98,ON,overt,0,0,0,0,
+LATE_60,Prostate,98,ON,dormant,1,1,1,0,bone
+LATE_60,Prostate,98,ON,overt,0,0,0,0,
+BASE,Prostate,99,OFF,dormant,3,3,1,0,bone|liver|lung
+BASE,Prostate,99,OFF,overt,0,0,0,0,
+SSTAR,Prostate,99,OFF,dormant,3,3,1,0,bone|liver|lung
+SSTAR,Prostate,99,OFF,overt,0,0,0,0,
+RIM_STATIC,Prostate,99,OFF,dormant,3,3,1,0,bone|liver|lung
+RIM_STATIC,Prostate,99,OFF,overt,0,0,0,0,
+LATE_60,Prostate,99,OFF,dormant,3,3,1,0,bone|liver|lung
+LATE_60,Prostate,99,OFF,overt,0,0,0,0,
+BASE,Prostate,99,ON,dormant,5,4,2,1,liver|lung|lymph
+BASE,Prostate,99,ON,overt,0,0,0,0,
+SSTAR,Prostate,99,ON,dormant,5,5,1,0,bone|lung|lymph
+SSTAR,Prostate,99,ON,overt,0,0,0,0,
+RIM_STATIC,Prostate,99,ON,dormant,5,5,1,0,bone|lung|lymph
+RIM_STATIC,Prostate,99,ON,overt,0,0,0,0,
+STUCK,Prostate,99,ON,dormant,1,1,1,0,bone
+STUCK,Prostate,99,ON,overt,0,0,0,0,
+SSTAR_STUCK,Prostate,99,ON,dormant,1,1,1,0,bone
+SSTAR_STUCK,Prostate,99,ON,overt,0,0,0,0,
+LATE_60,Prostate,99,ON,dormant,5,5,1,0,bone|lung|lymph
+LATE_60,Prostate,99,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,95,OFF,dormant,1,1,1,0,brain
+SSTAR,ER+ Breast,95,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,95,OFF,dormant,1,1,1,0,brain
+RIM_STATIC,ER+ Breast,95,OFF,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,95,OFF,dormant,1,1,1,0,brain
+SSTAR_STUCK,ER+ Breast,95,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,95,OFF,dormant,1,1,1,0,brain
+LATE_60,ER+ Breast,95,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,95,ON,dormant,1,1,1,0,brain
+SSTAR,ER+ Breast,95,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,95,ON,dormant,1,1,1,0,brain
+RIM_STATIC,ER+ Breast,95,ON,overt,0,0,0,0,
+SSTAR_STUCK,ER+ Breast,95,ON,dormant,1,1,1,0,brain
+SSTAR_STUCK,ER+ Breast,95,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,95,ON,dormant,1,1,1,0,brain
+LATE_60,ER+ Breast,95,ON,overt,0,0,0,0,
+BASE,ER+ Breast,96,OFF,dormant,1,1,1,0,brain
+BASE,ER+ Breast,96,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,96,OFF,dormant,1,1,1,0,brain
+SSTAR,ER+ Breast,96,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,96,OFF,dormant,1,1,1,0,brain
+RIM_STATIC,ER+ Breast,96,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,96,OFF,dormant,1,1,1,0,brain
+LATE_60,ER+ Breast,96,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,96,ON,dormant,1,1,1,0,brain
+BASE,ER+ Breast,96,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,96,ON,dormant,1,1,1,0,brain
+SSTAR,ER+ Breast,96,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,96,ON,dormant,1,1,1,0,brain
+RIM_STATIC,ER+ Breast,96,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,96,ON,dormant,1,1,1,0,brain
+LATE_60,ER+ Breast,96,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,98,OFF,dormant,1,1,1,0,lung
+SSTAR,ER+ Breast,98,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,98,OFF,dormant,1,1,1,0,lung
+RIM_STATIC,ER+ Breast,98,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,98,OFF,dormant,1,1,1,0,lung
+LATE_60,ER+ Breast,98,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,98,ON,dormant,1,1,1,0,lung
+SSTAR,ER+ Breast,98,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,98,ON,dormant,1,1,1,0,lung
+RIM_STATIC,ER+ Breast,98,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,98,ON,dormant,1,1,1,0,lung
+LATE_60,ER+ Breast,98,ON,overt,0,0,0,0,
+BASE,ER+ Breast,99,OFF,dormant,3,2,2,1,brain|liver
+BASE,ER+ Breast,99,OFF,overt,0,0,0,0,
+SSTAR,ER+ Breast,99,OFF,dormant,3,2,2,1,brain|liver
+SSTAR,ER+ Breast,99,OFF,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,99,OFF,dormant,3,2,2,1,brain|liver
+RIM_STATIC,ER+ Breast,99,OFF,overt,0,0,0,0,
+LATE_60,ER+ Breast,99,OFF,dormant,3,2,2,1,brain|liver
+LATE_60,ER+ Breast,99,OFF,overt,0,0,0,0,
+BASE,ER+ Breast,99,ON,dormant,3,3,1,0,brain|liver|lung
+BASE,ER+ Breast,99,ON,overt,0,0,0,0,
+SSTAR,ER+ Breast,99,ON,dormant,3,3,1,0,brain|liver|lung
+SSTAR,ER+ Breast,99,ON,overt,0,0,0,0,
+RIM_STATIC,ER+ Breast,99,ON,dormant,3,3,1,0,brain|liver|lung
+RIM_STATIC,ER+ Breast,99,ON,overt,0,0,0,0,
+LATE_60,ER+ Breast,99,ON,dormant,3,3,1,0,brain|liver|lung
+LATE_60,ER+ Breast,99,ON,overt,0,0,0,0,
+BASE,Lung,95,OFF,dormant,1,1,1,0,brain
+BASE,Lung,95,OFF,overt,2,2,1,0,brain|lung
+SSTAR,Lung,95,OFF,dormant,2,1,2,1,brain
+SSTAR,Lung,95,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,95,OFF,dormant,2,1,2,1,brain
+RIM_STATIC,Lung,95,OFF,overt,0,0,0,0,
+LATE_60,Lung,95,OFF,dormant,2,1,2,1,brain
+LATE_60,Lung,95,OFF,overt,0,0,0,0,
+BASE,Lung,95,ON,dormant,2,2,1,0,liver|lung
+BASE,Lung,95,ON,overt,1,1,1,0,liver
+SSTAR,Lung,95,ON,dormant,2,2,1,0,liver|lung
+SSTAR,Lung,95,ON,overt,0,0,0,0,
+RIM_STATIC,Lung,95,ON,dormant,2,2,1,0,liver|lung
+RIM_STATIC,Lung,95,ON,overt,1,1,1,0,liver
+LATE_60,Lung,95,ON,dormant,2,2,1,0,liver|lung
+LATE_60,Lung,95,ON,overt,0,0,0,0,
+BASE,Lung,96,OFF,dormant,0,0,0,0,
+BASE,Lung,96,OFF,overt,1,1,1,0,lung
+SSTAR,Lung,96,OFF,dormant,1,1,1,0,lung
+SSTAR,Lung,96,OFF,overt,0,0,0,0,
+RIM_STATIC,Lung,96,OFF,dormant,0,0,0,0,
+RIM_STATIC,Lung,96,OFF,overt,1,1,1,0,lung
+LATE_60,Lung,96,OFF,dormant,1,1,1,0,lung
+LATE_60,Lung,96,OFF,overt,0,0,0,0,
+BASE,Colorectal,95,ON,dormant,0,0,0,0,
+BASE,Colorectal,95,ON,overt,1,1,1,0,liver
+SSTAR,Colorectal,95,ON,dormant,1,1,1,0,liver
+SSTAR,Colorectal,95,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,95,ON,dormant,0,0,0,0,
+RIM_STATIC,Colorectal,95,ON,overt,1,1,1,0,liver
+LATE_60,Colorectal,95,ON,dormant,1,1,1,0,liver
+LATE_60,Colorectal,95,ON,overt,0,0,0,0,
+BASE,Colorectal,96,OFF,dormant,1,1,1,0,peritoneum
+BASE,Colorectal,96,OFF,overt,3,3,1,0,liver|lung|peritoneum
+SSTAR,Colorectal,96,OFF,dormant,2,2,1,0,lung|peritoneum
+SSTAR,Colorectal,96,OFF,overt,0,0,0,0,
+RIM_STATIC,Colorectal,96,OFF,dormant,2,2,1,0,lung|peritoneum
+RIM_STATIC,Colorectal,96,OFF,overt,0,0,0,0,
+LATE_60,Colorectal,96,OFF,dormant,2,2,1,0,lung|peritoneum
+LATE_60,Colorectal,96,OFF,overt,0,0,0,0,
+BASE,Colorectal,96,ON,dormant,1,1,1,0,peritoneum
+BASE,Colorectal,96,ON,overt,0,0,0,0,
+SSTAR,Colorectal,96,ON,dormant,2,2,1,0,liver|peritoneum
+SSTAR,Colorectal,96,ON,overt,0,0,0,0,
+RIM_STATIC,Colorectal,96,ON,dormant,1,1,1,0,peritoneum
+RIM_STATIC,Colorectal,96,ON,overt,1,1,1,0,liver
+LATE_60,Colorectal,96,ON,dormant,2,2,1,0,liver|peritoneum
+LATE_60,Colorectal,96,ON,overt,0,0,0,0,
+BASE,Melanoma,95,OFF,dormant,10,6,3,3,brain|liver|skin
+BASE,Melanoma,95,OFF,overt,10,4,5,2,liver|lung|skin
+SSTAR,Melanoma,95,OFF,dormant,5,5,1,0,brain|liver|lung|skin
+SSTAR,Melanoma,95,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,95,OFF,dormant,6,6,1,0,brain|liver|lung|skin
+RIM_STATIC,Melanoma,95,OFF,overt,1,1,1,0,skin
+STUCK,Melanoma,95,OFF,dormant,2,2,1,0,brain|lung
+STUCK,Melanoma,95,OFF,overt,2,2,1,0,lung|skin
+LATE_60,Melanoma,95,OFF,dormant,5,5,1,0,brain|liver|lung|skin
+LATE_60,Melanoma,95,OFF,overt,0,0,0,0,
+BASE,Melanoma,95,ON,dormant,6,6,1,0,brain|liver|lung|skin
+BASE,Melanoma,95,ON,overt,1,1,1,0,liver
+SSTAR,Melanoma,95,ON,dormant,5,3,3,1,liver|lung
+SSTAR,Melanoma,95,ON,overt,0,0,0,0,
+RIM_STATIC,Melanoma,95,ON,dormant,5,3,3,1,liver|lung
+RIM_STATIC,Melanoma,95,ON,overt,0,0,0,0,
+STUCK,Melanoma,95,ON,dormant,2,2,1,0,brain|skin
+STUCK,Melanoma,95,ON,overt,0,0,0,0,
+SSTAR_STUCK,Melanoma,95,ON,dormant,1,1,1,0,brain
+SSTAR_STUCK,Melanoma,95,ON,overt,0,0,0,0,
+LATE_60,Melanoma,95,ON,dormant,5,3,3,1,liver|lung
+LATE_60,Melanoma,95,ON,overt,0,0,0,0,
+BASE,Melanoma,96,OFF,dormant,0,0,0,0,
+BASE,Melanoma,96,OFF,overt,1,1,1,0,liver
+SSTAR,Melanoma,96,OFF,dormant,1,1,1,0,liver
+SSTAR,Melanoma,96,OFF,overt,0,0,0,0,
+RIM_STATIC,Melanoma,96,OFF,dormant,1,1,1,0,liver
+RIM_STATIC,Melanoma,96,OFF,overt,0,0,0,0,
+LATE_60,Melanoma,96,OFF,dormant,1,1,1,0,liver
+LATE_60,Melanoma,96,OFF,overt,0,0,0,0,
+BASE,Melanoma,97,OFF,dormant,1,1,1,0,skin
+BASE,Melanoma,97,OFF,overt,2,2,1,0,liver
+BASE,Melanoma,97,ON,dormant,1,1,1,0,liver
+BASE,Melanoma,97,ON,overt,0,0,0,0,

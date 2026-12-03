@@ -1,0 +1,11 @@
+// Inverse-run target state S* imposed FORWARD on the 3D ecosystem (source: /workspace/inverse-backwards-run,
+// BOUNDARY_CONDITIONS.md and RESULTS_SUMMARY.md). Loose syntax on purpose: read through fixSyntax, numbers validated by the
+// redstone torch. These are schematic mechanisms ported from the native polarity-mesh copy, not measured biology.
+{
+  'hold_ratio': 9.0,          // W_hold / J  (inverse exact minimum W*/J = 9; J = 0.999 -> W_hold = 8.991)
+  'J': 0.999,                 // native Levy edge weight (PolarityMesh.apply_levy)
+  'loop_start': 1,            // closed-loop reconcile() active from this month
+  'initial_weave': 'rim',     // starting colouring of each niche: 'rim' (all 8 rim edges frustrated) or 'native'
+  'valuation_threshold': 0.65,// Oasis salience gate base threshold; shocks may not move it (pinned multiplier)
+  'bowl_depth': 0.5,          // native landing rule: probability a seated dormant cell lands on a spoke (web) instead of the rim
+}
