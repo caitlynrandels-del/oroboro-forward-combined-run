@@ -54,3 +54,8 @@ This stage completed after the main results were saved. It is documented separat
 Predator code and parameter files (`code/predator.py`, `code/run_predator.py`, `code/analyze_predator.py`, `code/preflight_predator.py`, `params/predator.json5`, `params/predator_arms.json5`) were already in the first upload and were not overwritten.
 
 Raw predator dumps (`data/runs/PRED.pkl`, about 150 MB) and `.pkl`/`.gz` files were not uploaded.
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
